@@ -1,0 +1,3 @@
+service,weekly_mase_denominator_log,positive_demand_low_max,positive_demand_medium_max,unusually_busy_min_pickups,same_zone_hour_pickup_correlation_2023
+yellow,0.23959439992904663,2,27,204,0.6397406008515744
+fhvhv,0.22852106392383575,40,112,319,0.6397406008515744
