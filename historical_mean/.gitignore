@@ -1,0 +1,32 @@
+# Raw and intermediate data
+data/raw/
+data/processed/cleaned/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# macOS system files
+.DS_Store
+
+# IDE settings
+.vscode/
+.idea/
+
+# Credentials
+.env
+.env.*
+*.key
+
+# Temporary files
+*.part
+*.tmp
+*.log
