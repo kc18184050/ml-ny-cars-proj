@@ -1,4 +1,4 @@
-# Linear regression results
+# Linear Regression Results
 
 These tables come from the saved outputs in [Linear Regression.ipynb](../Linear%20Regression.ipynb). No models were rerun. Validation uses July–November 2023 and test results use 2024. MAE and RMSE are measured on the `log(1 + pickups)` scale.
 
