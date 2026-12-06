@@ -47,5 +47,5 @@ These results use the Historical Mean panel and a different set of features from
    python -m pip install jupyter pandas numpy pyarrow scikit-learn matplotlib
    ```
 
-2. Open [linear_regression.ipynb](linear_regression.ipynb) in Jupyter and run the cells in order. The first cell loads the processed Parquet file from GitHub, so it needs an internet connection. No separate raw data download is required.
+2. Open [Linear Regression.ipynb](Linear%20Regression.ipynb) in Jupyter and run the cells in order. The first cell loads the processed Parquet file from GitHub, so it needs an internet connection. No separate raw data download is required.
 3. See [test_scores.csv](test_scores.csv) for the four Ridge test results.
