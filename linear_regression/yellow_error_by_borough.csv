@@ -1,0 +1,6 @@
+borough,ols_mae_log,ridge_mae_log,weekly_naive_mae_log
+Bronx,0.2383,0.2366,0.2415
+Brooklyn,0.3408,0.3411,0.3772
+Manhattan,0.2767,0.2732,0.3249
+Queens,0.2907,0.2904,0.3142
+Staten Island,0.0430,0.0347,0.0130

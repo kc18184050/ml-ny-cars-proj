@@ -1,0 +1,6 @@
+target,model,mae_log,rmse_log,weekly_mase_log
+Yellow Taxi,OLS + three lags,0.2712,0.4042,1.1318
+Yellow Taxi,Ridge + three lags (alpha=10000),0.2693,0.4070,1.1242
+HVFHV,Weekly naive,0.2286,0.3502,1.0005
+HVFHV,OLS + three HVFHV lags,0.1843,0.2683,0.8066
+HVFHV,Ridge + three HVFHV lags,0.1843,0.2688,0.8067
