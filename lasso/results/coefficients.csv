@@ -1,0 +1,2417 @@
+Feature,Coefficient,Target,Inputs,FeatureSet
+Intercept,0.9250795996628584,Yellow Taxi,Yellow Taxi history only,Matched Ridge features
+zone_id_3,-0.0,Yellow Taxi,Yellow Taxi history only,Matched Ridge features
+zone_id_4,0.0,Yellow Taxi,Yellow Taxi history only,Matched Ridge features
+zone_id_5,-0.0,Yellow Taxi,Yellow Taxi history only,Matched Ridge features
+zone_id_6,-0.0,Yellow Taxi,Yellow Taxi history only,Matched Ridge features
+zone_id_7,0.0,Yellow Taxi,Yellow Taxi history only,Matched Ridge features
+zone_id_8,-0.0,Yellow Taxi,Yellow Taxi history only,Matched Ridge features
+zone_id_9,-0.0,Yellow Taxi,Yellow Taxi history only,Matched Ridge features
+zone_id_10,-0.0,Yellow Taxi,Yellow Taxi history only,Matched Ridge features
+zone_id_11,-0.0,Yellow Taxi,Yellow Taxi history only,Matched Ridge features
+zone_id_12,-0.0,Yellow Taxi,Yellow Taxi history only,Matched Ridge features
+zone_id_13,0.0,Yellow Taxi,Yellow Taxi history only,Matched Ridge features
+zone_id_14,-0.0,Yellow Taxi,Yellow Taxi history only,Matched Ridge features
+zone_id_15,-0.0,Yellow Taxi,Yellow Taxi history only,Matched Ridge features
+zone_id_16,-0.0,Yellow Taxi,Yellow Taxi history only,Matched Ridge features
+zone_id_17,-0.0,Yellow Taxi,Yellow Taxi history only,Matched Ridge features
+zone_id_18,-0.0,Yellow Taxi,Yellow Taxi history only,Matched Ridge features
+zone_id_19,-0.0,Yellow Taxi,Yellow Taxi history only,Matched Ridge features
+zone_id_20,-0.0,Yellow Taxi,Yellow Taxi history only,Matched Ridge features
+zone_id_21,-0.0,Yellow Taxi,Yellow Taxi history only,Matched Ridge features
+zone_id_22,-0.0,Yellow Taxi,Yellow Taxi history only,Matched Ridge features
+zone_id_23,-0.0,Yellow Taxi,Yellow Taxi history only,Matched Ridge features
+zone_id_24,0.0,Yellow Taxi,Yellow Taxi history only,Matched Ridge features
+zone_id_25,-0.0,Yellow Taxi,Yellow Taxi history only,Matched Ridge features
+zone_id_26,-0.0,Yellow Taxi,Yellow Taxi history only,Matched Ridge features
+zone_id_27,-0.0,Yellow Taxi,Yellow Taxi history only,Matched Ridge features
+zone_id_28,-0.0,Yellow Taxi,Yellow Taxi history only,Matched Ridge features
+zone_id_29,-0.0,Yellow Taxi,Yellow Taxi history only,Matched Ridge features
+zone_id_30,-0.0,Yellow Taxi,Yellow Taxi history only,Matched Ridge features
+zone_id_31,-0.0,Yellow Taxi,Yellow Taxi history only,Matched Ridge features
+zone_id_32,-0.0,Yellow Taxi,Yellow Taxi history only,Matched Ridge features
+zone_id_33,0.0,Yellow Taxi,Yellow Taxi history only,Matched Ridge features
+zone_id_34,-0.0,Yellow Taxi,Yellow Taxi history only,Matched Ridge features
+zone_id_35,-0.0,Yellow Taxi,Yellow Taxi history only,Matched Ridge features
+zone_id_36,-0.0,Yellow Taxi,Yellow Taxi history only,Matched Ridge features
+zone_id_37,-0.0,Yellow Taxi,Yellow Taxi history only,Matched Ridge features
+zone_id_38,-0.0,Yellow Taxi,Yellow Taxi history only,Matched Ridge features
+zone_id_39,-0.0,Yellow Taxi,Yellow Taxi history only,Matched Ridge features
+zone_id_40,-0.0,Yellow Taxi,Yellow Taxi history only,Matched Ridge features
+zone_id_41,0.0,Yellow Taxi,Yellow Taxi history only,Matched Ridge features
+zone_id_42,0.0,Yellow Taxi,Yellow Taxi history only,Matched Ridge features
+zone_id_43,0.0,Yellow Taxi,Yellow Taxi history only,Matched Ridge features
+zone_id_44,-0.0,Yellow Taxi,Yellow Taxi history only,Matched Ridge features
+zone_id_45,0.0,Yellow Taxi,Yellow Taxi history only,Matched Ridge features
+zone_id_46,-0.0,Yellow Taxi,Yellow Taxi history only,Matched Ridge features
+zone_id_47,-0.0,Yellow Taxi,Yellow Taxi history only,Matched Ridge features
+zone_id_48,0.0,Yellow Taxi,Yellow Taxi history only,Matched Ridge features
+zone_id_49,-0.0,Yellow Taxi,Yellow Taxi history only,Matched Ridge features
+zone_id_50,0.0,Yellow Taxi,Yellow Taxi history only,Matched Ridge features
+zone_id_51,-0.0,Yellow Taxi,Yellow Taxi history only,Matched Ridge features
+zone_id_52,-0.0,Yellow Taxi,Yellow Taxi history only,Matched Ridge features
+zone_id_53,-0.0,Yellow Taxi,Yellow Taxi history only,Matched Ridge features
+zone_id_54,-0.0,Yellow Taxi,Yellow Taxi history only,Matched Ridge features
+zone_id_55,-0.0,Yellow Taxi,Yellow Taxi history only,Matched Ridge features
+zone_id_56,-0.0,Yellow Taxi,Yellow Taxi history only,Matched Ridge features
+zone_id_57,-0.0,Yellow Taxi,Yellow Taxi history only,Matched Ridge features
+zone_id_58,-0.0,Yellow Taxi,Yellow Taxi history only,Matched Ridge features
+zone_id_59,-0.0,Yellow Taxi,Yellow Taxi history only,Matched Ridge features
+zone_id_60,-0.0,Yellow Taxi,Yellow Taxi history only,Matched Ridge features
+zone_id_61,-0.0,Yellow Taxi,Yellow Taxi history only,Matched Ridge features
+zone_id_62,-0.0,Yellow Taxi,Yellow Taxi history only,Matched Ridge features
+zone_id_63,-0.0,Yellow Taxi,Yellow Taxi history only,Matched Ridge features
+zone_id_64,-0.0,Yellow Taxi,Yellow Taxi history only,Matched Ridge features
+zone_id_65,0.0,Yellow Taxi,Yellow Taxi history only,Matched Ridge features
+zone_id_66,-0.0,Yellow Taxi,Yellow Taxi history only,Matched Ridge features
+zone_id_67,-0.0,Yellow Taxi,Yellow Taxi history only,Matched Ridge features
+zone_id_68,0.0,Yellow Taxi,Yellow Taxi history only,Matched Ridge features
+zone_id_69,-0.0,Yellow Taxi,Yellow Taxi history only,Matched Ridge features
+zone_id_70,0.0,Yellow Taxi,Yellow Taxi history only,Matched Ridge features
+zone_id_71,-0.0,Yellow Taxi,Yellow Taxi history only,Matched Ridge features
+zone_id_72,-0.0,Yellow Taxi,Yellow Taxi history only,Matched Ridge features
+zone_id_73,-0.0,Yellow Taxi,Yellow Taxi history only,Matched Ridge features
+zone_id_74,0.0,Yellow Taxi,Yellow Taxi history only,Matched Ridge features
+zone_id_75,0.0,Yellow Taxi,Yellow Taxi history only,Matched Ridge features
+zone_id_76,-0.0,Yellow Taxi,Yellow Taxi history only,Matched Ridge features
+zone_id_77,-0.0,Yellow Taxi,Yellow Taxi history only,Matched Ridge features
+zone_id_78,-0.0,Yellow Taxi,Yellow Taxi history only,Matched Ridge features
+zone_id_79,0.0,Yellow Taxi,Yellow Taxi history only,Matched Ridge features
+zone_id_80,-0.0,Yellow Taxi,Yellow Taxi history only,Matched Ridge features
+zone_id_81,-0.0,Yellow Taxi,Yellow Taxi history only,Matched Ridge features
+zone_id_82,-0.0,Yellow Taxi,Yellow Taxi history only,Matched Ridge features
+zone_id_83,-0.0,Yellow Taxi,Yellow Taxi history only,Matched Ridge features
+zone_id_84,-0.0,Yellow Taxi,Yellow Taxi history only,Matched Ridge features
+zone_id_85,-0.0,Yellow Taxi,Yellow Taxi history only,Matched Ridge features
+zone_id_86,-0.0,Yellow Taxi,Yellow Taxi history only,Matched Ridge features
+zone_id_87,0.0,Yellow Taxi,Yellow Taxi history only,Matched Ridge features
+zone_id_88,0.0,Yellow Taxi,Yellow Taxi history only,Matched Ridge features
+zone_id_89,-0.0,Yellow Taxi,Yellow Taxi history only,Matched Ridge features
+zone_id_90,0.0,Yellow Taxi,Yellow Taxi history only,Matched Ridge features
+zone_id_91,-0.0,Yellow Taxi,Yellow Taxi history only,Matched Ridge features
+zone_id_92,-0.0,Yellow Taxi,Yellow Taxi history only,Matched Ridge features
+zone_id_93,-0.0,Yellow Taxi,Yellow Taxi history only,Matched Ridge features
+zone_id_94,-0.0,Yellow Taxi,Yellow Taxi history only,Matched Ridge features
+zone_id_95,-0.0,Yellow Taxi,Yellow Taxi history only,Matched Ridge features
+zone_id_96,-0.0,Yellow Taxi,Yellow Taxi history only,Matched Ridge features
+zone_id_97,-0.0,Yellow Taxi,Yellow Taxi history only,Matched Ridge features
+zone_id_98,-0.0,Yellow Taxi,Yellow Taxi history only,Matched Ridge features
+zone_id_99,-0.0,Yellow Taxi,Yellow Taxi history only,Matched Ridge features
+zone_id_100,0.0,Yellow Taxi,Yellow Taxi history only,Matched Ridge features
+zone_id_101,-0.0,Yellow Taxi,Yellow Taxi history only,Matched Ridge features
+zone_id_102,-0.0,Yellow Taxi,Yellow Taxi history only,Matched Ridge features
+zone_id_103,-0.0,Yellow Taxi,Yellow Taxi history only,Matched Ridge features
+zone_id_104,-0.0,Yellow Taxi,Yellow Taxi history only,Matched Ridge features
+zone_id_105,-0.0,Yellow Taxi,Yellow Taxi history only,Matched Ridge features
+zone_id_106,-0.0,Yellow Taxi,Yellow Taxi history only,Matched Ridge features
+zone_id_107,0.0,Yellow Taxi,Yellow Taxi history only,Matched Ridge features
+zone_id_108,-0.0,Yellow Taxi,Yellow Taxi history only,Matched Ridge features
+zone_id_109,-0.0,Yellow Taxi,Yellow Taxi history only,Matched Ridge features
+zone_id_110,-0.0,Yellow Taxi,Yellow Taxi history only,Matched Ridge features
+zone_id_111,-0.0,Yellow Taxi,Yellow Taxi history only,Matched Ridge features
+zone_id_112,-0.0,Yellow Taxi,Yellow Taxi history only,Matched Ridge features
+zone_id_113,0.0,Yellow Taxi,Yellow Taxi history only,Matched Ridge features
+zone_id_114,0.0,Yellow Taxi,Yellow Taxi history only,Matched Ridge features
+zone_id_115,-0.0,Yellow Taxi,Yellow Taxi history only,Matched Ridge features
+zone_id_116,0.0,Yellow Taxi,Yellow Taxi history only,Matched Ridge features
+zone_id_117,-0.0,Yellow Taxi,Yellow Taxi history only,Matched Ridge features
+zone_id_118,-0.0,Yellow Taxi,Yellow Taxi history only,Matched Ridge features
+zone_id_119,-0.0,Yellow Taxi,Yellow Taxi history only,Matched Ridge features
+zone_id_120,-0.0,Yellow Taxi,Yellow Taxi history only,Matched Ridge features
+zone_id_121,-0.0,Yellow Taxi,Yellow Taxi history only,Matched Ridge features
+zone_id_122,-0.0,Yellow Taxi,Yellow Taxi history only,Matched Ridge features
+zone_id_123,-0.0,Yellow Taxi,Yellow Taxi history only,Matched Ridge features
+zone_id_124,-0.0,Yellow Taxi,Yellow Taxi history only,Matched Ridge features
+zone_id_125,0.0,Yellow Taxi,Yellow Taxi history only,Matched Ridge features
+zone_id_126,-0.0,Yellow Taxi,Yellow Taxi history only,Matched Ridge features
+zone_id_127,-0.0,Yellow Taxi,Yellow Taxi history only,Matched Ridge features
+zone_id_128,-0.0,Yellow Taxi,Yellow Taxi history only,Matched Ridge features
+zone_id_129,-0.0,Yellow Taxi,Yellow Taxi history only,Matched Ridge features
+zone_id_130,-0.0,Yellow Taxi,Yellow Taxi history only,Matched Ridge features
+zone_id_131,-0.0,Yellow Taxi,Yellow Taxi history only,Matched Ridge features
+zone_id_132,0.0,Yellow Taxi,Yellow Taxi history only,Matched Ridge features
+zone_id_133,-0.0,Yellow Taxi,Yellow Taxi history only,Matched Ridge features
+zone_id_134,-0.0,Yellow Taxi,Yellow Taxi history only,Matched Ridge features
+zone_id_135,-0.0,Yellow Taxi,Yellow Taxi history only,Matched Ridge features
+zone_id_136,-0.0,Yellow Taxi,Yellow Taxi history only,Matched Ridge features
+zone_id_137,0.0,Yellow Taxi,Yellow Taxi history only,Matched Ridge features
+zone_id_138,0.0,Yellow Taxi,Yellow Taxi history only,Matched Ridge features
+zone_id_139,-0.0,Yellow Taxi,Yellow Taxi history only,Matched Ridge features
+zone_id_140,0.0,Yellow Taxi,Yellow Taxi history only,Matched Ridge features
+zone_id_141,0.0,Yellow Taxi,Yellow Taxi history only,Matched Ridge features
+zone_id_142,0.0,Yellow Taxi,Yellow Taxi history only,Matched Ridge features
+zone_id_143,0.0,Yellow Taxi,Yellow Taxi history only,Matched Ridge features
+zone_id_144,0.0,Yellow Taxi,Yellow Taxi history only,Matched Ridge features
+zone_id_145,0.0,Yellow Taxi,Yellow Taxi history only,Matched Ridge features
+zone_id_146,-0.0,Yellow Taxi,Yellow Taxi history only,Matched Ridge features
+zone_id_147,-0.0,Yellow Taxi,Yellow Taxi history only,Matched Ridge features
+zone_id_148,0.0,Yellow Taxi,Yellow Taxi history only,Matched Ridge features
+zone_id_149,-0.0,Yellow Taxi,Yellow Taxi history only,Matched Ridge features
+zone_id_150,-0.0,Yellow Taxi,Yellow Taxi history only,Matched Ridge features
+zone_id_151,0.0,Yellow Taxi,Yellow Taxi history only,Matched Ridge features
+zone_id_152,0.0,Yellow Taxi,Yellow Taxi history only,Matched Ridge features
+zone_id_153,-0.0,Yellow Taxi,Yellow Taxi history only,Matched Ridge features
+zone_id_154,-0.0,Yellow Taxi,Yellow Taxi history only,Matched Ridge features
+zone_id_155,-0.0,Yellow Taxi,Yellow Taxi history only,Matched Ridge features
+zone_id_156,-0.0,Yellow Taxi,Yellow Taxi history only,Matched Ridge features
+zone_id_157,-0.0,Yellow Taxi,Yellow Taxi history only,Matched Ridge features
+zone_id_158,0.0,Yellow Taxi,Yellow Taxi history only,Matched Ridge features
+zone_id_159,-0.0,Yellow Taxi,Yellow Taxi history only,Matched Ridge features
+zone_id_160,-0.0,Yellow Taxi,Yellow Taxi history only,Matched Ridge features
+zone_id_161,0.0,Yellow Taxi,Yellow Taxi history only,Matched Ridge features
+zone_id_162,0.0,Yellow Taxi,Yellow Taxi history only,Matched Ridge features
+zone_id_163,0.0,Yellow Taxi,Yellow Taxi history only,Matched Ridge features
+zone_id_164,0.0,Yellow Taxi,Yellow Taxi history only,Matched Ridge features
+zone_id_165,-0.0,Yellow Taxi,Yellow Taxi history only,Matched Ridge features
+zone_id_166,0.0,Yellow Taxi,Yellow Taxi history only,Matched Ridge features
+zone_id_167,-0.0,Yellow Taxi,Yellow Taxi history only,Matched Ridge features
+zone_id_168,-0.0,Yellow Taxi,Yellow Taxi history only,Matched Ridge features
+zone_id_169,-0.0,Yellow Taxi,Yellow Taxi history only,Matched Ridge features
+zone_id_170,0.0,Yellow Taxi,Yellow Taxi history only,Matched Ridge features
+zone_id_171,-0.0,Yellow Taxi,Yellow Taxi history only,Matched Ridge features
+zone_id_172,-0.0,Yellow Taxi,Yellow Taxi history only,Matched Ridge features
+zone_id_173,-0.0,Yellow Taxi,Yellow Taxi history only,Matched Ridge features
+zone_id_174,-0.0,Yellow Taxi,Yellow Taxi history only,Matched Ridge features
+zone_id_175,-0.0,Yellow Taxi,Yellow Taxi history only,Matched Ridge features
+zone_id_176,-0.0,Yellow Taxi,Yellow Taxi history only,Matched Ridge features
+zone_id_177,-0.0,Yellow Taxi,Yellow Taxi history only,Matched Ridge features
+zone_id_178,-0.0,Yellow Taxi,Yellow Taxi history only,Matched Ridge features
+zone_id_179,-0.0,Yellow Taxi,Yellow Taxi history only,Matched Ridge features
+zone_id_180,-0.0,Yellow Taxi,Yellow Taxi history only,Matched Ridge features
+zone_id_181,-0.0,Yellow Taxi,Yellow Taxi history only,Matched Ridge features
+zone_id_182,-0.0,Yellow Taxi,Yellow Taxi history only,Matched Ridge features
+zone_id_183,-0.0,Yellow Taxi,Yellow Taxi history only,Matched Ridge features
+zone_id_184,-0.0,Yellow Taxi,Yellow Taxi history only,Matched Ridge features
+zone_id_185,-0.0,Yellow Taxi,Yellow Taxi history only,Matched Ridge features
+zone_id_186,0.0,Yellow Taxi,Yellow Taxi history only,Matched Ridge features
+zone_id_187,-0.0,Yellow Taxi,Yellow Taxi history only,Matched Ridge features
+zone_id_188,-0.0,Yellow Taxi,Yellow Taxi history only,Matched Ridge features
+zone_id_189,-0.0,Yellow Taxi,Yellow Taxi history only,Matched Ridge features
+zone_id_190,-0.0,Yellow Taxi,Yellow Taxi history only,Matched Ridge features
+zone_id_191,-0.0,Yellow Taxi,Yellow Taxi history only,Matched Ridge features
+zone_id_192,-0.0,Yellow Taxi,Yellow Taxi history only,Matched Ridge features
+zone_id_193,0.0,Yellow Taxi,Yellow Taxi history only,Matched Ridge features
+zone_id_194,-0.0,Yellow Taxi,Yellow Taxi history only,Matched Ridge features
+zone_id_195,-0.0,Yellow Taxi,Yellow Taxi history only,Matched Ridge features
+zone_id_196,-0.0,Yellow Taxi,Yellow Taxi history only,Matched Ridge features
+zone_id_197,-0.0,Yellow Taxi,Yellow Taxi history only,Matched Ridge features
+zone_id_198,-0.0,Yellow Taxi,Yellow Taxi history only,Matched Ridge features
+zone_id_199,-0.0,Yellow Taxi,Yellow Taxi history only,Matched Ridge features
+zone_id_200,-0.0,Yellow Taxi,Yellow Taxi history only,Matched Ridge features
+zone_id_201,-0.0,Yellow Taxi,Yellow Taxi history only,Matched Ridge features
+zone_id_202,-0.0,Yellow Taxi,Yellow Taxi history only,Matched Ridge features
+zone_id_203,-0.0,Yellow Taxi,Yellow Taxi history only,Matched Ridge features
+zone_id_204,-0.0,Yellow Taxi,Yellow Taxi history only,Matched Ridge features
+zone_id_205,-0.0,Yellow Taxi,Yellow Taxi history only,Matched Ridge features
+zone_id_206,-0.0,Yellow Taxi,Yellow Taxi history only,Matched Ridge features
+zone_id_207,-0.0,Yellow Taxi,Yellow Taxi history only,Matched Ridge features
+zone_id_208,-0.0,Yellow Taxi,Yellow Taxi history only,Matched Ridge features
+zone_id_209,0.0,Yellow Taxi,Yellow Taxi history only,Matched Ridge features
+zone_id_210,-0.0,Yellow Taxi,Yellow Taxi history only,Matched Ridge features
+zone_id_211,0.0,Yellow Taxi,Yellow Taxi history only,Matched Ridge features
+zone_id_212,-0.0,Yellow Taxi,Yellow Taxi history only,Matched Ridge features
+zone_id_213,-0.0,Yellow Taxi,Yellow Taxi history only,Matched Ridge features
+zone_id_214,-0.0,Yellow Taxi,Yellow Taxi history only,Matched Ridge features
+zone_id_215,-0.0,Yellow Taxi,Yellow Taxi history only,Matched Ridge features
+zone_id_216,-0.0,Yellow Taxi,Yellow Taxi history only,Matched Ridge features
+zone_id_217,-0.0,Yellow Taxi,Yellow Taxi history only,Matched Ridge features
+zone_id_218,-0.0,Yellow Taxi,Yellow Taxi history only,Matched Ridge features
+zone_id_219,-0.0,Yellow Taxi,Yellow Taxi history only,Matched Ridge features
+zone_id_220,-0.0,Yellow Taxi,Yellow Taxi history only,Matched Ridge features
+zone_id_221,-0.0,Yellow Taxi,Yellow Taxi history only,Matched Ridge features
+zone_id_222,-0.0,Yellow Taxi,Yellow Taxi history only,Matched Ridge features
+zone_id_223,-0.0,Yellow Taxi,Yellow Taxi history only,Matched Ridge features
+zone_id_224,0.0,Yellow Taxi,Yellow Taxi history only,Matched Ridge features
+zone_id_225,-0.0,Yellow Taxi,Yellow Taxi history only,Matched Ridge features
+zone_id_226,0.0,Yellow Taxi,Yellow Taxi history only,Matched Ridge features
+zone_id_227,-0.0,Yellow Taxi,Yellow Taxi history only,Matched Ridge features
+zone_id_228,-0.0,Yellow Taxi,Yellow Taxi history only,Matched Ridge features
+zone_id_229,0.0,Yellow Taxi,Yellow Taxi history only,Matched Ridge features
+zone_id_230,0.0,Yellow Taxi,Yellow Taxi history only,Matched Ridge features
+zone_id_231,0.0,Yellow Taxi,Yellow Taxi history only,Matched Ridge features
+zone_id_232,0.0,Yellow Taxi,Yellow Taxi history only,Matched Ridge features
+zone_id_233,0.0,Yellow Taxi,Yellow Taxi history only,Matched Ridge features
+zone_id_234,0.0,Yellow Taxi,Yellow Taxi history only,Matched Ridge features
+zone_id_235,-0.0,Yellow Taxi,Yellow Taxi history only,Matched Ridge features
+zone_id_236,0.0,Yellow Taxi,Yellow Taxi history only,Matched Ridge features
+zone_id_237,0.0,Yellow Taxi,Yellow Taxi history only,Matched Ridge features
+zone_id_238,0.0,Yellow Taxi,Yellow Taxi history only,Matched Ridge features
+zone_id_239,0.0,Yellow Taxi,Yellow Taxi history only,Matched Ridge features
+zone_id_240,-0.0,Yellow Taxi,Yellow Taxi history only,Matched Ridge features
+zone_id_241,-0.0,Yellow Taxi,Yellow Taxi history only,Matched Ridge features
+zone_id_242,-0.0,Yellow Taxi,Yellow Taxi history only,Matched Ridge features
+zone_id_243,-0.0,Yellow Taxi,Yellow Taxi history only,Matched Ridge features
+zone_id_244,0.0,Yellow Taxi,Yellow Taxi history only,Matched Ridge features
+zone_id_245,-0.0,Yellow Taxi,Yellow Taxi history only,Matched Ridge features
+zone_id_246,0.0,Yellow Taxi,Yellow Taxi history only,Matched Ridge features
+zone_id_247,-0.0,Yellow Taxi,Yellow Taxi history only,Matched Ridge features
+zone_id_248,-0.0,Yellow Taxi,Yellow Taxi history only,Matched Ridge features
+zone_id_249,0.0,Yellow Taxi,Yellow Taxi history only,Matched Ridge features
+zone_id_250,-0.0,Yellow Taxi,Yellow Taxi history only,Matched Ridge features
+zone_id_251,-0.0,Yellow Taxi,Yellow Taxi history only,Matched Ridge features
+zone_id_252,-0.0,Yellow Taxi,Yellow Taxi history only,Matched Ridge features
+zone_id_253,-0.0,Yellow Taxi,Yellow Taxi history only,Matched Ridge features
+zone_id_254,-0.0,Yellow Taxi,Yellow Taxi history only,Matched Ridge features
+zone_id_255,-0.0,Yellow Taxi,Yellow Taxi history only,Matched Ridge features
+zone_id_256,-0.0,Yellow Taxi,Yellow Taxi history only,Matched Ridge features
+zone_id_257,-0.0,Yellow Taxi,Yellow Taxi history only,Matched Ridge features
+zone_id_258,-0.0,Yellow Taxi,Yellow Taxi history only,Matched Ridge features
+zone_id_259,-0.0,Yellow Taxi,Yellow Taxi history only,Matched Ridge features
+zone_id_260,-0.0,Yellow Taxi,Yellow Taxi history only,Matched Ridge features
+zone_id_261,0.0,Yellow Taxi,Yellow Taxi history only,Matched Ridge features
+zone_id_262,0.0,Yellow Taxi,Yellow Taxi history only,Matched Ridge features
+zone_id_263,0.0,Yellow Taxi,Yellow Taxi history only,Matched Ridge features
+hour_1,-0.0,Yellow Taxi,Yellow Taxi history only,Matched Ridge features
+hour_2,-0.0,Yellow Taxi,Yellow Taxi history only,Matched Ridge features
+hour_3,-0.0,Yellow Taxi,Yellow Taxi history only,Matched Ridge features
+hour_4,0.0,Yellow Taxi,Yellow Taxi history only,Matched Ridge features
+hour_5,0.0,Yellow Taxi,Yellow Taxi history only,Matched Ridge features
+hour_6,0.005599385872112896,Yellow Taxi,Yellow Taxi history only,Matched Ridge features
+hour_7,0.0,Yellow Taxi,Yellow Taxi history only,Matched Ridge features
+hour_8,0.0,Yellow Taxi,Yellow Taxi history only,Matched Ridge features
+hour_9,0.0,Yellow Taxi,Yellow Taxi history only,Matched Ridge features
+hour_10,0.0,Yellow Taxi,Yellow Taxi history only,Matched Ridge features
+hour_11,0.0,Yellow Taxi,Yellow Taxi history only,Matched Ridge features
+hour_12,0.0,Yellow Taxi,Yellow Taxi history only,Matched Ridge features
+hour_13,0.0,Yellow Taxi,Yellow Taxi history only,Matched Ridge features
+hour_14,0.0,Yellow Taxi,Yellow Taxi history only,Matched Ridge features
+hour_15,0.0,Yellow Taxi,Yellow Taxi history only,Matched Ridge features
+hour_16,0.0,Yellow Taxi,Yellow Taxi history only,Matched Ridge features
+hour_17,0.0,Yellow Taxi,Yellow Taxi history only,Matched Ridge features
+hour_18,0.0,Yellow Taxi,Yellow Taxi history only,Matched Ridge features
+hour_19,-0.0,Yellow Taxi,Yellow Taxi history only,Matched Ridge features
+hour_20,-0.0,Yellow Taxi,Yellow Taxi history only,Matched Ridge features
+hour_21,-0.0,Yellow Taxi,Yellow Taxi history only,Matched Ridge features
+hour_22,-0.0,Yellow Taxi,Yellow Taxi history only,Matched Ridge features
+hour_23,-0.0,Yellow Taxi,Yellow Taxi history only,Matched Ridge features
+day_of_week_1,0.0,Yellow Taxi,Yellow Taxi history only,Matched Ridge features
+day_of_week_2,0.0,Yellow Taxi,Yellow Taxi history only,Matched Ridge features
+day_of_week_3,0.0,Yellow Taxi,Yellow Taxi history only,Matched Ridge features
+day_of_week_4,0.0,Yellow Taxi,Yellow Taxi history only,Matched Ridge features
+day_of_week_5,-0.0,Yellow Taxi,Yellow Taxi history only,Matched Ridge features
+day_of_week_6,-0.0,Yellow Taxi,Yellow Taxi history only,Matched Ridge features
+log_yellow_pickups_lag_1,0.5814741696226261,Yellow Taxi,Yellow Taxi history only,Matched Ridge features
+log_yellow_pickups_lag_24,0.4581238849303319,Yellow Taxi,Yellow Taxi history only,Matched Ridge features
+log_yellow_pickups_lag_168,0.5190278692710095,Yellow Taxi,Yellow Taxi history only,Matched Ridge features
+Intercept,0.9250271904125821,Yellow Taxi,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_3,-0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_4,0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_5,0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_6,-0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_7,-0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_8,0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_9,-0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_10,-0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_11,-0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_12,0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_13,0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_14,-0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_15,-0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_16,-0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_17,-0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_18,-0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_19,-0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_20,-0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_21,-0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_22,-0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_23,-0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_24,0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_25,-0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_26,-0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_27,0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_28,-0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_29,-0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_30,0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_31,0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_32,-0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_33,-0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_34,-0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_35,-0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_36,-0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_37,-0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_38,-0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_39,-0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_40,-0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_41,0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_42,-0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_43,0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_44,0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_45,0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_46,0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_47,-0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_48,0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_49,-0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_50,0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_51,-0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_52,-0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_53,-0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_54,-0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_55,-0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_56,-0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_57,0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_58,0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_59,0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_60,-0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_61,-0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_62,-0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_63,-0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_64,-0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_65,-0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_66,-0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_67,-0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_68,0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_69,-0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_70,0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_71,-0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_72,-0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_73,-0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_74,0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_75,0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_76,-0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_77,-0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_78,-0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_79,0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_80,-0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_81,-0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_82,-0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_83,-0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_84,0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_85,-0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_86,-0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_87,0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_88,0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_89,-0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_90,0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_91,-0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_92,-0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_93,0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_94,-0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_95,-0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_96,0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_97,-0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_98,-0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_99,0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_100,0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_101,-0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_102,-0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_103,0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_104,0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_105,0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_106,-0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_107,0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_108,-0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_109,-0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_110,0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_111,0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_112,-0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_113,0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_114,0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_115,-0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_116,-0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_117,-0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_118,-0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_119,-0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_120,0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_121,-0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_122,-0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_123,-0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_124,-0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_125,0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_126,-0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_127,-0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_128,0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_129,-0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_130,-0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_131,-0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_132,0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_133,-0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_134,-0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_135,-0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_136,-0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_137,0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_138,0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_139,-0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_140,0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_141,0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_142,0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_143,0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_144,0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_145,-0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_146,-0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_147,-0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_148,0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_149,-0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_150,-0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_151,0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_152,0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_153,-0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_154,0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_155,-0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_156,-0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_157,-0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_158,0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_159,-0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_160,-0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_161,0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_162,0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_163,0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_164,0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_165,-0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_166,0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_167,-0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_168,-0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_169,-0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_170,0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_171,-0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_172,-0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_173,-0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_174,-0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_175,-0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_176,0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_177,-0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_178,-0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_179,-0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_180,-0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_181,-0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_182,-0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_183,-0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_184,0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_185,-0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_186,0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_187,-0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_188,-0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_189,-0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_190,0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_191,-0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_192,-0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_193,0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_194,0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_195,-0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_196,-0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_197,-0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_198,-0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_199,0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_200,-0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_201,-0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_202,-0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_203,-0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_204,0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_205,-0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_206,-0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_207,0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_208,-0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_209,0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_210,-0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_211,0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_212,-0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_213,-0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_214,-0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_215,-0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_216,-0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_217,-0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_218,-0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_219,-0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_220,-0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_221,-0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_222,-0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_223,-0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_224,0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_225,-0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_226,-0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_227,-0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_228,-0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_229,0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_230,0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_231,0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_232,0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_233,0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_234,0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_235,-0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_236,0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_237,0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_238,0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_239,0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_240,-0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_241,-0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_242,-0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_243,-0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_244,-0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_245,-0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_246,0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_247,-0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_248,-0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_249,0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_250,-0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_251,-0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_252,-0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_253,0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_254,-0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_255,-0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_256,-0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_257,-0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_258,-0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_259,-0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_260,-0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_261,0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_262,0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_263,0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Matched Ridge features
+hour_1,-0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Matched Ridge features
+hour_2,-0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Matched Ridge features
+hour_3,-0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Matched Ridge features
+hour_4,0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Matched Ridge features
+hour_5,0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Matched Ridge features
+hour_6,0.006856036722307629,Yellow Taxi,Yellow Taxi + HVFHV history,Matched Ridge features
+hour_7,0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Matched Ridge features
+hour_8,0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Matched Ridge features
+hour_9,0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Matched Ridge features
+hour_10,0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Matched Ridge features
+hour_11,0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Matched Ridge features
+hour_12,0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Matched Ridge features
+hour_13,0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Matched Ridge features
+hour_14,0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Matched Ridge features
+hour_15,-0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Matched Ridge features
+hour_16,0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Matched Ridge features
+hour_17,-0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Matched Ridge features
+hour_18,-0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Matched Ridge features
+hour_19,-0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Matched Ridge features
+hour_20,-0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Matched Ridge features
+hour_21,-0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Matched Ridge features
+hour_22,-0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Matched Ridge features
+hour_23,-0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Matched Ridge features
+day_of_week_1,0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Matched Ridge features
+day_of_week_2,0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Matched Ridge features
+day_of_week_3,0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Matched Ridge features
+day_of_week_4,0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Matched Ridge features
+day_of_week_5,-0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Matched Ridge features
+day_of_week_6,-0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Matched Ridge features
+log_yellow_pickups_lag_1,0.5798809638541882,Yellow Taxi,Yellow Taxi + HVFHV history,Matched Ridge features
+log_yellow_pickups_lag_24,0.4570440833890612,Yellow Taxi,Yellow Taxi + HVFHV history,Matched Ridge features
+log_yellow_pickups_lag_168,0.5153809880310701,Yellow Taxi,Yellow Taxi + HVFHV history,Matched Ridge features
+log_fhvhv_pickups_lag_1,0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Matched Ridge features
+log_fhvhv_pickups_lag_24,-0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Matched Ridge features
+log_fhvhv_pickups_lag_168,0.01255406099016522,Yellow Taxi,Yellow Taxi + HVFHV history,Matched Ridge features
+Intercept,3.7565500570716157,HVFHV,HVFHV history only,Matched Ridge features
+zone_id_3,-0.0,HVFHV,HVFHV history only,Matched Ridge features
+zone_id_4,0.0,HVFHV,HVFHV history only,Matched Ridge features
+zone_id_5,-0.01176007616027591,HVFHV,HVFHV history only,Matched Ridge features
+zone_id_6,-0.006407761955706406,HVFHV,HVFHV history only,Matched Ridge features
+zone_id_7,0.003713287821342414,HVFHV,HVFHV history only,Matched Ridge features
+zone_id_8,-0.024591840971770945,HVFHV,HVFHV history only,Matched Ridge features
+zone_id_9,-0.0025011857718398004,HVFHV,HVFHV history only,Matched Ridge features
+zone_id_10,0.0,HVFHV,HVFHV history only,Matched Ridge features
+zone_id_11,-0.0,HVFHV,HVFHV history only,Matched Ridge features
+zone_id_12,-0.020168166641430983,HVFHV,HVFHV history only,Matched Ridge features
+zone_id_13,-0.0,HVFHV,HVFHV history only,Matched Ridge features
+zone_id_14,0.0,HVFHV,HVFHV history only,Matched Ridge features
+zone_id_15,-0.00430037475419962,HVFHV,HVFHV history only,Matched Ridge features
+zone_id_16,-0.0,HVFHV,HVFHV history only,Matched Ridge features
+zone_id_17,0.0016892929103957536,HVFHV,HVFHV history only,Matched Ridge features
+zone_id_18,0.0,HVFHV,HVFHV history only,Matched Ridge features
+zone_id_19,-0.0014324810800494855,HVFHV,HVFHV history only,Matched Ridge features
+zone_id_20,0.0,HVFHV,HVFHV history only,Matched Ridge features
+zone_id_21,-0.0,HVFHV,HVFHV history only,Matched Ridge features
+zone_id_22,0.0,HVFHV,HVFHV history only,Matched Ridge features
+zone_id_23,-0.0,HVFHV,HVFHV history only,Matched Ridge features
+zone_id_24,-0.0,HVFHV,HVFHV history only,Matched Ridge features
+zone_id_25,0.0,HVFHV,HVFHV history only,Matched Ridge features
+zone_id_26,0.0,HVFHV,HVFHV history only,Matched Ridge features
+zone_id_27,-0.022334463606695436,HVFHV,HVFHV history only,Matched Ridge features
+zone_id_28,-0.0,HVFHV,HVFHV history only,Matched Ridge features
+zone_id_29,-0.0,HVFHV,HVFHV history only,Matched Ridge features
+zone_id_30,-0.022933629635645256,HVFHV,HVFHV history only,Matched Ridge features
+zone_id_31,-0.009145710789159172,HVFHV,HVFHV history only,Matched Ridge features
+zone_id_32,-0.0,HVFHV,HVFHV history only,Matched Ridge features
+zone_id_33,0.0,HVFHV,HVFHV history only,Matched Ridge features
+zone_id_34,-0.00273159739630918,HVFHV,HVFHV history only,Matched Ridge features
+zone_id_35,0.0,HVFHV,HVFHV history only,Matched Ridge features
+zone_id_36,0.0007522256827854349,HVFHV,HVFHV history only,Matched Ridge features
+zone_id_37,0.004052254115907394,HVFHV,HVFHV history only,Matched Ridge features
+zone_id_38,-0.0,HVFHV,HVFHV history only,Matched Ridge features
+zone_id_39,0.00140713089503988,HVFHV,HVFHV history only,Matched Ridge features
+zone_id_40,-0.0,HVFHV,HVFHV history only,Matched Ridge features
+zone_id_41,0.0,HVFHV,HVFHV history only,Matched Ridge features
+zone_id_42,0.0031017601942660454,HVFHV,HVFHV history only,Matched Ridge features
+zone_id_43,-0.00034532270573652495,HVFHV,HVFHV history only,Matched Ridge features
+zone_id_44,-0.009249993211290624,HVFHV,HVFHV history only,Matched Ridge features
+zone_id_45,-0.0,HVFHV,HVFHV history only,Matched Ridge features
+zone_id_46,-0.01557295873379969,HVFHV,HVFHV history only,Matched Ridge features
+zone_id_47,0.0,HVFHV,HVFHV history only,Matched Ridge features
+zone_id_48,0.003290442731087993,HVFHV,HVFHV history only,Matched Ridge features
+zone_id_49,0.0,HVFHV,HVFHV history only,Matched Ridge features
+zone_id_50,0.0,HVFHV,HVFHV history only,Matched Ridge features
+zone_id_51,0.0,HVFHV,HVFHV history only,Matched Ridge features
+zone_id_52,-0.0,HVFHV,HVFHV history only,Matched Ridge features
+zone_id_53,-0.0,HVFHV,HVFHV history only,Matched Ridge features
+zone_id_54,-0.007468906434208921,HVFHV,HVFHV history only,Matched Ridge features
+zone_id_55,-0.0,HVFHV,HVFHV history only,Matched Ridge features
+zone_id_56,0.0,HVFHV,HVFHV history only,Matched Ridge features
+zone_id_57,-0.011287861422219643,HVFHV,HVFHV history only,Matched Ridge features
+zone_id_58,-0.010141429541075353,HVFHV,HVFHV history only,Matched Ridge features
+zone_id_59,-0.01998000418263636,HVFHV,HVFHV history only,Matched Ridge features
+zone_id_60,-0.0,HVFHV,HVFHV history only,Matched Ridge features
+zone_id_61,0.0062527959426131804,HVFHV,HVFHV history only,Matched Ridge features
+zone_id_62,0.0,HVFHV,HVFHV history only,Matched Ridge features
+zone_id_63,0.0,HVFHV,HVFHV history only,Matched Ridge features
+zone_id_64,-0.004892911752788709,HVFHV,HVFHV history only,Matched Ridge features
+zone_id_65,0.0,HVFHV,HVFHV history only,Matched Ridge features
+zone_id_66,0.0,HVFHV,HVFHV history only,Matched Ridge features
+zone_id_67,-0.0,HVFHV,HVFHV history only,Matched Ridge features
+zone_id_68,0.003708241827072169,HVFHV,HVFHV history only,Matched Ridge features
+zone_id_69,0.0,HVFHV,HVFHV history only,Matched Ridge features
+zone_id_70,0.0,HVFHV,HVFHV history only,Matched Ridge features
+zone_id_71,0.0,HVFHV,HVFHV history only,Matched Ridge features
+zone_id_72,0.0,HVFHV,HVFHV history only,Matched Ridge features
+zone_id_73,-0.0001153695587888706,HVFHV,HVFHV history only,Matched Ridge features
+zone_id_74,0.0007901455562608964,HVFHV,HVFHV history only,Matched Ridge features
+zone_id_75,0.0,HVFHV,HVFHV history only,Matched Ridge features
+zone_id_76,0.004810224294611638,HVFHV,HVFHV history only,Matched Ridge features
+zone_id_77,0.0,HVFHV,HVFHV history only,Matched Ridge features
+zone_id_78,0.0,HVFHV,HVFHV history only,Matched Ridge features
+zone_id_79,0.0037849097205008746,HVFHV,HVFHV history only,Matched Ridge features
+zone_id_80,0.00010346059303097996,HVFHV,HVFHV history only,Matched Ridge features
+zone_id_81,0.0,HVFHV,HVFHV history only,Matched Ridge features
+zone_id_82,0.0014594122526531076,HVFHV,HVFHV history only,Matched Ridge features
+zone_id_83,-0.0,HVFHV,HVFHV history only,Matched Ridge features
+zone_id_84,-0.008148678421735497,HVFHV,HVFHV history only,Matched Ridge features
+zone_id_85,0.0,HVFHV,HVFHV history only,Matched Ridge features
+zone_id_86,-0.0,HVFHV,HVFHV history only,Matched Ridge features
+zone_id_87,0.0,HVFHV,HVFHV history only,Matched Ridge features
+zone_id_88,-0.0,HVFHV,HVFHV history only,Matched Ridge features
+zone_id_89,0.0017963562055406507,HVFHV,HVFHV history only,Matched Ridge features
+zone_id_90,0.0,HVFHV,HVFHV history only,Matched Ridge features
+zone_id_91,0.0,HVFHV,HVFHV history only,Matched Ridge features
+zone_id_92,0.0,HVFHV,HVFHV history only,Matched Ridge features
+zone_id_93,-0.007991061053453883,HVFHV,HVFHV history only,Matched Ridge features
+zone_id_94,-0.0,HVFHV,HVFHV history only,Matched Ridge features
+zone_id_95,0.0,HVFHV,HVFHV history only,Matched Ridge features
+zone_id_96,-0.01773056029377384,HVFHV,HVFHV history only,Matched Ridge features
+zone_id_97,0.0,HVFHV,HVFHV history only,Matched Ridge features
+zone_id_98,-0.0026886105019784923,HVFHV,HVFHV history only,Matched Ridge features
+zone_id_99,-0.02605521885736294,HVFHV,HVFHV history only,Matched Ridge features
+zone_id_100,0.0,HVFHV,HVFHV history only,Matched Ridge features
+zone_id_101,-0.002175432999957734,HVFHV,HVFHV history only,Matched Ridge features
+zone_id_102,-0.0,HVFHV,HVFHV history only,Matched Ridge features
+zone_id_103,-0.029396421743915775,HVFHV,HVFHV history only,Matched Ridge features
+zone_id_104,-0.029396421977819297,HVFHV,HVFHV history only,Matched Ridge features
+zone_id_105,-0.029367157486788434,HVFHV,HVFHV history only,Matched Ridge features
+zone_id_106,-0.0,HVFHV,HVFHV history only,Matched Ridge features
+zone_id_107,0.0,HVFHV,HVFHV history only,Matched Ridge features
+zone_id_108,-0.0,HVFHV,HVFHV history only,Matched Ridge features
+zone_id_109,-0.004815825332196821,HVFHV,HVFHV history only,Matched Ridge features
+zone_id_110,-0.029125499123357157,HVFHV,HVFHV history only,Matched Ridge features
+zone_id_111,-0.02576862043062921,HVFHV,HVFHV history only,Matched Ridge features
+zone_id_112,0.0012996820828173332,HVFHV,HVFHV history only,Matched Ridge features
+zone_id_113,0.0,HVFHV,HVFHV history only,Matched Ridge features
+zone_id_114,0.0,HVFHV,HVFHV history only,Matched Ridge features
+zone_id_115,-0.002672542002963698,HVFHV,HVFHV history only,Matched Ridge features
+zone_id_116,0.0,HVFHV,HVFHV history only,Matched Ridge features
+zone_id_117,-0.0,HVFHV,HVFHV history only,Matched Ridge features
+zone_id_118,-0.0024049607615875927,HVFHV,HVFHV history only,Matched Ridge features
+zone_id_119,0.0,HVFHV,HVFHV history only,Matched Ridge features
+zone_id_120,-0.018776851846577885,HVFHV,HVFHV history only,Matched Ridge features
+zone_id_121,-0.0,HVFHV,HVFHV history only,Matched Ridge features
+zone_id_122,-0.0,HVFHV,HVFHV history only,Matched Ridge features
+zone_id_123,-0.0,HVFHV,HVFHV history only,Matched Ridge features
+zone_id_124,-0.0,HVFHV,HVFHV history only,Matched Ridge features
+zone_id_125,-0.0,HVFHV,HVFHV history only,Matched Ridge features
+zone_id_126,0.0,HVFHV,HVFHV history only,Matched Ridge features
+zone_id_127,0.0,HVFHV,HVFHV history only,Matched Ridge features
+zone_id_128,-0.012127275229165714,HVFHV,HVFHV history only,Matched Ridge features
+zone_id_129,0.002877378000397343,HVFHV,HVFHV history only,Matched Ridge features
+zone_id_130,0.0019247305730824792,HVFHV,HVFHV history only,Matched Ridge features
+zone_id_131,-0.0,HVFHV,HVFHV history only,Matched Ridge features
+zone_id_132,0.008378382363258278,HVFHV,HVFHV history only,Matched Ridge features
+zone_id_133,-0.0,HVFHV,HVFHV history only,Matched Ridge features
+zone_id_134,-0.0,HVFHV,HVFHV history only,Matched Ridge features
+zone_id_135,-0.0,HVFHV,HVFHV history only,Matched Ridge features
+zone_id_136,0.0,HVFHV,HVFHV history only,Matched Ridge features
+zone_id_137,0.0,HVFHV,HVFHV history only,Matched Ridge features
+zone_id_138,0.004260487569142429,HVFHV,HVFHV history only,Matched Ridge features
+zone_id_139,-0.0,HVFHV,HVFHV history only,Matched Ridge features
+zone_id_140,0.0,HVFHV,HVFHV history only,Matched Ridge features
+zone_id_141,0.0,HVFHV,HVFHV history only,Matched Ridge features
+zone_id_142,0.0,HVFHV,HVFHV history only,Matched Ridge features
+zone_id_143,0.0,HVFHV,HVFHV history only,Matched Ridge features
+zone_id_144,0.0,HVFHV,HVFHV history only,Matched Ridge features
+zone_id_145,0.0014717729583847985,HVFHV,HVFHV history only,Matched Ridge features
+zone_id_146,-0.0,HVFHV,HVFHV history only,Matched Ridge features
+zone_id_147,-0.0,HVFHV,HVFHV history only,Matched Ridge features
+zone_id_148,0.002275389224338544,HVFHV,HVFHV history only,Matched Ridge features
+zone_id_149,-0.0,HVFHV,HVFHV history only,Matched Ridge features
+zone_id_150,-0.0004878423389972277,HVFHV,HVFHV history only,Matched Ridge features
+zone_id_151,0.0,HVFHV,HVFHV history only,Matched Ridge features
+zone_id_152,-0.0,HVFHV,HVFHV history only,Matched Ridge features
+zone_id_153,-0.0015785434659288144,HVFHV,HVFHV history only,Matched Ridge features
+zone_id_154,-0.019595415036495152,HVFHV,HVFHV history only,Matched Ridge features
+zone_id_155,-0.0,HVFHV,HVFHV history only,Matched Ridge features
+zone_id_156,-0.0,HVFHV,HVFHV history only,Matched Ridge features
+zone_id_157,0.0,HVFHV,HVFHV history only,Matched Ridge features
+zone_id_158,0.0,HVFHV,HVFHV history only,Matched Ridge features
+zone_id_159,0.0,HVFHV,HVFHV history only,Matched Ridge features
+zone_id_160,-0.0,HVFHV,HVFHV history only,Matched Ridge features
+zone_id_161,0.0023460860018956527,HVFHV,HVFHV history only,Matched Ridge features
+zone_id_162,0.0,HVFHV,HVFHV history only,Matched Ridge features
+zone_id_163,0.0001503440684762212,HVFHV,HVFHV history only,Matched Ridge features
+zone_id_164,0.003775530545716452,HVFHV,HVFHV history only,Matched Ridge features
+zone_id_165,-0.0,HVFHV,HVFHV history only,Matched Ridge features
+zone_id_166,0.0,HVFHV,HVFHV history only,Matched Ridge features
+zone_id_167,0.0,HVFHV,HVFHV history only,Matched Ridge features
+zone_id_168,0.0,HVFHV,HVFHV history only,Matched Ridge features
+zone_id_169,0.0,HVFHV,HVFHV history only,Matched Ridge features
+zone_id_170,0.0009462164314477699,HVFHV,HVFHV history only,Matched Ridge features
+zone_id_171,-0.0,HVFHV,HVFHV history only,Matched Ridge features
+zone_id_172,-0.006073776283700993,HVFHV,HVFHV history only,Matched Ridge features
+zone_id_173,0.0,HVFHV,HVFHV history only,Matched Ridge features
+zone_id_174,0.0,HVFHV,HVFHV history only,Matched Ridge features
+zone_id_175,-0.0032228668149477625,HVFHV,HVFHV history only,Matched Ridge features
+zone_id_176,-0.010014525190426794,HVFHV,HVFHV history only,Matched Ridge features
+zone_id_177,0.0,HVFHV,HVFHV history only,Matched Ridge features
+zone_id_178,-0.0019949063258543425,HVFHV,HVFHV history only,Matched Ridge features
+zone_id_179,0.0,HVFHV,HVFHV history only,Matched Ridge features
+zone_id_180,-0.0,HVFHV,HVFHV history only,Matched Ridge features
+zone_id_181,0.0018034698499636958,HVFHV,HVFHV history only,Matched Ridge features
+zone_id_182,-0.0,HVFHV,HVFHV history only,Matched Ridge features
+zone_id_183,-0.0,HVFHV,HVFHV history only,Matched Ridge features
+zone_id_184,-0.012931044206051803,HVFHV,HVFHV history only,Matched Ridge features
+zone_id_185,0.0,HVFHV,HVFHV history only,Matched Ridge features
+zone_id_186,0.0,HVFHV,HVFHV history only,Matched Ridge features
+zone_id_187,-0.004441011416633214,HVFHV,HVFHV history only,Matched Ridge features
+zone_id_188,0.0013639959455635962,HVFHV,HVFHV history only,Matched Ridge features
+zone_id_189,0.0,HVFHV,HVFHV history only,Matched Ridge features
+zone_id_190,-0.007849211981642224,HVFHV,HVFHV history only,Matched Ridge features
+zone_id_191,0.0,HVFHV,HVFHV history only,Matched Ridge features
+zone_id_192,-0.0,HVFHV,HVFHV history only,Matched Ridge features
+zone_id_193,-0.0,HVFHV,HVFHV history only,Matched Ridge features
+zone_id_194,-0.01695099844159184,HVFHV,HVFHV history only,Matched Ridge features
+zone_id_195,-0.0,HVFHV,HVFHV history only,Matched Ridge features
+zone_id_196,-0.0,HVFHV,HVFHV history only,Matched Ridge features
+zone_id_197,0.0,HVFHV,HVFHV history only,Matched Ridge features
+zone_id_198,0.0,HVFHV,HVFHV history only,Matched Ridge features
+zone_id_199,-0.029320743328944274,HVFHV,HVFHV history only,Matched Ridge features
+zone_id_200,-0.0,HVFHV,HVFHV history only,Matched Ridge features
+zone_id_201,-0.003980588019479118,HVFHV,HVFHV history only,Matched Ridge features
+zone_id_202,-0.002713519168329181,HVFHV,HVFHV history only,Matched Ridge features
+zone_id_203,-0.0,HVFHV,HVFHV history only,Matched Ridge features
+zone_id_204,-0.012781063356951488,HVFHV,HVFHV history only,Matched Ridge features
+zone_id_205,0.0,HVFHV,HVFHV history only,Matched Ridge features
+zone_id_206,-0.0,HVFHV,HVFHV history only,Matched Ridge features
+zone_id_207,-0.01866904883753084,HVFHV,HVFHV history only,Matched Ridge features
+zone_id_208,0.0,HVFHV,HVFHV history only,Matched Ridge features
+zone_id_209,-0.0,HVFHV,HVFHV history only,Matched Ridge features
+zone_id_210,0.0,HVFHV,HVFHV history only,Matched Ridge features
+zone_id_211,0.0,HVFHV,HVFHV history only,Matched Ridge features
+zone_id_212,0.0,HVFHV,HVFHV history only,Matched Ridge features
+zone_id_213,0.0,HVFHV,HVFHV history only,Matched Ridge features
+zone_id_214,-0.0037306757883051743,HVFHV,HVFHV history only,Matched Ridge features
+zone_id_215,0.0,HVFHV,HVFHV history only,Matched Ridge features
+zone_id_216,0.000583164223819702,HVFHV,HVFHV history only,Matched Ridge features
+zone_id_217,-0.0,HVFHV,HVFHV history only,Matched Ridge features
+zone_id_218,-0.0,HVFHV,HVFHV history only,Matched Ridge features
+zone_id_219,-0.0,HVFHV,HVFHV history only,Matched Ridge features
+zone_id_220,0.0,HVFHV,HVFHV history only,Matched Ridge features
+zone_id_221,-0.0,HVFHV,HVFHV history only,Matched Ridge features
+zone_id_222,-0.0,HVFHV,HVFHV history only,Matched Ridge features
+zone_id_223,0.0,HVFHV,HVFHV history only,Matched Ridge features
+zone_id_224,-0.0,HVFHV,HVFHV history only,Matched Ridge features
+zone_id_225,0.002049833900555181,HVFHV,HVFHV history only,Matched Ridge features
+zone_id_226,0.0,HVFHV,HVFHV history only,Matched Ridge features
+zone_id_227,-0.0,HVFHV,HVFHV history only,Matched Ridge features
+zone_id_228,0.0,HVFHV,HVFHV history only,Matched Ridge features
+zone_id_229,0.0,HVFHV,HVFHV history only,Matched Ridge features
+zone_id_230,0.0014070458892464358,HVFHV,HVFHV history only,Matched Ridge features
+zone_id_231,0.0012664553592424573,HVFHV,HVFHV history only,Matched Ridge features
+zone_id_232,0.0,HVFHV,HVFHV history only,Matched Ridge features
+zone_id_233,0.0,HVFHV,HVFHV history only,Matched Ridge features
+zone_id_234,0.0011421840583372214,HVFHV,HVFHV history only,Matched Ridge features
+zone_id_235,0.0,HVFHV,HVFHV history only,Matched Ridge features
+zone_id_236,0.0,HVFHV,HVFHV history only,Matched Ridge features
+zone_id_237,0.0,HVFHV,HVFHV history only,Matched Ridge features
+zone_id_238,0.0,HVFHV,HVFHV history only,Matched Ridge features
+zone_id_239,0.0,HVFHV,HVFHV history only,Matched Ridge features
+zone_id_240,-0.004125342254190561,HVFHV,HVFHV history only,Matched Ridge features
+zone_id_241,0.0,HVFHV,HVFHV history only,Matched Ridge features
+zone_id_242,0.0,HVFHV,HVFHV history only,Matched Ridge features
+zone_id_243,0.0,HVFHV,HVFHV history only,Matched Ridge features
+zone_id_244,0.0016755858200428915,HVFHV,HVFHV history only,Matched Ridge features
+zone_id_245,-0.002720053330613984,HVFHV,HVFHV history only,Matched Ridge features
+zone_id_246,0.002238771801787387,HVFHV,HVFHV history only,Matched Ridge features
+zone_id_247,0.0,HVFHV,HVFHV history only,Matched Ridge features
+zone_id_248,-0.0,HVFHV,HVFHV history only,Matched Ridge features
+zone_id_249,0.00048472927295784755,HVFHV,HVFHV history only,Matched Ridge features
+zone_id_250,-0.0,HVFHV,HVFHV history only,Matched Ridge features
+zone_id_251,-0.003130667925187944,HVFHV,HVFHV history only,Matched Ridge features
+zone_id_252,-0.0,HVFHV,HVFHV history only,Matched Ridge features
+zone_id_253,-0.025994948719690297,HVFHV,HVFHV history only,Matched Ridge features
+zone_id_254,0.0,HVFHV,HVFHV history only,Matched Ridge features
+zone_id_255,0.0012079220355377665,HVFHV,HVFHV history only,Matched Ridge features
+zone_id_256,0.0009090986803194704,HVFHV,HVFHV history only,Matched Ridge features
+zone_id_257,-0.0,HVFHV,HVFHV history only,Matched Ridge features
+zone_id_258,0.0,HVFHV,HVFHV history only,Matched Ridge features
+zone_id_259,0.0,HVFHV,HVFHV history only,Matched Ridge features
+zone_id_260,0.0,HVFHV,HVFHV history only,Matched Ridge features
+zone_id_261,0.0,HVFHV,HVFHV history only,Matched Ridge features
+zone_id_262,0.0,HVFHV,HVFHV history only,Matched Ridge features
+zone_id_263,0.0,HVFHV,HVFHV history only,Matched Ridge features
+hour_1,-0.06291733026040822,HVFHV,HVFHV history only,Matched Ridge features
+hour_2,-0.032156292161680686,HVFHV,HVFHV history only,Matched Ridge features
+hour_3,0.04725136823265051,HVFHV,HVFHV history only,Matched Ridge features
+hour_4,0.19585194418688529,HVFHV,HVFHV history only,Matched Ridge features
+hour_5,0.2237257899685362,HVFHV,HVFHV history only,Matched Ridge features
+hour_6,0.2872092036659449,HVFHV,HVFHV history only,Matched Ridge features
+hour_7,0.2754549767589084,HVFHV,HVFHV history only,Matched Ridge features
+hour_8,0.20429345531144322,HVFHV,HVFHV history only,Matched Ridge features
+hour_9,0.10357635748873667,HVFHV,HVFHV history only,Matched Ridge features
+hour_10,0.09130360887533809,HVFHV,HVFHV history only,Matched Ridge features
+hour_11,0.11542196692710222,HVFHV,HVFHV history only,Matched Ridge features
+hour_12,0.12968540197426445,HVFHV,HVFHV history only,Matched Ridge features
+hour_13,0.14226321120887586,HVFHV,HVFHV history only,Matched Ridge features
+hour_14,0.15957612265924867,HVFHV,HVFHV history only,Matched Ridge features
+hour_15,0.13174019808983092,HVFHV,HVFHV history only,Matched Ridge features
+hour_16,0.12819395743334283,HVFHV,HVFHV history only,Matched Ridge features
+hour_17,0.1550944608171574,HVFHV,HVFHV history only,Matched Ridge features
+hour_18,0.1252924310881989,HVFHV,HVFHV history only,Matched Ridge features
+hour_19,0.09429452698456024,HVFHV,HVFHV history only,Matched Ridge features
+hour_20,0.09056873286511422,HVFHV,HVFHV history only,Matched Ridge features
+hour_21,0.10129259827370633,HVFHV,HVFHV history only,Matched Ridge features
+hour_22,0.10908240431683461,HVFHV,HVFHV history only,Matched Ridge features
+hour_23,0.06730597605609714,HVFHV,HVFHV history only,Matched Ridge features
+day_of_week_1,0.03688678972005329,HVFHV,HVFHV history only,Matched Ridge features
+day_of_week_2,0.04835938364229981,HVFHV,HVFHV history only,Matched Ridge features
+day_of_week_3,0.05056495320937925,HVFHV,HVFHV history only,Matched Ridge features
+day_of_week_4,0.0665120920740095,HVFHV,HVFHV history only,Matched Ridge features
+day_of_week_5,0.05167654465025739,HVFHV,HVFHV history only,Matched Ridge features
+day_of_week_6,0.004782419674856077,HVFHV,HVFHV history only,Matched Ridge features
+log_fhvhv_pickups_lag_1,0.6247484990293625,HVFHV,HVFHV history only,Matched Ridge features
+log_fhvhv_pickups_lag_24,0.27851436880363367,HVFHV,HVFHV history only,Matched Ridge features
+log_fhvhv_pickups_lag_168,0.5388669769099447,HVFHV,HVFHV history only,Matched Ridge features
+Intercept,3.7541253944822888,HVFHV,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_3,0.000801059532117651,HVFHV,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_4,0.0,HVFHV,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_5,-0.036279157540025565,HVFHV,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_6,-0.020339144775067066,HVFHV,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_7,0.029371472039217462,HVFHV,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_8,-0.07384280845383295,HVFHV,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_9,-0.007861794872409728,HVFHV,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_10,0.005519460645895496,HVFHV,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_11,-0.0011318541085275473,HVFHV,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_12,-0.06692458164693608,HVFHV,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_13,-0.004966273844251537,HVFHV,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_14,0.021850229435696873,HVFHV,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_15,-0.014094271428291956,HVFHV,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_16,0.0,HVFHV,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_17,0.0327103966996602,HVFHV,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_18,0.020721155762895377,HVFHV,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_19,-0.007373269431245209,HVFHV,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_20,0.008842932955436386,HVFHV,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_21,0.00459125673575772,HVFHV,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_22,0.011117047512468272,HVFHV,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_23,-0.0,HVFHV,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_24,-0.021789137900313355,HVFHV,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_25,0.015769443786201123,HVFHV,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_26,0.018403166726723968,HVFHV,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_27,-0.06849595650490278,HVFHV,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_28,0.0017324760963629935,HVFHV,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_29,0.0,HVFHV,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_30,-0.06958491298474656,HVFHV,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_31,-0.03059619308204954,HVFHV,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_32,0.004239810603027164,HVFHV,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_33,0.005689018102160108,HVFHV,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_34,-0.014011945987983028,HVFHV,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_35,0.027128122224014412,HVFHV,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_36,0.03262382793878156,HVFHV,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_37,0.04070799405436631,HVFHV,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_38,-0.0,HVFHV,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_39,0.031495711694537576,HVFHV,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_40,0.0,HVFHV,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_41,0.002224288363370162,HVFHV,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_42,0.022737612489387153,HVFHV,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_43,-0.0466523081846399,HVFHV,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_44,-0.028470482951820746,HVFHV,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_45,-0.000736098815496045,HVFHV,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_46,-0.04627114333284024,HVFHV,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_47,0.012173587000065933,HVFHV,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_48,-0.002493890192461793,HVFHV,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_49,0.022063408494262155,HVFHV,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_50,-0.0,HVFHV,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_51,0.012834700191246776,HVFHV,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_52,-0.0012851227221872055,HVFHV,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_53,-0.0,HVFHV,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_54,-0.021434051501873226,HVFHV,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_55,0.004525872934191647,HVFHV,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_56,0.00872361391821991,HVFHV,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_57,-0.03735130015329036,HVFHV,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_58,-0.031196889215589857,HVFHV,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_59,-0.057209278504556496,HVFHV,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_60,0.0025103753564090668,HVFHV,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_61,0.043306483170541026,HVFHV,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_62,0.01322632474654905,HVFHV,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_63,0.011874435495157709,HVFHV,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_64,-0.015868885360370448,HVFHV,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_65,0.006431974987710123,HVFHV,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_66,0.0031442903147394716,HVFHV,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_67,0.0,HVFHV,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_68,-0.0,HVFHV,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_69,0.021629972360431616,HVFHV,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_70,-0.010621288355638404,HVFHV,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_71,0.019024163265461608,HVFHV,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_72,0.02324481970384048,HVFHV,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_73,-0.001797614264994956,HVFHV,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_74,0.00601330535408518,HVFHV,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_75,-0.0,HVFHV,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_76,0.04113649166352993,HVFHV,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_77,0.009256667423334192,HVFHV,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_78,0.01951791561685267,HVFHV,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_79,-0.0,HVFHV,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_80,0.028124086254494356,HVFHV,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_81,0.008118244028842947,HVFHV,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_82,0.030080410571541996,HVFHV,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_83,0.0015344068292662799,HVFHV,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_84,-0.024626779289832777,HVFHV,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_85,0.010880141284447942,HVFHV,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_86,0.0,HVFHV,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_87,-0.0,HVFHV,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_88,-0.009307336617490218,HVFHV,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_89,0.03230442072195954,HVFHV,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_90,-0.006147826916059085,HVFHV,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_91,0.021189453690678886,HVFHV,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_92,0.024035803948874404,HVFHV,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_93,-0.03146394042056086,HVFHV,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_94,0.0009950735909895834,HVFHV,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_95,0.02537630832733332,HVFHV,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_96,-0.05291826344224525,HVFHV,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_97,0.01743680285167572,HVFHV,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_98,-0.007808397577073098,HVFHV,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_99,-0.07804422877829674,HVFHV,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_100,-0.010836061845729017,HVFHV,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_101,-0.007621614828861907,HVFHV,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_102,0.003095165005786655,HVFHV,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_103,-0.08714053444890596,HVFHV,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_104,-0.0871405342248336,HVFHV,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_105,-0.08706312403853243,HVFHV,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_106,0.0,HVFHV,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_107,-0.006348517755770667,HVFHV,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_108,-0.0,HVFHV,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_109,-0.014969042398288569,HVFHV,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_110,-0.08638427933225543,HVFHV,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_111,-0.0750618989536586,HVFHV,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_112,0.031409969257679686,HVFHV,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_113,-0.005921332921868004,HVFHV,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_114,-0.005107737317068149,HVFHV,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_115,-0.008768786514692442,HVFHV,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_116,0.006882731781808999,HVFHV,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_117,0.0,HVFHV,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_118,-0.00582771089393379,HVFHV,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_119,0.011976482432386895,HVFHV,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_120,-0.05769444131999483,HVFHV,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_121,0.00015940521526468807,HVFHV,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_122,-0.0,HVFHV,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_123,0.004860723101559782,HVFHV,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_124,-0.0,HVFHV,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_125,-0.010549220782980585,HVFHV,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_126,0.011402437156111488,HVFHV,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_127,0.014532942565717591,HVFHV,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_128,-0.036273445849371595,HVFHV,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_129,0.03115754566026664,HVFHV,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_130,0.029539153476710933,HVFHV,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_131,-0.0,HVFHV,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_132,-0.0,HVFHV,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_133,0.0,HVFHV,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_134,0.0,HVFHV,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_135,0.0,HVFHV,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_136,0.005955610555716206,HVFHV,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_137,-0.006601529905199678,HVFHV,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_138,-0.0,HVFHV,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_139,0.0,HVFHV,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_140,-0.012011501715295908,HVFHV,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_141,-0.012935513306862611,HVFHV,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_142,-0.013011974023267047,HVFHV,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_143,-0.00859731837363803,HVFHV,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_144,-0.0,HVFHV,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_145,0.018873822877028858,HVFHV,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_146,0.0,HVFHV,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_147,0.00034429479625261135,HVFHV,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_148,0.0,HVFHV,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_149,0.0003892522769523128,HVFHV,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_150,-0.0030252779832511674,HVFHV,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_151,-0.015626262460880523,HVFHV,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_152,-0.0,HVFHV,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_153,-0.006182804331451588,HVFHV,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_154,-0.06008498258203838,HVFHV,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_155,0.004183941319445887,HVFHV,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_156,-0.0,HVFHV,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_157,0.007738534260132581,HVFHV,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_158,-0.0027468506013334755,HVFHV,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_159,0.018481915961670266,HVFHV,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_160,0.0003256296262300919,HVFHV,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_161,-0.006497307879925038,HVFHV,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_162,-0.013830128530916115,HVFHV,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_163,-0.007764785851094971,HVFHV,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_164,-0.0,HVFHV,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_165,0.0060514608659320126,HVFHV,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_166,-0.0005960313272153066,HVFHV,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_167,0.014089537029791207,HVFHV,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_168,0.02416743878899345,HVFHV,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_169,0.02166053389344936,HVFHV,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_170,-0.006091367768156642,HVFHV,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_171,1.2727776628657436e-05,HVFHV,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_172,-0.018544325422319458,HVFHV,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_173,0.006330477391867894,HVFHV,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_174,0.017933128327493456,HVFHV,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_175,-0.011723738896080246,HVFHV,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_176,-0.03171896437355445,HVFHV,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_177,0.018781278629434035,HVFHV,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_178,-0.00573892990721804,HVFHV,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_179,0.0086520170762641,HVFHV,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_180,0.0,HVFHV,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_181,0.029836243729461566,HVFHV,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_182,0.004532970419484476,HVFHV,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_183,-0.0,HVFHV,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_184,-0.041164146064690064,HVFHV,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_185,0.009979167504953713,HVFHV,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_186,-0.016227198160679492,HVFHV,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_187,-0.01359414156403627,HVFHV,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_188,0.030469451903227463,HVFHV,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_189,0.009083748277058589,HVFHV,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_190,-0.022976410355070802,HVFHV,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_191,0.007296905714386817,HVFHV,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_192,-0.0,HVFHV,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_193,-0.007804549455170445,HVFHV,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_194,-0.053922420596684055,HVFHV,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_195,-0.0,HVFHV,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_196,0.001450843200112822,HVFHV,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_197,0.01733012368281392,HVFHV,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_198,0.02838058314742708,HVFHV,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_199,-0.0868691895762932,HVFHV,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_200,0.0,HVFHV,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_201,-0.014649008703449257,HVFHV,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_202,-0.012027275796742789,HVFHV,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_203,0.0,HVFHV,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_204,-0.03847504030717671,HVFHV,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_205,0.017042318217983212,HVFHV,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_206,0.00024290776866729032,HVFHV,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_207,-0.05394839266642101,HVFHV,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_208,0.011240060888791249,HVFHV,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_209,-0.006253912861675784,HVFHV,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_210,0.00923588880575452,HVFHV,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_211,-0.001953141113072553,HVFHV,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_212,0.0068873778467217804,HVFHV,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_213,0.01920295910570536,HVFHV,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_214,-0.010740124855531719,HVFHV,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_215,0.007401880525701431,HVFHV,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_216,0.02683738660637706,HVFHV,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_217,-0.0,HVFHV,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_218,0.0006572248119717991,HVFHV,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_219,0.0,HVFHV,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_220,0.012284417856872806,HVFHV,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_221,-0.0,HVFHV,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_222,-0.0,HVFHV,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_223,0.01674852765246889,HVFHV,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_224,-0.004600539887033221,HVFHV,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_225,0.03353187661281943,HVFHV,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_226,0.013049629412984197,HVFHV,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_227,0.004716738700342185,HVFHV,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_228,0.02008509725663869,HVFHV,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_229,-0.011725007927153445,HVFHV,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_230,-0.003229134655300695,HVFHV,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_231,-0.0,HVFHV,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_232,0.002861667714643144,HVFHV,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_233,-0.0070273963373686955,HVFHV,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_234,-0.0018230399672951698,HVFHV,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_235,0.017901683428617622,HVFHV,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_236,-0.01611248236054014,HVFHV,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_237,-0.01635146445154586,HVFHV,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_238,-0.014350385683702647,HVFHV,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_239,-0.013826927132006377,HVFHV,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_240,-0.013778488087551374,HVFHV,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_241,0.01519958564211073,HVFHV,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_242,0.014412397105648263,HVFHV,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_243,0.021903364350951377,HVFHV,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_244,0.021815004592569163,HVFHV,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_245,-0.009635636889485976,HVFHV,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_246,-0.0,HVFHV,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_247,0.018797909892784067,HVFHV,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_248,0.00488182224993305,HVFHV,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_249,-0.0031774173355743496,HVFHV,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_250,0.003150279450613014,HVFHV,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_251,-0.010178062838435734,HVFHV,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_252,-0.0,HVFHV,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_253,-0.0744386875492213,HVFHV,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_254,0.021075034287117888,HVFHV,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_255,0.02978926508732428,HVFHV,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_256,0.02803747162352678,HVFHV,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_257,-0.0,HVFHV,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_258,0.012407945690029462,HVFHV,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_259,0.012620038907683432,HVFHV,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_260,0.01555072740820193,HVFHV,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_261,-0.006084190795809188,HVFHV,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_262,-0.017738642040163465,HVFHV,Yellow Taxi + HVFHV history,Matched Ridge features
+zone_id_263,-0.014390200991587797,HVFHV,Yellow Taxi + HVFHV history,Matched Ridge features
+hour_1,-0.0679449936005753,HVFHV,Yellow Taxi + HVFHV history,Matched Ridge features
+hour_2,-0.041601309756498804,HVFHV,Yellow Taxi + HVFHV history,Matched Ridge features
+hour_3,0.03551636094953365,HVFHV,Yellow Taxi + HVFHV history,Matched Ridge features
+hour_4,0.18614081475946023,HVFHV,Yellow Taxi + HVFHV history,Matched Ridge features
+hour_5,0.21782149851919813,HVFHV,Yellow Taxi + HVFHV history,Matched Ridge features
+hour_6,0.28740628641769145,HVFHV,Yellow Taxi + HVFHV history,Matched Ridge features
+hour_7,0.279402515756213,HVFHV,Yellow Taxi + HVFHV history,Matched Ridge features
+hour_8,0.21033070706488227,HVFHV,Yellow Taxi + HVFHV history,Matched Ridge features
+hour_9,0.10927111361734128,HVFHV,Yellow Taxi + HVFHV history,Matched Ridge features
+hour_10,0.09544551315109041,HVFHV,Yellow Taxi + HVFHV history,Matched Ridge features
+hour_11,0.11869420694100268,HVFHV,Yellow Taxi + HVFHV history,Matched Ridge features
+hour_12,0.13266292195999274,HVFHV,Yellow Taxi + HVFHV history,Matched Ridge features
+hour_13,0.14534898245974087,HVFHV,Yellow Taxi + HVFHV history,Matched Ridge features
+hour_14,0.1639221439107982,HVFHV,Yellow Taxi + HVFHV history,Matched Ridge features
+hour_15,0.13702085336055253,HVFHV,Yellow Taxi + HVFHV history,Matched Ridge features
+hour_16,0.13383796300756293,HVFHV,Yellow Taxi + HVFHV history,Matched Ridge features
+hour_17,0.16145229692165605,HVFHV,Yellow Taxi + HVFHV history,Matched Ridge features
+hour_18,0.13239117183925048,HVFHV,Yellow Taxi + HVFHV history,Matched Ridge features
+hour_19,0.1006330453321189,HVFHV,Yellow Taxi + HVFHV history,Matched Ridge features
+hour_20,0.09626237870321629,HVFHV,Yellow Taxi + HVFHV history,Matched Ridge features
+hour_21,0.10665559056260422,HVFHV,Yellow Taxi + HVFHV history,Matched Ridge features
+hour_22,0.11377986835574073,HVFHV,Yellow Taxi + HVFHV history,Matched Ridge features
+hour_23,0.07055285011209797,HVFHV,Yellow Taxi + HVFHV history,Matched Ridge features
+day_of_week_1,0.03571198437754738,HVFHV,Yellow Taxi + HVFHV history,Matched Ridge features
+day_of_week_2,0.04766748552879169,HVFHV,Yellow Taxi + HVFHV history,Matched Ridge features
+day_of_week_3,0.05094298006632204,HVFHV,Yellow Taxi + HVFHV history,Matched Ridge features
+day_of_week_4,0.06884421497552284,HVFHV,Yellow Taxi + HVFHV history,Matched Ridge features
+day_of_week_5,0.055980637183319235,HVFHV,Yellow Taxi + HVFHV history,Matched Ridge features
+day_of_week_6,0.007760481122439936,HVFHV,Yellow Taxi + HVFHV history,Matched Ridge features
+log_yellow_pickups_lag_1,0.030705844014796327,HVFHV,Yellow Taxi + HVFHV history,Matched Ridge features
+log_yellow_pickups_lag_24,-0.02655955748334612,HVFHV,Yellow Taxi + HVFHV history,Matched Ridge features
+log_yellow_pickups_lag_168,0.017318288700539745,HVFHV,Yellow Taxi + HVFHV history,Matched Ridge features
+log_fhvhv_pickups_lag_1,0.6108618304578961,HVFHV,Yellow Taxi + HVFHV history,Matched Ridge features
+log_fhvhv_pickups_lag_24,0.27862173247008815,HVFHV,Yellow Taxi + HVFHV history,Matched Ridge features
+log_fhvhv_pickups_lag_168,0.5266524976693,HVFHV,Yellow Taxi + HVFHV history,Matched Ridge features
+Intercept,0.9263062686490883,Yellow Taxi,Yellow Taxi history only,Expanded features
+zone_id_3,-0.0,Yellow Taxi,Yellow Taxi history only,Expanded features
+zone_id_4,-0.0,Yellow Taxi,Yellow Taxi history only,Expanded features
+zone_id_5,-0.0,Yellow Taxi,Yellow Taxi history only,Expanded features
+zone_id_6,-0.0,Yellow Taxi,Yellow Taxi history only,Expanded features
+zone_id_7,0.0,Yellow Taxi,Yellow Taxi history only,Expanded features
+zone_id_8,-0.0,Yellow Taxi,Yellow Taxi history only,Expanded features
+zone_id_9,-0.0,Yellow Taxi,Yellow Taxi history only,Expanded features
+zone_id_10,-0.0,Yellow Taxi,Yellow Taxi history only,Expanded features
+zone_id_11,-0.0,Yellow Taxi,Yellow Taxi history only,Expanded features
+zone_id_12,0.0,Yellow Taxi,Yellow Taxi history only,Expanded features
+zone_id_13,0.0,Yellow Taxi,Yellow Taxi history only,Expanded features
+zone_id_14,0.0,Yellow Taxi,Yellow Taxi history only,Expanded features
+zone_id_15,-0.0,Yellow Taxi,Yellow Taxi history only,Expanded features
+zone_id_16,-0.0,Yellow Taxi,Yellow Taxi history only,Expanded features
+zone_id_17,-0.0,Yellow Taxi,Yellow Taxi history only,Expanded features
+zone_id_18,-0.0,Yellow Taxi,Yellow Taxi history only,Expanded features
+zone_id_19,-0.0,Yellow Taxi,Yellow Taxi history only,Expanded features
+zone_id_20,-0.0,Yellow Taxi,Yellow Taxi history only,Expanded features
+zone_id_21,-0.0,Yellow Taxi,Yellow Taxi history only,Expanded features
+zone_id_22,-0.0,Yellow Taxi,Yellow Taxi history only,Expanded features
+zone_id_23,-0.0,Yellow Taxi,Yellow Taxi history only,Expanded features
+zone_id_24,-0.0,Yellow Taxi,Yellow Taxi history only,Expanded features
+zone_id_25,-0.0,Yellow Taxi,Yellow Taxi history only,Expanded features
+zone_id_26,-0.0,Yellow Taxi,Yellow Taxi history only,Expanded features
+zone_id_27,-0.0,Yellow Taxi,Yellow Taxi history only,Expanded features
+zone_id_28,-0.0,Yellow Taxi,Yellow Taxi history only,Expanded features
+zone_id_29,-0.0,Yellow Taxi,Yellow Taxi history only,Expanded features
+zone_id_30,-0.0,Yellow Taxi,Yellow Taxi history only,Expanded features
+zone_id_31,-0.0,Yellow Taxi,Yellow Taxi history only,Expanded features
+zone_id_32,-0.0,Yellow Taxi,Yellow Taxi history only,Expanded features
+zone_id_33,0.0,Yellow Taxi,Yellow Taxi history only,Expanded features
+zone_id_34,-0.0,Yellow Taxi,Yellow Taxi history only,Expanded features
+zone_id_35,0.0,Yellow Taxi,Yellow Taxi history only,Expanded features
+zone_id_36,-0.0,Yellow Taxi,Yellow Taxi history only,Expanded features
+zone_id_37,0.0,Yellow Taxi,Yellow Taxi history only,Expanded features
+zone_id_38,-0.0,Yellow Taxi,Yellow Taxi history only,Expanded features
+zone_id_39,0.0,Yellow Taxi,Yellow Taxi history only,Expanded features
+zone_id_40,-0.0,Yellow Taxi,Yellow Taxi history only,Expanded features
+zone_id_41,0.0,Yellow Taxi,Yellow Taxi history only,Expanded features
+zone_id_42,0.0,Yellow Taxi,Yellow Taxi history only,Expanded features
+zone_id_43,0.0,Yellow Taxi,Yellow Taxi history only,Expanded features
+zone_id_44,-0.0,Yellow Taxi,Yellow Taxi history only,Expanded features
+zone_id_45,0.0,Yellow Taxi,Yellow Taxi history only,Expanded features
+zone_id_46,-0.0,Yellow Taxi,Yellow Taxi history only,Expanded features
+zone_id_47,-0.0,Yellow Taxi,Yellow Taxi history only,Expanded features
+zone_id_48,0.0,Yellow Taxi,Yellow Taxi history only,Expanded features
+zone_id_49,-0.0,Yellow Taxi,Yellow Taxi history only,Expanded features
+zone_id_50,0.0,Yellow Taxi,Yellow Taxi history only,Expanded features
+zone_id_51,-0.0,Yellow Taxi,Yellow Taxi history only,Expanded features
+zone_id_52,-0.0,Yellow Taxi,Yellow Taxi history only,Expanded features
+zone_id_53,-0.0,Yellow Taxi,Yellow Taxi history only,Expanded features
+zone_id_54,-0.0,Yellow Taxi,Yellow Taxi history only,Expanded features
+zone_id_55,-0.0,Yellow Taxi,Yellow Taxi history only,Expanded features
+zone_id_56,-0.0,Yellow Taxi,Yellow Taxi history only,Expanded features
+zone_id_57,-0.0,Yellow Taxi,Yellow Taxi history only,Expanded features
+zone_id_58,-0.0,Yellow Taxi,Yellow Taxi history only,Expanded features
+zone_id_59,-0.0,Yellow Taxi,Yellow Taxi history only,Expanded features
+zone_id_60,-0.0,Yellow Taxi,Yellow Taxi history only,Expanded features
+zone_id_61,0.0,Yellow Taxi,Yellow Taxi history only,Expanded features
+zone_id_62,0.0,Yellow Taxi,Yellow Taxi history only,Expanded features
+zone_id_63,-0.0,Yellow Taxi,Yellow Taxi history only,Expanded features
+zone_id_64,-0.0,Yellow Taxi,Yellow Taxi history only,Expanded features
+zone_id_65,0.0,Yellow Taxi,Yellow Taxi history only,Expanded features
+zone_id_66,0.0,Yellow Taxi,Yellow Taxi history only,Expanded features
+zone_id_67,-0.0,Yellow Taxi,Yellow Taxi history only,Expanded features
+zone_id_68,0.0,Yellow Taxi,Yellow Taxi history only,Expanded features
+zone_id_69,-0.0,Yellow Taxi,Yellow Taxi history only,Expanded features
+zone_id_70,0.0,Yellow Taxi,Yellow Taxi history only,Expanded features
+zone_id_71,0.0,Yellow Taxi,Yellow Taxi history only,Expanded features
+zone_id_72,0.0,Yellow Taxi,Yellow Taxi history only,Expanded features
+zone_id_73,-0.0,Yellow Taxi,Yellow Taxi history only,Expanded features
+zone_id_74,0.0,Yellow Taxi,Yellow Taxi history only,Expanded features
+zone_id_75,0.0,Yellow Taxi,Yellow Taxi history only,Expanded features
+zone_id_76,0.0,Yellow Taxi,Yellow Taxi history only,Expanded features
+zone_id_77,0.0,Yellow Taxi,Yellow Taxi history only,Expanded features
+zone_id_78,-0.0,Yellow Taxi,Yellow Taxi history only,Expanded features
+zone_id_79,0.0,Yellow Taxi,Yellow Taxi history only,Expanded features
+zone_id_80,0.0,Yellow Taxi,Yellow Taxi history only,Expanded features
+zone_id_81,-0.0,Yellow Taxi,Yellow Taxi history only,Expanded features
+zone_id_82,0.0,Yellow Taxi,Yellow Taxi history only,Expanded features
+zone_id_83,0.0,Yellow Taxi,Yellow Taxi history only,Expanded features
+zone_id_84,-0.0,Yellow Taxi,Yellow Taxi history only,Expanded features
+zone_id_85,0.0,Yellow Taxi,Yellow Taxi history only,Expanded features
+zone_id_86,-0.0,Yellow Taxi,Yellow Taxi history only,Expanded features
+zone_id_87,0.0,Yellow Taxi,Yellow Taxi history only,Expanded features
+zone_id_88,0.0,Yellow Taxi,Yellow Taxi history only,Expanded features
+zone_id_89,0.0,Yellow Taxi,Yellow Taxi history only,Expanded features
+zone_id_90,0.0,Yellow Taxi,Yellow Taxi history only,Expanded features
+zone_id_91,0.0,Yellow Taxi,Yellow Taxi history only,Expanded features
+zone_id_92,-0.0,Yellow Taxi,Yellow Taxi history only,Expanded features
+zone_id_93,-0.0,Yellow Taxi,Yellow Taxi history only,Expanded features
+zone_id_94,-0.0,Yellow Taxi,Yellow Taxi history only,Expanded features
+zone_id_95,0.0,Yellow Taxi,Yellow Taxi history only,Expanded features
+zone_id_96,-0.0,Yellow Taxi,Yellow Taxi history only,Expanded features
+zone_id_97,0.0,Yellow Taxi,Yellow Taxi history only,Expanded features
+zone_id_98,-0.0,Yellow Taxi,Yellow Taxi history only,Expanded features
+zone_id_99,-0.0,Yellow Taxi,Yellow Taxi history only,Expanded features
+zone_id_100,0.0,Yellow Taxi,Yellow Taxi history only,Expanded features
+zone_id_101,-0.0,Yellow Taxi,Yellow Taxi history only,Expanded features
+zone_id_102,-0.0,Yellow Taxi,Yellow Taxi history only,Expanded features
+zone_id_103,-0.0,Yellow Taxi,Yellow Taxi history only,Expanded features
+zone_id_104,-0.0,Yellow Taxi,Yellow Taxi history only,Expanded features
+zone_id_105,-0.0,Yellow Taxi,Yellow Taxi history only,Expanded features
+zone_id_106,-0.0,Yellow Taxi,Yellow Taxi history only,Expanded features
+zone_id_107,0.0,Yellow Taxi,Yellow Taxi history only,Expanded features
+zone_id_108,-0.0,Yellow Taxi,Yellow Taxi history only,Expanded features
+zone_id_109,-0.0,Yellow Taxi,Yellow Taxi history only,Expanded features
+zone_id_110,-0.0,Yellow Taxi,Yellow Taxi history only,Expanded features
+zone_id_111,-0.0,Yellow Taxi,Yellow Taxi history only,Expanded features
+zone_id_112,-0.0,Yellow Taxi,Yellow Taxi history only,Expanded features
+zone_id_113,0.0,Yellow Taxi,Yellow Taxi history only,Expanded features
+zone_id_114,0.0,Yellow Taxi,Yellow Taxi history only,Expanded features
+zone_id_115,-0.0,Yellow Taxi,Yellow Taxi history only,Expanded features
+zone_id_116,-0.0,Yellow Taxi,Yellow Taxi history only,Expanded features
+zone_id_117,-0.0,Yellow Taxi,Yellow Taxi history only,Expanded features
+zone_id_118,-0.0,Yellow Taxi,Yellow Taxi history only,Expanded features
+zone_id_119,-0.0,Yellow Taxi,Yellow Taxi history only,Expanded features
+zone_id_120,-0.0,Yellow Taxi,Yellow Taxi history only,Expanded features
+zone_id_121,-0.0,Yellow Taxi,Yellow Taxi history only,Expanded features
+zone_id_122,-0.0,Yellow Taxi,Yellow Taxi history only,Expanded features
+zone_id_123,-0.0,Yellow Taxi,Yellow Taxi history only,Expanded features
+zone_id_124,-0.0,Yellow Taxi,Yellow Taxi history only,Expanded features
+zone_id_125,0.0,Yellow Taxi,Yellow Taxi history only,Expanded features
+zone_id_126,-0.0,Yellow Taxi,Yellow Taxi history only,Expanded features
+zone_id_127,-0.0,Yellow Taxi,Yellow Taxi history only,Expanded features
+zone_id_128,-0.0,Yellow Taxi,Yellow Taxi history only,Expanded features
+zone_id_129,0.0,Yellow Taxi,Yellow Taxi history only,Expanded features
+zone_id_130,-0.0,Yellow Taxi,Yellow Taxi history only,Expanded features
+zone_id_131,-0.0,Yellow Taxi,Yellow Taxi history only,Expanded features
+zone_id_132,0.0,Yellow Taxi,Yellow Taxi history only,Expanded features
+zone_id_133,-0.0,Yellow Taxi,Yellow Taxi history only,Expanded features
+zone_id_134,-0.0,Yellow Taxi,Yellow Taxi history only,Expanded features
+zone_id_135,-0.0,Yellow Taxi,Yellow Taxi history only,Expanded features
+zone_id_136,-0.0,Yellow Taxi,Yellow Taxi history only,Expanded features
+zone_id_137,-0.0,Yellow Taxi,Yellow Taxi history only,Expanded features
+zone_id_138,0.0,Yellow Taxi,Yellow Taxi history only,Expanded features
+zone_id_139,-0.0,Yellow Taxi,Yellow Taxi history only,Expanded features
+zone_id_140,0.0,Yellow Taxi,Yellow Taxi history only,Expanded features
+zone_id_141,0.0,Yellow Taxi,Yellow Taxi history only,Expanded features
+zone_id_142,0.0,Yellow Taxi,Yellow Taxi history only,Expanded features
+zone_id_143,0.0,Yellow Taxi,Yellow Taxi history only,Expanded features
+zone_id_144,0.0,Yellow Taxi,Yellow Taxi history only,Expanded features
+zone_id_145,0.0,Yellow Taxi,Yellow Taxi history only,Expanded features
+zone_id_146,-0.0,Yellow Taxi,Yellow Taxi history only,Expanded features
+zone_id_147,-0.0,Yellow Taxi,Yellow Taxi history only,Expanded features
+zone_id_148,0.0,Yellow Taxi,Yellow Taxi history only,Expanded features
+zone_id_149,-0.0,Yellow Taxi,Yellow Taxi history only,Expanded features
+zone_id_150,-0.0,Yellow Taxi,Yellow Taxi history only,Expanded features
+zone_id_151,0.0,Yellow Taxi,Yellow Taxi history only,Expanded features
+zone_id_152,-0.0,Yellow Taxi,Yellow Taxi history only,Expanded features
+zone_id_153,-0.0,Yellow Taxi,Yellow Taxi history only,Expanded features
+zone_id_154,-0.0,Yellow Taxi,Yellow Taxi history only,Expanded features
+zone_id_155,-0.0,Yellow Taxi,Yellow Taxi history only,Expanded features
+zone_id_156,-0.0,Yellow Taxi,Yellow Taxi history only,Expanded features
+zone_id_157,-0.0,Yellow Taxi,Yellow Taxi history only,Expanded features
+zone_id_158,0.0,Yellow Taxi,Yellow Taxi history only,Expanded features
+zone_id_159,0.0,Yellow Taxi,Yellow Taxi history only,Expanded features
+zone_id_160,-0.0,Yellow Taxi,Yellow Taxi history only,Expanded features
+zone_id_161,0.0,Yellow Taxi,Yellow Taxi history only,Expanded features
+zone_id_162,0.0,Yellow Taxi,Yellow Taxi history only,Expanded features
+zone_id_163,0.0,Yellow Taxi,Yellow Taxi history only,Expanded features
+zone_id_164,0.0,Yellow Taxi,Yellow Taxi history only,Expanded features
+zone_id_165,0.0,Yellow Taxi,Yellow Taxi history only,Expanded features
+zone_id_166,0.0,Yellow Taxi,Yellow Taxi history only,Expanded features
+zone_id_167,-0.0,Yellow Taxi,Yellow Taxi history only,Expanded features
+zone_id_168,0.0,Yellow Taxi,Yellow Taxi history only,Expanded features
+zone_id_169,-0.0,Yellow Taxi,Yellow Taxi history only,Expanded features
+zone_id_170,0.0,Yellow Taxi,Yellow Taxi history only,Expanded features
+zone_id_171,-0.0,Yellow Taxi,Yellow Taxi history only,Expanded features
+zone_id_172,-0.0,Yellow Taxi,Yellow Taxi history only,Expanded features
+zone_id_173,-0.0,Yellow Taxi,Yellow Taxi history only,Expanded features
+zone_id_174,-0.0,Yellow Taxi,Yellow Taxi history only,Expanded features
+zone_id_175,-0.0,Yellow Taxi,Yellow Taxi history only,Expanded features
+zone_id_176,-0.0,Yellow Taxi,Yellow Taxi history only,Expanded features
+zone_id_177,0.0,Yellow Taxi,Yellow Taxi history only,Expanded features
+zone_id_178,-0.0,Yellow Taxi,Yellow Taxi history only,Expanded features
+zone_id_179,-0.0,Yellow Taxi,Yellow Taxi history only,Expanded features
+zone_id_180,-0.0,Yellow Taxi,Yellow Taxi history only,Expanded features
+zone_id_181,0.0,Yellow Taxi,Yellow Taxi history only,Expanded features
+zone_id_182,-0.0,Yellow Taxi,Yellow Taxi history only,Expanded features
+zone_id_183,-0.0,Yellow Taxi,Yellow Taxi history only,Expanded features
+zone_id_184,-0.0,Yellow Taxi,Yellow Taxi history only,Expanded features
+zone_id_185,-0.0,Yellow Taxi,Yellow Taxi history only,Expanded features
+zone_id_186,0.0,Yellow Taxi,Yellow Taxi history only,Expanded features
+zone_id_187,-0.0,Yellow Taxi,Yellow Taxi history only,Expanded features
+zone_id_188,0.0,Yellow Taxi,Yellow Taxi history only,Expanded features
+zone_id_189,-0.0,Yellow Taxi,Yellow Taxi history only,Expanded features
+zone_id_190,-0.0,Yellow Taxi,Yellow Taxi history only,Expanded features
+zone_id_191,-0.0,Yellow Taxi,Yellow Taxi history only,Expanded features
+zone_id_192,-0.0,Yellow Taxi,Yellow Taxi history only,Expanded features
+zone_id_193,-0.0,Yellow Taxi,Yellow Taxi history only,Expanded features
+zone_id_194,-0.0,Yellow Taxi,Yellow Taxi history only,Expanded features
+zone_id_195,-0.0,Yellow Taxi,Yellow Taxi history only,Expanded features
+zone_id_196,-0.0,Yellow Taxi,Yellow Taxi history only,Expanded features
+zone_id_197,0.0,Yellow Taxi,Yellow Taxi history only,Expanded features
+zone_id_198,-0.0,Yellow Taxi,Yellow Taxi history only,Expanded features
+zone_id_199,-0.0,Yellow Taxi,Yellow Taxi history only,Expanded features
+zone_id_200,-0.0,Yellow Taxi,Yellow Taxi history only,Expanded features
+zone_id_201,-0.0,Yellow Taxi,Yellow Taxi history only,Expanded features
+zone_id_202,-0.0,Yellow Taxi,Yellow Taxi history only,Expanded features
+zone_id_203,-0.0,Yellow Taxi,Yellow Taxi history only,Expanded features
+zone_id_204,-0.0,Yellow Taxi,Yellow Taxi history only,Expanded features
+zone_id_205,-0.0,Yellow Taxi,Yellow Taxi history only,Expanded features
+zone_id_206,-0.0,Yellow Taxi,Yellow Taxi history only,Expanded features
+zone_id_207,-0.0,Yellow Taxi,Yellow Taxi history only,Expanded features
+zone_id_208,-0.0,Yellow Taxi,Yellow Taxi history only,Expanded features
+zone_id_209,0.0,Yellow Taxi,Yellow Taxi history only,Expanded features
+zone_id_210,-0.0,Yellow Taxi,Yellow Taxi history only,Expanded features
+zone_id_211,0.0,Yellow Taxi,Yellow Taxi history only,Expanded features
+zone_id_212,-0.0,Yellow Taxi,Yellow Taxi history only,Expanded features
+zone_id_213,-0.0,Yellow Taxi,Yellow Taxi history only,Expanded features
+zone_id_214,-0.0,Yellow Taxi,Yellow Taxi history only,Expanded features
+zone_id_215,-0.0,Yellow Taxi,Yellow Taxi history only,Expanded features
+zone_id_216,0.0,Yellow Taxi,Yellow Taxi history only,Expanded features
+zone_id_217,-0.0,Yellow Taxi,Yellow Taxi history only,Expanded features
+zone_id_218,0.0,Yellow Taxi,Yellow Taxi history only,Expanded features
+zone_id_219,0.0,Yellow Taxi,Yellow Taxi history only,Expanded features
+zone_id_220,-0.0,Yellow Taxi,Yellow Taxi history only,Expanded features
+zone_id_221,-0.0,Yellow Taxi,Yellow Taxi history only,Expanded features
+zone_id_222,-0.0,Yellow Taxi,Yellow Taxi history only,Expanded features
+zone_id_223,0.0,Yellow Taxi,Yellow Taxi history only,Expanded features
+zone_id_224,-0.0,Yellow Taxi,Yellow Taxi history only,Expanded features
+zone_id_225,0.0,Yellow Taxi,Yellow Taxi history only,Expanded features
+zone_id_226,0.0,Yellow Taxi,Yellow Taxi history only,Expanded features
+zone_id_227,-0.0,Yellow Taxi,Yellow Taxi history only,Expanded features
+zone_id_228,-0.0,Yellow Taxi,Yellow Taxi history only,Expanded features
+zone_id_229,0.0,Yellow Taxi,Yellow Taxi history only,Expanded features
+zone_id_230,0.0,Yellow Taxi,Yellow Taxi history only,Expanded features
+zone_id_231,0.0,Yellow Taxi,Yellow Taxi history only,Expanded features
+zone_id_232,0.0,Yellow Taxi,Yellow Taxi history only,Expanded features
+zone_id_233,0.0,Yellow Taxi,Yellow Taxi history only,Expanded features
+zone_id_234,0.0,Yellow Taxi,Yellow Taxi history only,Expanded features
+zone_id_235,-0.0,Yellow Taxi,Yellow Taxi history only,Expanded features
+zone_id_236,0.0,Yellow Taxi,Yellow Taxi history only,Expanded features
+zone_id_237,0.0,Yellow Taxi,Yellow Taxi history only,Expanded features
+zone_id_238,0.0,Yellow Taxi,Yellow Taxi history only,Expanded features
+zone_id_239,0.0,Yellow Taxi,Yellow Taxi history only,Expanded features
+zone_id_240,-0.0,Yellow Taxi,Yellow Taxi history only,Expanded features
+zone_id_241,-0.0,Yellow Taxi,Yellow Taxi history only,Expanded features
+zone_id_242,-0.0,Yellow Taxi,Yellow Taxi history only,Expanded features
+zone_id_243,0.0,Yellow Taxi,Yellow Taxi history only,Expanded features
+zone_id_244,-0.0,Yellow Taxi,Yellow Taxi history only,Expanded features
+zone_id_245,-0.0,Yellow Taxi,Yellow Taxi history only,Expanded features
+zone_id_246,0.0,Yellow Taxi,Yellow Taxi history only,Expanded features
+zone_id_247,-0.0,Yellow Taxi,Yellow Taxi history only,Expanded features
+zone_id_248,-0.0,Yellow Taxi,Yellow Taxi history only,Expanded features
+zone_id_249,0.0,Yellow Taxi,Yellow Taxi history only,Expanded features
+zone_id_250,-0.0,Yellow Taxi,Yellow Taxi history only,Expanded features
+zone_id_251,-0.0,Yellow Taxi,Yellow Taxi history only,Expanded features
+zone_id_252,-0.0,Yellow Taxi,Yellow Taxi history only,Expanded features
+zone_id_253,-0.0,Yellow Taxi,Yellow Taxi history only,Expanded features
+zone_id_254,-0.0,Yellow Taxi,Yellow Taxi history only,Expanded features
+zone_id_255,-0.0,Yellow Taxi,Yellow Taxi history only,Expanded features
+zone_id_256,-0.0,Yellow Taxi,Yellow Taxi history only,Expanded features
+zone_id_257,-0.0,Yellow Taxi,Yellow Taxi history only,Expanded features
+zone_id_258,-0.0,Yellow Taxi,Yellow Taxi history only,Expanded features
+zone_id_259,-0.0,Yellow Taxi,Yellow Taxi history only,Expanded features
+zone_id_260,0.0,Yellow Taxi,Yellow Taxi history only,Expanded features
+zone_id_261,0.0,Yellow Taxi,Yellow Taxi history only,Expanded features
+zone_id_262,0.0,Yellow Taxi,Yellow Taxi history only,Expanded features
+zone_id_263,0.0,Yellow Taxi,Yellow Taxi history only,Expanded features
+hour_1,-0.012682150460951114,Yellow Taxi,Yellow Taxi history only,Expanded features
+hour_2,-0.011364358819133637,Yellow Taxi,Yellow Taxi history only,Expanded features
+hour_3,-0.0,Yellow Taxi,Yellow Taxi history only,Expanded features
+hour_4,-0.0,Yellow Taxi,Yellow Taxi history only,Expanded features
+hour_5,-0.0,Yellow Taxi,Yellow Taxi history only,Expanded features
+hour_6,0.0,Yellow Taxi,Yellow Taxi history only,Expanded features
+hour_7,0.0,Yellow Taxi,Yellow Taxi history only,Expanded features
+hour_8,0.0,Yellow Taxi,Yellow Taxi history only,Expanded features
+hour_9,-0.0,Yellow Taxi,Yellow Taxi history only,Expanded features
+hour_10,-0.0,Yellow Taxi,Yellow Taxi history only,Expanded features
+hour_11,0.0,Yellow Taxi,Yellow Taxi history only,Expanded features
+hour_12,0.0,Yellow Taxi,Yellow Taxi history only,Expanded features
+hour_13,0.0,Yellow Taxi,Yellow Taxi history only,Expanded features
+hour_14,0.0,Yellow Taxi,Yellow Taxi history only,Expanded features
+hour_15,0.0,Yellow Taxi,Yellow Taxi history only,Expanded features
+hour_16,0.0,Yellow Taxi,Yellow Taxi history only,Expanded features
+hour_17,0.0,Yellow Taxi,Yellow Taxi history only,Expanded features
+hour_18,0.0,Yellow Taxi,Yellow Taxi history only,Expanded features
+hour_19,0.0,Yellow Taxi,Yellow Taxi history only,Expanded features
+hour_20,-0.0,Yellow Taxi,Yellow Taxi history only,Expanded features
+hour_21,0.0,Yellow Taxi,Yellow Taxi history only,Expanded features
+hour_22,0.0,Yellow Taxi,Yellow Taxi history only,Expanded features
+hour_23,-0.0,Yellow Taxi,Yellow Taxi history only,Expanded features
+day_of_week_1,0.0,Yellow Taxi,Yellow Taxi history only,Expanded features
+day_of_week_2,0.0,Yellow Taxi,Yellow Taxi history only,Expanded features
+day_of_week_3,0.0,Yellow Taxi,Yellow Taxi history only,Expanded features
+day_of_week_4,0.0,Yellow Taxi,Yellow Taxi history only,Expanded features
+day_of_week_5,-0.0,Yellow Taxi,Yellow Taxi history only,Expanded features
+day_of_week_6,-0.0,Yellow Taxi,Yellow Taxi history only,Expanded features
+borough_Brooklyn,-0.0,Yellow Taxi,Yellow Taxi history only,Expanded features
+borough_Manhattan,0.0,Yellow Taxi,Yellow Taxi history only,Expanded features
+borough_Queens,-0.0,Yellow Taxi,Yellow Taxi history only,Expanded features
+borough_Staten Island,-0.0,Yellow Taxi,Yellow Taxi history only,Expanded features
+holiday_True,-0.0,Yellow Taxi,Yellow Taxi history only,Expanded features
+log_yellow_pickups_lag_1,0.5186872053028666,Yellow Taxi,Yellow Taxi history only,Expanded features
+log_yellow_pickups_lag_24,0.3853318456428989,Yellow Taxi,Yellow Taxi history only,Expanded features
+log_yellow_pickups_lag_168,0.47187702514879265,Yellow Taxi,Yellow Taxi history only,Expanded features
+log_yellow_pickups_lag_2,0.19048410884871164,Yellow Taxi,Yellow Taxi history only,Expanded features
+log_yellow_pickups_lag_3,0.007860275078443722,Yellow Taxi,Yellow Taxi history only,Expanded features
+log_yellow_pickups_mean_24h,0.0,Yellow Taxi,Yellow Taxi history only,Expanded features
+log_yellow_pickups_mean_6h_minus_24h,-0.0578151192238799,Yellow Taxi,Yellow Taxi history only,Expanded features
+month_sin,0.0,Yellow Taxi,Yellow Taxi history only,Expanded features
+month_cos,0.0,Yellow Taxi,Yellow Taxi history only,Expanded features
+Intercept,0.9253131248425166,Yellow Taxi,Yellow Taxi + HVFHV history,Expanded features
+zone_id_3,-0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Expanded features
+zone_id_4,-0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Expanded features
+zone_id_5,0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Expanded features
+zone_id_6,0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Expanded features
+zone_id_7,-0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Expanded features
+zone_id_8,0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Expanded features
+zone_id_9,0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Expanded features
+zone_id_10,-0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Expanded features
+zone_id_11,-0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Expanded features
+zone_id_12,0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Expanded features
+zone_id_13,0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Expanded features
+zone_id_14,-0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Expanded features
+zone_id_15,0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Expanded features
+zone_id_16,-0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Expanded features
+zone_id_17,-0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Expanded features
+zone_id_18,-0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Expanded features
+zone_id_19,0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Expanded features
+zone_id_20,-0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Expanded features
+zone_id_21,-0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Expanded features
+zone_id_22,-0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Expanded features
+zone_id_23,-0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Expanded features
+zone_id_24,0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Expanded features
+zone_id_25,-0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Expanded features
+zone_id_26,-0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Expanded features
+zone_id_27,0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Expanded features
+zone_id_28,-0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Expanded features
+zone_id_29,-0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Expanded features
+zone_id_30,0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Expanded features
+zone_id_31,0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Expanded features
+zone_id_32,-0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Expanded features
+zone_id_33,-0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Expanded features
+zone_id_34,0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Expanded features
+zone_id_35,-0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Expanded features
+zone_id_36,-0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Expanded features
+zone_id_37,-0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Expanded features
+zone_id_38,0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Expanded features
+zone_id_39,-0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Expanded features
+zone_id_40,-0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Expanded features
+zone_id_41,-0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Expanded features
+zone_id_42,-0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Expanded features
+zone_id_43,0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Expanded features
+zone_id_44,0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Expanded features
+zone_id_45,0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Expanded features
+zone_id_46,0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Expanded features
+zone_id_47,-0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Expanded features
+zone_id_48,0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Expanded features
+zone_id_49,-0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Expanded features
+zone_id_50,0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Expanded features
+zone_id_51,-0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Expanded features
+zone_id_52,-0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Expanded features
+zone_id_53,-0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Expanded features
+zone_id_54,0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Expanded features
+zone_id_55,-0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Expanded features
+zone_id_56,-0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Expanded features
+zone_id_57,0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Expanded features
+zone_id_58,0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Expanded features
+zone_id_59,0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Expanded features
+zone_id_60,-0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Expanded features
+zone_id_61,-0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Expanded features
+zone_id_62,-0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Expanded features
+zone_id_63,-0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Expanded features
+zone_id_64,0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Expanded features
+zone_id_65,-0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Expanded features
+zone_id_66,-0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Expanded features
+zone_id_67,-0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Expanded features
+zone_id_68,0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Expanded features
+zone_id_69,-0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Expanded features
+zone_id_70,0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Expanded features
+zone_id_71,-0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Expanded features
+zone_id_72,-0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Expanded features
+zone_id_73,0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Expanded features
+zone_id_74,-0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Expanded features
+zone_id_75,0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Expanded features
+zone_id_76,-0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Expanded features
+zone_id_77,-0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Expanded features
+zone_id_78,-0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Expanded features
+zone_id_79,0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Expanded features
+zone_id_80,-0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Expanded features
+zone_id_81,-0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Expanded features
+zone_id_82,-0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Expanded features
+zone_id_83,-0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Expanded features
+zone_id_84,0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Expanded features
+zone_id_85,-0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Expanded features
+zone_id_86,-0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Expanded features
+zone_id_87,0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Expanded features
+zone_id_88,0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Expanded features
+zone_id_89,-0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Expanded features
+zone_id_90,0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Expanded features
+zone_id_91,-0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Expanded features
+zone_id_92,-0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Expanded features
+zone_id_93,0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Expanded features
+zone_id_94,-0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Expanded features
+zone_id_95,-0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Expanded features
+zone_id_96,0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Expanded features
+zone_id_97,-0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Expanded features
+zone_id_98,0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Expanded features
+zone_id_99,0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Expanded features
+zone_id_100,0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Expanded features
+zone_id_101,0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Expanded features
+zone_id_102,-0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Expanded features
+zone_id_103,0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Expanded features
+zone_id_104,0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Expanded features
+zone_id_105,0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Expanded features
+zone_id_106,-0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Expanded features
+zone_id_107,0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Expanded features
+zone_id_108,-0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Expanded features
+zone_id_109,0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Expanded features
+zone_id_110,0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Expanded features
+zone_id_111,0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Expanded features
+zone_id_112,-0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Expanded features
+zone_id_113,0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Expanded features
+zone_id_114,0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Expanded features
+zone_id_115,0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Expanded features
+zone_id_116,-0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Expanded features
+zone_id_117,-0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Expanded features
+zone_id_118,0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Expanded features
+zone_id_119,-0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Expanded features
+zone_id_120,0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Expanded features
+zone_id_121,-0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Expanded features
+zone_id_122,-0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Expanded features
+zone_id_123,-0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Expanded features
+zone_id_124,-0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Expanded features
+zone_id_125,0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Expanded features
+zone_id_126,-0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Expanded features
+zone_id_127,-0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Expanded features
+zone_id_128,0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Expanded features
+zone_id_129,-0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Expanded features
+zone_id_130,-0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Expanded features
+zone_id_131,-0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Expanded features
+zone_id_132,0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Expanded features
+zone_id_133,-0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Expanded features
+zone_id_134,-0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Expanded features
+zone_id_135,-0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Expanded features
+zone_id_136,-0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Expanded features
+zone_id_137,0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Expanded features
+zone_id_138,0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Expanded features
+zone_id_139,-0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Expanded features
+zone_id_140,0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Expanded features
+zone_id_141,0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Expanded features
+zone_id_142,0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Expanded features
+zone_id_143,0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Expanded features
+zone_id_144,0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Expanded features
+zone_id_145,-0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Expanded features
+zone_id_146,-0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Expanded features
+zone_id_147,-0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Expanded features
+zone_id_148,0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Expanded features
+zone_id_149,-0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Expanded features
+zone_id_150,0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Expanded features
+zone_id_151,0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Expanded features
+zone_id_152,-0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Expanded features
+zone_id_153,0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Expanded features
+zone_id_154,0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Expanded features
+zone_id_155,-0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Expanded features
+zone_id_156,-0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Expanded features
+zone_id_157,-0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Expanded features
+zone_id_158,0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Expanded features
+zone_id_159,-0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Expanded features
+zone_id_160,-0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Expanded features
+zone_id_161,0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Expanded features
+zone_id_162,0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Expanded features
+zone_id_163,0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Expanded features
+zone_id_164,0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Expanded features
+zone_id_165,-0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Expanded features
+zone_id_166,0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Expanded features
+zone_id_167,-0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Expanded features
+zone_id_168,-0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Expanded features
+zone_id_169,-0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Expanded features
+zone_id_170,0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Expanded features
+zone_id_171,-0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Expanded features
+zone_id_172,0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Expanded features
+zone_id_173,-0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Expanded features
+zone_id_174,-0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Expanded features
+zone_id_175,0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Expanded features
+zone_id_176,0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Expanded features
+zone_id_177,-0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Expanded features
+zone_id_178,0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Expanded features
+zone_id_179,-0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Expanded features
+zone_id_180,-0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Expanded features
+zone_id_181,-0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Expanded features
+zone_id_182,-0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Expanded features
+zone_id_183,-0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Expanded features
+zone_id_184,0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Expanded features
+zone_id_185,-0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Expanded features
+zone_id_186,0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Expanded features
+zone_id_187,0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Expanded features
+zone_id_188,-0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Expanded features
+zone_id_189,-0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Expanded features
+zone_id_190,0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Expanded features
+zone_id_191,-0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Expanded features
+zone_id_192,-0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Expanded features
+zone_id_193,0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Expanded features
+zone_id_194,0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Expanded features
+zone_id_195,-0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Expanded features
+zone_id_196,-0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Expanded features
+zone_id_197,-0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Expanded features
+zone_id_198,-0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Expanded features
+zone_id_199,0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Expanded features
+zone_id_200,-0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Expanded features
+zone_id_201,0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Expanded features
+zone_id_202,0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Expanded features
+zone_id_203,-0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Expanded features
+zone_id_204,0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Expanded features
+zone_id_205,-0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Expanded features
+zone_id_206,-0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Expanded features
+zone_id_207,0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Expanded features
+zone_id_208,-0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Expanded features
+zone_id_209,0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Expanded features
+zone_id_210,-0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Expanded features
+zone_id_211,0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Expanded features
+zone_id_212,-0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Expanded features
+zone_id_213,-0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Expanded features
+zone_id_214,0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Expanded features
+zone_id_215,-0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Expanded features
+zone_id_216,-0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Expanded features
+zone_id_217,-0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Expanded features
+zone_id_218,-0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Expanded features
+zone_id_219,-0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Expanded features
+zone_id_220,-0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Expanded features
+zone_id_221,-0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Expanded features
+zone_id_222,0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Expanded features
+zone_id_223,-0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Expanded features
+zone_id_224,0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Expanded features
+zone_id_225,-0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Expanded features
+zone_id_226,-0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Expanded features
+zone_id_227,-0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Expanded features
+zone_id_228,-0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Expanded features
+zone_id_229,0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Expanded features
+zone_id_230,0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Expanded features
+zone_id_231,0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Expanded features
+zone_id_232,0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Expanded features
+zone_id_233,0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Expanded features
+zone_id_234,0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Expanded features
+zone_id_235,-0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Expanded features
+zone_id_236,0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Expanded features
+zone_id_237,0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Expanded features
+zone_id_238,0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Expanded features
+zone_id_239,0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Expanded features
+zone_id_240,0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Expanded features
+zone_id_241,-0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Expanded features
+zone_id_242,-0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Expanded features
+zone_id_243,-0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Expanded features
+zone_id_244,-0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Expanded features
+zone_id_245,0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Expanded features
+zone_id_246,0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Expanded features
+zone_id_247,-0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Expanded features
+zone_id_248,-0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Expanded features
+zone_id_249,0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Expanded features
+zone_id_250,-0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Expanded features
+zone_id_251,0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Expanded features
+zone_id_252,-0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Expanded features
+zone_id_253,0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Expanded features
+zone_id_254,-0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Expanded features
+zone_id_255,-0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Expanded features
+zone_id_256,-0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Expanded features
+zone_id_257,-0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Expanded features
+zone_id_258,-0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Expanded features
+zone_id_259,-0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Expanded features
+zone_id_260,-0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Expanded features
+zone_id_261,0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Expanded features
+zone_id_262,0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Expanded features
+zone_id_263,0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Expanded features
+hour_1,-0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Expanded features
+hour_2,-0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Expanded features
+hour_3,-0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Expanded features
+hour_4,-0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Expanded features
+hour_5,-0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Expanded features
+hour_6,0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Expanded features
+hour_7,0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Expanded features
+hour_8,-0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Expanded features
+hour_9,-0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Expanded features
+hour_10,-0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Expanded features
+hour_11,0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Expanded features
+hour_12,0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Expanded features
+hour_13,0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Expanded features
+hour_14,0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Expanded features
+hour_15,0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Expanded features
+hour_16,0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Expanded features
+hour_17,0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Expanded features
+hour_18,0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Expanded features
+hour_19,-0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Expanded features
+hour_20,-0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Expanded features
+hour_21,0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Expanded features
+hour_22,0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Expanded features
+hour_23,-0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Expanded features
+day_of_week_1,0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Expanded features
+day_of_week_2,0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Expanded features
+day_of_week_3,0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Expanded features
+day_of_week_4,0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Expanded features
+day_of_week_5,-0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Expanded features
+day_of_week_6,-0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Expanded features
+borough_Brooklyn,-0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Expanded features
+borough_Manhattan,0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Expanded features
+borough_Queens,-0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Expanded features
+borough_Staten Island,0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Expanded features
+holiday_True,-0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Expanded features
+log_yellow_pickups_lag_1,0.507864552296574,Yellow Taxi,Yellow Taxi + HVFHV history,Expanded features
+log_yellow_pickups_lag_24,0.3737274971779917,Yellow Taxi,Yellow Taxi + HVFHV history,Expanded features
+log_yellow_pickups_lag_168,0.4488600817862868,Yellow Taxi,Yellow Taxi + HVFHV history,Expanded features
+log_yellow_pickups_lag_2,0.19937916124719662,Yellow Taxi,Yellow Taxi + HVFHV history,Expanded features
+log_yellow_pickups_lag_3,0.040351357921792876,Yellow Taxi,Yellow Taxi + HVFHV history,Expanded features
+log_yellow_pickups_mean_24h,0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Expanded features
+log_yellow_pickups_mean_6h_minus_24h,-0.060430421761969284,Yellow Taxi,Yellow Taxi + HVFHV history,Expanded features
+log_fhvhv_pickups_lag_1,0.01797079877265243,Yellow Taxi,Yellow Taxi + HVFHV history,Expanded features
+log_fhvhv_pickups_lag_24,0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Expanded features
+log_fhvhv_pickups_lag_168,0.06327066430170145,Yellow Taxi,Yellow Taxi + HVFHV history,Expanded features
+log_fhvhv_pickups_lag_2,-0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Expanded features
+log_fhvhv_pickups_lag_3,-0.06120945328865971,Yellow Taxi,Yellow Taxi + HVFHV history,Expanded features
+log_fhvhv_pickups_mean_24h,-0.012638071315058251,Yellow Taxi,Yellow Taxi + HVFHV history,Expanded features
+log_fhvhv_pickups_mean_6h_minus_24h,-0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Expanded features
+month_sin,0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Expanded features
+month_cos,0.0,Yellow Taxi,Yellow Taxi + HVFHV history,Expanded features
+Intercept,3.801446445192755,HVFHV,HVFHV history only,Expanded features
+zone_id_3,0.0,HVFHV,HVFHV history only,Expanded features
+zone_id_4,-0.0,HVFHV,HVFHV history only,Expanded features
+zone_id_5,-0.0,HVFHV,HVFHV history only,Expanded features
+zone_id_6,-0.0,HVFHV,HVFHV history only,Expanded features
+zone_id_7,0.0,HVFHV,HVFHV history only,Expanded features
+zone_id_8,-0.0,HVFHV,HVFHV history only,Expanded features
+zone_id_9,-0.0,HVFHV,HVFHV history only,Expanded features
+zone_id_10,0.0,HVFHV,HVFHV history only,Expanded features
+zone_id_11,0.0,HVFHV,HVFHV history only,Expanded features
+zone_id_12,-0.0,HVFHV,HVFHV history only,Expanded features
+zone_id_13,-0.0,HVFHV,HVFHV history only,Expanded features
+zone_id_14,0.0,HVFHV,HVFHV history only,Expanded features
+zone_id_15,0.0,HVFHV,HVFHV history only,Expanded features
+zone_id_16,0.0,HVFHV,HVFHV history only,Expanded features
+zone_id_17,0.0,HVFHV,HVFHV history only,Expanded features
+zone_id_18,0.0,HVFHV,HVFHV history only,Expanded features
+zone_id_19,0.0,HVFHV,HVFHV history only,Expanded features
+zone_id_20,0.0,HVFHV,HVFHV history only,Expanded features
+zone_id_21,0.0,HVFHV,HVFHV history only,Expanded features
+zone_id_22,0.0,HVFHV,HVFHV history only,Expanded features
+zone_id_23,0.0,HVFHV,HVFHV history only,Expanded features
+zone_id_24,-0.0,HVFHV,HVFHV history only,Expanded features
+zone_id_25,-0.0,HVFHV,HVFHV history only,Expanded features
+zone_id_26,0.0,HVFHV,HVFHV history only,Expanded features
+zone_id_27,-0.0,HVFHV,HVFHV history only,Expanded features
+zone_id_28,0.0,HVFHV,HVFHV history only,Expanded features
+zone_id_29,0.0,HVFHV,HVFHV history only,Expanded features
+zone_id_30,-0.0,HVFHV,HVFHV history only,Expanded features
+zone_id_31,0.0,HVFHV,HVFHV history only,Expanded features
+zone_id_32,0.0,HVFHV,HVFHV history only,Expanded features
+zone_id_33,-0.0,HVFHV,HVFHV history only,Expanded features
+zone_id_34,0.0,HVFHV,HVFHV history only,Expanded features
+zone_id_35,0.0,HVFHV,HVFHV history only,Expanded features
+zone_id_36,-0.0,HVFHV,HVFHV history only,Expanded features
+zone_id_37,-0.0,HVFHV,HVFHV history only,Expanded features
+zone_id_38,0.0,HVFHV,HVFHV history only,Expanded features
+zone_id_39,0.0,HVFHV,HVFHV history only,Expanded features
+zone_id_40,-0.0,HVFHV,HVFHV history only,Expanded features
+zone_id_41,0.0,HVFHV,HVFHV history only,Expanded features
+zone_id_42,0.0,HVFHV,HVFHV history only,Expanded features
+zone_id_43,-0.0,HVFHV,HVFHV history only,Expanded features
+zone_id_44,-0.0,HVFHV,HVFHV history only,Expanded features
+zone_id_45,0.0,HVFHV,HVFHV history only,Expanded features
+zone_id_46,-0.0,HVFHV,HVFHV history only,Expanded features
+zone_id_47,0.0,HVFHV,HVFHV history only,Expanded features
+zone_id_48,0.0,HVFHV,HVFHV history only,Expanded features
+zone_id_49,-0.0,HVFHV,HVFHV history only,Expanded features
+zone_id_50,0.0,HVFHV,HVFHV history only,Expanded features
+zone_id_51,0.0,HVFHV,HVFHV history only,Expanded features
+zone_id_52,-0.0,HVFHV,HVFHV history only,Expanded features
+zone_id_53,0.0,HVFHV,HVFHV history only,Expanded features
+zone_id_54,-0.0,HVFHV,HVFHV history only,Expanded features
+zone_id_55,0.0,HVFHV,HVFHV history only,Expanded features
+zone_id_56,0.0,HVFHV,HVFHV history only,Expanded features
+zone_id_57,0.0,HVFHV,HVFHV history only,Expanded features
+zone_id_58,-0.0,HVFHV,HVFHV history only,Expanded features
+zone_id_59,-0.0,HVFHV,HVFHV history only,Expanded features
+zone_id_60,0.0,HVFHV,HVFHV history only,Expanded features
+zone_id_61,0.0,HVFHV,HVFHV history only,Expanded features
+zone_id_62,0.0,HVFHV,HVFHV history only,Expanded features
+zone_id_63,0.0,HVFHV,HVFHV history only,Expanded features
+zone_id_64,0.0,HVFHV,HVFHV history only,Expanded features
+zone_id_65,0.0,HVFHV,HVFHV history only,Expanded features
+zone_id_66,-0.0,HVFHV,HVFHV history only,Expanded features
+zone_id_67,0.0,HVFHV,HVFHV history only,Expanded features
+zone_id_68,0.0,HVFHV,HVFHV history only,Expanded features
+zone_id_69,0.0,HVFHV,HVFHV history only,Expanded features
+zone_id_70,0.0,HVFHV,HVFHV history only,Expanded features
+zone_id_71,0.0,HVFHV,HVFHV history only,Expanded features
+zone_id_72,0.0,HVFHV,HVFHV history only,Expanded features
+zone_id_73,0.0,HVFHV,HVFHV history only,Expanded features
+zone_id_74,0.0,HVFHV,HVFHV history only,Expanded features
+zone_id_75,0.0,HVFHV,HVFHV history only,Expanded features
+zone_id_76,0.0,HVFHV,HVFHV history only,Expanded features
+zone_id_77,0.0,HVFHV,HVFHV history only,Expanded features
+zone_id_78,0.0,HVFHV,HVFHV history only,Expanded features
+zone_id_79,-0.0,HVFHV,HVFHV history only,Expanded features
+zone_id_80,-0.0,HVFHV,HVFHV history only,Expanded features
+zone_id_81,0.0,HVFHV,HVFHV history only,Expanded features
+zone_id_82,0.0,HVFHV,HVFHV history only,Expanded features
+zone_id_83,0.0,HVFHV,HVFHV history only,Expanded features
+zone_id_84,-0.0,HVFHV,HVFHV history only,Expanded features
+zone_id_85,0.0,HVFHV,HVFHV history only,Expanded features
+zone_id_86,0.0,HVFHV,HVFHV history only,Expanded features
+zone_id_87,-0.0,HVFHV,HVFHV history only,Expanded features
+zone_id_88,-0.0,HVFHV,HVFHV history only,Expanded features
+zone_id_89,0.0,HVFHV,HVFHV history only,Expanded features
+zone_id_90,-0.0,HVFHV,HVFHV history only,Expanded features
+zone_id_91,0.0,HVFHV,HVFHV history only,Expanded features
+zone_id_92,0.0,HVFHV,HVFHV history only,Expanded features
+zone_id_93,0.0,HVFHV,HVFHV history only,Expanded features
+zone_id_94,0.0,HVFHV,HVFHV history only,Expanded features
+zone_id_95,0.0,HVFHV,HVFHV history only,Expanded features
+zone_id_96,-0.0,HVFHV,HVFHV history only,Expanded features
+zone_id_97,-0.0,HVFHV,HVFHV history only,Expanded features
+zone_id_98,-0.0,HVFHV,HVFHV history only,Expanded features
+zone_id_99,-0.0,HVFHV,HVFHV history only,Expanded features
+zone_id_100,-0.0,HVFHV,HVFHV history only,Expanded features
+zone_id_101,0.0,HVFHV,HVFHV history only,Expanded features
+zone_id_102,0.0,HVFHV,HVFHV history only,Expanded features
+zone_id_103,-0.0,HVFHV,HVFHV history only,Expanded features
+zone_id_104,-0.0,HVFHV,HVFHV history only,Expanded features
+zone_id_105,-0.0,HVFHV,HVFHV history only,Expanded features
+zone_id_106,-0.0,HVFHV,HVFHV history only,Expanded features
+zone_id_107,-0.0,HVFHV,HVFHV history only,Expanded features
+zone_id_108,0.0,HVFHV,HVFHV history only,Expanded features
+zone_id_109,-0.0,HVFHV,HVFHV history only,Expanded features
+zone_id_110,-0.0,HVFHV,HVFHV history only,Expanded features
+zone_id_111,-0.0,HVFHV,HVFHV history only,Expanded features
+zone_id_112,-0.0,HVFHV,HVFHV history only,Expanded features
+zone_id_113,-0.0,HVFHV,HVFHV history only,Expanded features
+zone_id_114,-0.0,HVFHV,HVFHV history only,Expanded features
+zone_id_115,0.0,HVFHV,HVFHV history only,Expanded features
+zone_id_116,0.0,HVFHV,HVFHV history only,Expanded features
+zone_id_117,0.0,HVFHV,HVFHV history only,Expanded features
+zone_id_118,-0.0,HVFHV,HVFHV history only,Expanded features
+zone_id_119,0.0,HVFHV,HVFHV history only,Expanded features
+zone_id_120,0.0,HVFHV,HVFHV history only,Expanded features
+zone_id_121,0.0,HVFHV,HVFHV history only,Expanded features
+zone_id_122,0.0,HVFHV,HVFHV history only,Expanded features
+zone_id_123,0.0,HVFHV,HVFHV history only,Expanded features
+zone_id_124,-0.0,HVFHV,HVFHV history only,Expanded features
+zone_id_125,-0.0,HVFHV,HVFHV history only,Expanded features
+zone_id_126,0.0,HVFHV,HVFHV history only,Expanded features
+zone_id_127,0.0,HVFHV,HVFHV history only,Expanded features
+zone_id_128,-0.0,HVFHV,HVFHV history only,Expanded features
+zone_id_129,0.0,HVFHV,HVFHV history only,Expanded features
+zone_id_130,0.0,HVFHV,HVFHV history only,Expanded features
+zone_id_131,-0.0,HVFHV,HVFHV history only,Expanded features
+zone_id_132,0.0,HVFHV,HVFHV history only,Expanded features
+zone_id_133,0.0,HVFHV,HVFHV history only,Expanded features
+zone_id_134,0.0,HVFHV,HVFHV history only,Expanded features
+zone_id_135,0.0,HVFHV,HVFHV history only,Expanded features
+zone_id_136,0.0,HVFHV,HVFHV history only,Expanded features
+zone_id_137,-0.0,HVFHV,HVFHV history only,Expanded features
+zone_id_138,0.0,HVFHV,HVFHV history only,Expanded features
+zone_id_139,0.0,HVFHV,HVFHV history only,Expanded features
+zone_id_140,-0.0,HVFHV,HVFHV history only,Expanded features
+zone_id_141,-0.0,HVFHV,HVFHV history only,Expanded features
+zone_id_142,-0.0,HVFHV,HVFHV history only,Expanded features
+zone_id_143,-0.0,HVFHV,HVFHV history only,Expanded features
+zone_id_144,-0.0,HVFHV,HVFHV history only,Expanded features
+zone_id_145,0.0,HVFHV,HVFHV history only,Expanded features
+zone_id_146,-0.0,HVFHV,HVFHV history only,Expanded features
+zone_id_147,0.0,HVFHV,HVFHV history only,Expanded features
+zone_id_148,-0.0,HVFHV,HVFHV history only,Expanded features
+zone_id_149,0.0,HVFHV,HVFHV history only,Expanded features
+zone_id_150,0.0,HVFHV,HVFHV history only,Expanded features
+zone_id_151,0.0,HVFHV,HVFHV history only,Expanded features
+zone_id_152,-0.0,HVFHV,HVFHV history only,Expanded features
+zone_id_153,0.0,HVFHV,HVFHV history only,Expanded features
+zone_id_154,-0.0,HVFHV,HVFHV history only,Expanded features
+zone_id_155,-0.0,HVFHV,HVFHV history only,Expanded features
+zone_id_156,0.0,HVFHV,HVFHV history only,Expanded features
+zone_id_157,0.0,HVFHV,HVFHV history only,Expanded features
+zone_id_158,-0.0,HVFHV,HVFHV history only,Expanded features
+zone_id_159,0.0,HVFHV,HVFHV history only,Expanded features
+zone_id_160,0.0,HVFHV,HVFHV history only,Expanded features
+zone_id_161,-0.0,HVFHV,HVFHV history only,Expanded features
+zone_id_162,-0.0,HVFHV,HVFHV history only,Expanded features
+zone_id_163,-0.0,HVFHV,HVFHV history only,Expanded features
+zone_id_164,0.0,HVFHV,HVFHV history only,Expanded features
+zone_id_165,0.0,HVFHV,HVFHV history only,Expanded features
+zone_id_166,-0.0,HVFHV,HVFHV history only,Expanded features
+zone_id_167,0.0,HVFHV,HVFHV history only,Expanded features
+zone_id_168,0.0,HVFHV,HVFHV history only,Expanded features
+zone_id_169,0.0,HVFHV,HVFHV history only,Expanded features
+zone_id_170,-0.0,HVFHV,HVFHV history only,Expanded features
+zone_id_171,0.0,HVFHV,HVFHV history only,Expanded features
+zone_id_172,-0.0,HVFHV,HVFHV history only,Expanded features
+zone_id_173,0.0,HVFHV,HVFHV history only,Expanded features
+zone_id_174,0.0,HVFHV,HVFHV history only,Expanded features
+zone_id_175,0.0,HVFHV,HVFHV history only,Expanded features
+zone_id_176,0.0,HVFHV,HVFHV history only,Expanded features
+zone_id_177,0.0,HVFHV,HVFHV history only,Expanded features
+zone_id_178,-0.0,HVFHV,HVFHV history only,Expanded features
+zone_id_179,0.0,HVFHV,HVFHV history only,Expanded features
+zone_id_180,0.0,HVFHV,HVFHV history only,Expanded features
+zone_id_181,-0.0,HVFHV,HVFHV history only,Expanded features
+zone_id_182,0.0,HVFHV,HVFHV history only,Expanded features
+zone_id_183,0.0,HVFHV,HVFHV history only,Expanded features
+zone_id_184,0.0,HVFHV,HVFHV history only,Expanded features
+zone_id_185,0.0,HVFHV,HVFHV history only,Expanded features
+zone_id_186,0.0,HVFHV,HVFHV history only,Expanded features
+zone_id_187,-0.0,HVFHV,HVFHV history only,Expanded features
+zone_id_188,0.0,HVFHV,HVFHV history only,Expanded features
+zone_id_189,-0.0,HVFHV,HVFHV history only,Expanded features
+zone_id_190,-0.0,HVFHV,HVFHV history only,Expanded features
+zone_id_191,0.0,HVFHV,HVFHV history only,Expanded features
+zone_id_192,0.0,HVFHV,HVFHV history only,Expanded features
+zone_id_193,0.0,HVFHV,HVFHV history only,Expanded features
+zone_id_194,0.0,HVFHV,HVFHV history only,Expanded features
+zone_id_195,-0.0,HVFHV,HVFHV history only,Expanded features
+zone_id_196,0.0,HVFHV,HVFHV history only,Expanded features
+zone_id_197,0.0,HVFHV,HVFHV history only,Expanded features
+zone_id_198,0.0,HVFHV,HVFHV history only,Expanded features
+zone_id_199,-0.0,HVFHV,HVFHV history only,Expanded features
+zone_id_200,-0.0,HVFHV,HVFHV history only,Expanded features
+zone_id_201,0.0,HVFHV,HVFHV history only,Expanded features
+zone_id_202,0.0,HVFHV,HVFHV history only,Expanded features
+zone_id_203,0.0,HVFHV,HVFHV history only,Expanded features
+zone_id_204,-0.0,HVFHV,HVFHV history only,Expanded features
+zone_id_205,0.0,HVFHV,HVFHV history only,Expanded features
+zone_id_206,0.0,HVFHV,HVFHV history only,Expanded features
+zone_id_207,-0.0,HVFHV,HVFHV history only,Expanded features
+zone_id_208,0.0,HVFHV,HVFHV history only,Expanded features
+zone_id_209,-0.0,HVFHV,HVFHV history only,Expanded features
+zone_id_210,0.0,HVFHV,HVFHV history only,Expanded features
+zone_id_211,-0.0,HVFHV,HVFHV history only,Expanded features
+zone_id_212,0.0,HVFHV,HVFHV history only,Expanded features
+zone_id_213,0.0,HVFHV,HVFHV history only,Expanded features
+zone_id_214,-0.0,HVFHV,HVFHV history only,Expanded features
+zone_id_215,0.0,HVFHV,HVFHV history only,Expanded features
+zone_id_216,0.0,HVFHV,HVFHV history only,Expanded features
+zone_id_217,0.0,HVFHV,HVFHV history only,Expanded features
+zone_id_218,0.0,HVFHV,HVFHV history only,Expanded features
+zone_id_219,0.0,HVFHV,HVFHV history only,Expanded features
+zone_id_220,0.0,HVFHV,HVFHV history only,Expanded features
+zone_id_221,0.0,HVFHV,HVFHV history only,Expanded features
+zone_id_222,0.0,HVFHV,HVFHV history only,Expanded features
+zone_id_223,0.0,HVFHV,HVFHV history only,Expanded features
+zone_id_224,-0.0,HVFHV,HVFHV history only,Expanded features
+zone_id_225,0.0,HVFHV,HVFHV history only,Expanded features
+zone_id_226,0.0,HVFHV,HVFHV history only,Expanded features
+zone_id_227,0.0,HVFHV,HVFHV history only,Expanded features
+zone_id_228,-0.0,HVFHV,HVFHV history only,Expanded features
+zone_id_229,-0.0,HVFHV,HVFHV history only,Expanded features
+zone_id_230,-0.0,HVFHV,HVFHV history only,Expanded features
+zone_id_231,-0.0,HVFHV,HVFHV history only,Expanded features
+zone_id_232,0.0,HVFHV,HVFHV history only,Expanded features
+zone_id_233,-0.0,HVFHV,HVFHV history only,Expanded features
+zone_id_234,-0.0,HVFHV,HVFHV history only,Expanded features
+zone_id_235,0.0,HVFHV,HVFHV history only,Expanded features
+zone_id_236,-0.0,HVFHV,HVFHV history only,Expanded features
+zone_id_237,-0.0,HVFHV,HVFHV history only,Expanded features
+zone_id_238,-0.0,HVFHV,HVFHV history only,Expanded features
+zone_id_239,-0.0,HVFHV,HVFHV history only,Expanded features
+zone_id_240,0.0,HVFHV,HVFHV history only,Expanded features
+zone_id_241,0.0,HVFHV,HVFHV history only,Expanded features
+zone_id_242,0.0,HVFHV,HVFHV history only,Expanded features
+zone_id_243,0.0,HVFHV,HVFHV history only,Expanded features
+zone_id_244,0.0,HVFHV,HVFHV history only,Expanded features
+zone_id_245,0.0,HVFHV,HVFHV history only,Expanded features
+zone_id_246,-0.0,HVFHV,HVFHV history only,Expanded features
+zone_id_247,0.0,HVFHV,HVFHV history only,Expanded features
+zone_id_248,0.0,HVFHV,HVFHV history only,Expanded features
+zone_id_249,-0.0,HVFHV,HVFHV history only,Expanded features
+zone_id_250,-0.0,HVFHV,HVFHV history only,Expanded features
+zone_id_251,0.0,HVFHV,HVFHV history only,Expanded features
+zone_id_252,0.0,HVFHV,HVFHV history only,Expanded features
+zone_id_253,-0.0,HVFHV,HVFHV history only,Expanded features
+zone_id_254,0.0,HVFHV,HVFHV history only,Expanded features
+zone_id_255,-0.0,HVFHV,HVFHV history only,Expanded features
+zone_id_256,-0.0,HVFHV,HVFHV history only,Expanded features
+zone_id_257,-0.0,HVFHV,HVFHV history only,Expanded features
+zone_id_258,0.0,HVFHV,HVFHV history only,Expanded features
+zone_id_259,0.0,HVFHV,HVFHV history only,Expanded features
+zone_id_260,0.0,HVFHV,HVFHV history only,Expanded features
+zone_id_261,-0.0,HVFHV,HVFHV history only,Expanded features
+zone_id_262,-0.0,HVFHV,HVFHV history only,Expanded features
+zone_id_263,-0.0,HVFHV,HVFHV history only,Expanded features
+hour_1,-0.12053138610416453,HVFHV,HVFHV history only,Expanded features
+hour_2,-0.10980100689110041,HVFHV,HVFHV history only,Expanded features
+hour_3,-0.03267009454085627,HVFHV,HVFHV history only,Expanded features
+hour_4,0.11821017447795473,HVFHV,HVFHV history only,Expanded features
+hour_5,0.1485428468005226,HVFHV,HVFHV history only,Expanded features
+hour_6,0.19753394106883665,HVFHV,HVFHV history only,Expanded features
+hour_7,0.1852301874979381,HVFHV,HVFHV history only,Expanded features
+hour_8,0.10940303252862542,HVFHV,HVFHV history only,Expanded features
+hour_9,0.005773909759868799,HVFHV,HVFHV history only,Expanded features
+hour_10,0.004909376954797793,HVFHV,HVFHV history only,Expanded features
+hour_11,0.06037354844140486,HVFHV,HVFHV history only,Expanded features
+hour_12,0.10406698192227404,HVFHV,HVFHV history only,Expanded features
+hour_13,0.1324966088049081,HVFHV,HVFHV history only,Expanded features
+hour_14,0.1569287340097159,HVFHV,HVFHV history only,Expanded features
+hour_15,0.12778227563018563,HVFHV,HVFHV history only,Expanded features
+hour_16,0.1187102915322072,HVFHV,HVFHV history only,Expanded features
+hour_17,0.15234766061466354,HVFHV,HVFHV history only,Expanded features
+hour_18,0.12968498856074792,HVFHV,HVFHV history only,Expanded features
+hour_19,0.0937352108503903,HVFHV,HVFHV history only,Expanded features
+hour_20,0.08779286936908623,HVFHV,HVFHV history only,Expanded features
+hour_21,0.10067039012134044,HVFHV,HVFHV history only,Expanded features
+hour_22,0.1108875062270246,HVFHV,HVFHV history only,Expanded features
+hour_23,0.0630717603484362,HVFHV,HVFHV history only,Expanded features
+day_of_week_1,0.03256485540592502,HVFHV,HVFHV history only,Expanded features
+day_of_week_2,0.041584941455546524,HVFHV,HVFHV history only,Expanded features
+day_of_week_3,0.04401386831950397,HVFHV,HVFHV history only,Expanded features
+day_of_week_4,0.05992511282298445,HVFHV,HVFHV history only,Expanded features
+day_of_week_5,0.03996274162309309,HVFHV,HVFHV history only,Expanded features
+day_of_week_6,-0.007805768785492148,HVFHV,HVFHV history only,Expanded features
+borough_Brooklyn,-0.0,HVFHV,HVFHV history only,Expanded features
+borough_Manhattan,-0.0007141436319718318,HVFHV,HVFHV history only,Expanded features
+borough_Queens,0.0,HVFHV,HVFHV history only,Expanded features
+borough_Staten Island,-0.0,HVFHV,HVFHV history only,Expanded features
+holiday_True,-0.030058610767828522,HVFHV,HVFHV history only,Expanded features
+log_fhvhv_pickups_lag_1,0.5961638275068903,HVFHV,HVFHV history only,Expanded features
+log_fhvhv_pickups_lag_24,0.23060345229664753,HVFHV,HVFHV history only,Expanded features
+log_fhvhv_pickups_lag_168,0.5099203523142771,HVFHV,HVFHV history only,Expanded features
+log_fhvhv_pickups_lag_2,0.15335554230491114,HVFHV,HVFHV history only,Expanded features
+log_fhvhv_pickups_lag_3,-0.004926835285027105,HVFHV,HVFHV history only,Expanded features
+log_fhvhv_pickups_mean_24h,-0.027471088074462847,HVFHV,HVFHV history only,Expanded features
+log_fhvhv_pickups_mean_6h_minus_24h,-0.0756471030297107,HVFHV,HVFHV history only,Expanded features
+month_sin,0.00046093710610463514,HVFHV,HVFHV history only,Expanded features
+month_cos,0.0006377957515801658,HVFHV,HVFHV history only,Expanded features
+Intercept,3.79839925415466,HVFHV,Yellow Taxi + HVFHV history,Expanded features
+zone_id_3,0.0,HVFHV,Yellow Taxi + HVFHV history,Expanded features
+zone_id_4,0.0,HVFHV,Yellow Taxi + HVFHV history,Expanded features
+zone_id_5,-0.0,HVFHV,Yellow Taxi + HVFHV history,Expanded features
+zone_id_6,-0.0,HVFHV,Yellow Taxi + HVFHV history,Expanded features
+zone_id_7,0.0,HVFHV,Yellow Taxi + HVFHV history,Expanded features
+zone_id_8,-0.0,HVFHV,Yellow Taxi + HVFHV history,Expanded features
+zone_id_9,-0.0,HVFHV,Yellow Taxi + HVFHV history,Expanded features
+zone_id_10,0.0,HVFHV,Yellow Taxi + HVFHV history,Expanded features
+zone_id_11,0.0,HVFHV,Yellow Taxi + HVFHV history,Expanded features
+zone_id_12,-0.0,HVFHV,Yellow Taxi + HVFHV history,Expanded features
+zone_id_13,-0.0,HVFHV,Yellow Taxi + HVFHV history,Expanded features
+zone_id_14,0.0,HVFHV,Yellow Taxi + HVFHV history,Expanded features
+zone_id_15,-0.0,HVFHV,Yellow Taxi + HVFHV history,Expanded features
+zone_id_16,0.0,HVFHV,Yellow Taxi + HVFHV history,Expanded features
+zone_id_17,0.0,HVFHV,Yellow Taxi + HVFHV history,Expanded features
+zone_id_18,0.0,HVFHV,Yellow Taxi + HVFHV history,Expanded features
+zone_id_19,0.0,HVFHV,Yellow Taxi + HVFHV history,Expanded features
+zone_id_20,0.0,HVFHV,Yellow Taxi + HVFHV history,Expanded features
+zone_id_21,0.0,HVFHV,Yellow Taxi + HVFHV history,Expanded features
+zone_id_22,0.0,HVFHV,Yellow Taxi + HVFHV history,Expanded features
+zone_id_23,0.0,HVFHV,Yellow Taxi + HVFHV history,Expanded features
+zone_id_24,-0.0,HVFHV,Yellow Taxi + HVFHV history,Expanded features
+zone_id_25,-0.0,HVFHV,Yellow Taxi + HVFHV history,Expanded features
+zone_id_26,0.0,HVFHV,Yellow Taxi + HVFHV history,Expanded features
+zone_id_27,-0.0,HVFHV,Yellow Taxi + HVFHV history,Expanded features
+zone_id_28,0.0,HVFHV,Yellow Taxi + HVFHV history,Expanded features
+zone_id_29,0.0,HVFHV,Yellow Taxi + HVFHV history,Expanded features
+zone_id_30,-0.0,HVFHV,Yellow Taxi + HVFHV history,Expanded features
+zone_id_31,0.0,HVFHV,Yellow Taxi + HVFHV history,Expanded features
+zone_id_32,0.0,HVFHV,Yellow Taxi + HVFHV history,Expanded features
+zone_id_33,-0.0,HVFHV,Yellow Taxi + HVFHV history,Expanded features
+zone_id_34,0.0,HVFHV,Yellow Taxi + HVFHV history,Expanded features
+zone_id_35,0.0,HVFHV,Yellow Taxi + HVFHV history,Expanded features
+zone_id_36,0.0,HVFHV,Yellow Taxi + HVFHV history,Expanded features
+zone_id_37,0.0,HVFHV,Yellow Taxi + HVFHV history,Expanded features
+zone_id_38,0.0,HVFHV,Yellow Taxi + HVFHV history,Expanded features
+zone_id_39,0.0,HVFHV,Yellow Taxi + HVFHV history,Expanded features
+zone_id_40,-0.0,HVFHV,Yellow Taxi + HVFHV history,Expanded features
+zone_id_41,0.0,HVFHV,Yellow Taxi + HVFHV history,Expanded features
+zone_id_42,0.0,HVFHV,Yellow Taxi + HVFHV history,Expanded features
+zone_id_43,-0.0,HVFHV,Yellow Taxi + HVFHV history,Expanded features
+zone_id_44,-0.0,HVFHV,Yellow Taxi + HVFHV history,Expanded features
+zone_id_45,0.0,HVFHV,Yellow Taxi + HVFHV history,Expanded features
+zone_id_46,-0.0,HVFHV,Yellow Taxi + HVFHV history,Expanded features
+zone_id_47,0.0,HVFHV,Yellow Taxi + HVFHV history,Expanded features
+zone_id_48,-0.0,HVFHV,Yellow Taxi + HVFHV history,Expanded features
+zone_id_49,0.0,HVFHV,Yellow Taxi + HVFHV history,Expanded features
+zone_id_50,0.0,HVFHV,Yellow Taxi + HVFHV history,Expanded features
+zone_id_51,0.0,HVFHV,Yellow Taxi + HVFHV history,Expanded features
+zone_id_52,-0.0,HVFHV,Yellow Taxi + HVFHV history,Expanded features
+zone_id_53,0.0,HVFHV,Yellow Taxi + HVFHV history,Expanded features
+zone_id_54,-0.0,HVFHV,Yellow Taxi + HVFHV history,Expanded features
+zone_id_55,0.0,HVFHV,Yellow Taxi + HVFHV history,Expanded features
+zone_id_56,0.0,HVFHV,Yellow Taxi + HVFHV history,Expanded features
+zone_id_57,0.0,HVFHV,Yellow Taxi + HVFHV history,Expanded features
+zone_id_58,-0.0,HVFHV,Yellow Taxi + HVFHV history,Expanded features
+zone_id_59,-0.0,HVFHV,Yellow Taxi + HVFHV history,Expanded features
+zone_id_60,0.0,HVFHV,Yellow Taxi + HVFHV history,Expanded features
+zone_id_61,0.0,HVFHV,Yellow Taxi + HVFHV history,Expanded features
+zone_id_62,0.0,HVFHV,Yellow Taxi + HVFHV history,Expanded features
+zone_id_63,0.0,HVFHV,Yellow Taxi + HVFHV history,Expanded features
+zone_id_64,-0.0,HVFHV,Yellow Taxi + HVFHV history,Expanded features
+zone_id_65,-0.0,HVFHV,Yellow Taxi + HVFHV history,Expanded features
+zone_id_66,-0.0,HVFHV,Yellow Taxi + HVFHV history,Expanded features
+zone_id_67,0.0,HVFHV,Yellow Taxi + HVFHV history,Expanded features
+zone_id_68,-0.0,HVFHV,Yellow Taxi + HVFHV history,Expanded features
+zone_id_69,0.0,HVFHV,Yellow Taxi + HVFHV history,Expanded features
+zone_id_70,0.0,HVFHV,Yellow Taxi + HVFHV history,Expanded features
+zone_id_71,0.0,HVFHV,Yellow Taxi + HVFHV history,Expanded features
+zone_id_72,0.0,HVFHV,Yellow Taxi + HVFHV history,Expanded features
+zone_id_73,0.0,HVFHV,Yellow Taxi + HVFHV history,Expanded features
+zone_id_74,0.0,HVFHV,Yellow Taxi + HVFHV history,Expanded features
+zone_id_75,0.0,HVFHV,Yellow Taxi + HVFHV history,Expanded features
+zone_id_76,0.0,HVFHV,Yellow Taxi + HVFHV history,Expanded features
+zone_id_77,0.0,HVFHV,Yellow Taxi + HVFHV history,Expanded features
+zone_id_78,0.0,HVFHV,Yellow Taxi + HVFHV history,Expanded features
+zone_id_79,-0.0,HVFHV,Yellow Taxi + HVFHV history,Expanded features
+zone_id_80,-0.0,HVFHV,Yellow Taxi + HVFHV history,Expanded features
+zone_id_81,0.0,HVFHV,Yellow Taxi + HVFHV history,Expanded features
+zone_id_82,0.0,HVFHV,Yellow Taxi + HVFHV history,Expanded features
+zone_id_83,0.0,HVFHV,Yellow Taxi + HVFHV history,Expanded features
+zone_id_84,-0.0,HVFHV,Yellow Taxi + HVFHV history,Expanded features
+zone_id_85,0.0,HVFHV,Yellow Taxi + HVFHV history,Expanded features
+zone_id_86,0.0,HVFHV,Yellow Taxi + HVFHV history,Expanded features
+zone_id_87,-0.0,HVFHV,Yellow Taxi + HVFHV history,Expanded features
+zone_id_88,0.0,HVFHV,Yellow Taxi + HVFHV history,Expanded features
+zone_id_89,0.0,HVFHV,Yellow Taxi + HVFHV history,Expanded features
+zone_id_90,-0.0,HVFHV,Yellow Taxi + HVFHV history,Expanded features
+zone_id_91,0.0,HVFHV,Yellow Taxi + HVFHV history,Expanded features
+zone_id_92,0.0,HVFHV,Yellow Taxi + HVFHV history,Expanded features
+zone_id_93,-0.0,HVFHV,Yellow Taxi + HVFHV history,Expanded features
+zone_id_94,0.0,HVFHV,Yellow Taxi + HVFHV history,Expanded features
+zone_id_95,0.0,HVFHV,Yellow Taxi + HVFHV history,Expanded features
+zone_id_96,-0.0,HVFHV,Yellow Taxi + HVFHV history,Expanded features
+zone_id_97,-0.0,HVFHV,Yellow Taxi + HVFHV history,Expanded features
+zone_id_98,-0.0,HVFHV,Yellow Taxi + HVFHV history,Expanded features
+zone_id_99,-0.0,HVFHV,Yellow Taxi + HVFHV history,Expanded features
+zone_id_100,-0.0,HVFHV,Yellow Taxi + HVFHV history,Expanded features
+zone_id_101,-0.0,HVFHV,Yellow Taxi + HVFHV history,Expanded features
+zone_id_102,0.0,HVFHV,Yellow Taxi + HVFHV history,Expanded features
+zone_id_103,-0.0,HVFHV,Yellow Taxi + HVFHV history,Expanded features
+zone_id_104,-0.0,HVFHV,Yellow Taxi + HVFHV history,Expanded features
+zone_id_105,-0.0,HVFHV,Yellow Taxi + HVFHV history,Expanded features
+zone_id_106,-0.0,HVFHV,Yellow Taxi + HVFHV history,Expanded features
+zone_id_107,-0.0,HVFHV,Yellow Taxi + HVFHV history,Expanded features
+zone_id_108,0.0,HVFHV,Yellow Taxi + HVFHV history,Expanded features
+zone_id_109,-0.0,HVFHV,Yellow Taxi + HVFHV history,Expanded features
+zone_id_110,-0.0,HVFHV,Yellow Taxi + HVFHV history,Expanded features
+zone_id_111,-0.0,HVFHV,Yellow Taxi + HVFHV history,Expanded features
+zone_id_112,0.0,HVFHV,Yellow Taxi + HVFHV history,Expanded features
+zone_id_113,-0.0,HVFHV,Yellow Taxi + HVFHV history,Expanded features
+zone_id_114,-0.0,HVFHV,Yellow Taxi + HVFHV history,Expanded features
+zone_id_115,-0.0,HVFHV,Yellow Taxi + HVFHV history,Expanded features
+zone_id_116,0.0,HVFHV,Yellow Taxi + HVFHV history,Expanded features
+zone_id_117,0.0,HVFHV,Yellow Taxi + HVFHV history,Expanded features
+zone_id_118,-0.0,HVFHV,Yellow Taxi + HVFHV history,Expanded features
+zone_id_119,0.0,HVFHV,Yellow Taxi + HVFHV history,Expanded features
+zone_id_120,0.0,HVFHV,Yellow Taxi + HVFHV history,Expanded features
+zone_id_121,0.0,HVFHV,Yellow Taxi + HVFHV history,Expanded features
+zone_id_122,0.0,HVFHV,Yellow Taxi + HVFHV history,Expanded features
+zone_id_123,0.0,HVFHV,Yellow Taxi + HVFHV history,Expanded features
+zone_id_124,0.0,HVFHV,Yellow Taxi + HVFHV history,Expanded features
+zone_id_125,-0.0,HVFHV,Yellow Taxi + HVFHV history,Expanded features
+zone_id_126,0.0,HVFHV,Yellow Taxi + HVFHV history,Expanded features
+zone_id_127,0.0,HVFHV,Yellow Taxi + HVFHV history,Expanded features
+zone_id_128,0.0,HVFHV,Yellow Taxi + HVFHV history,Expanded features
+zone_id_129,0.0,HVFHV,Yellow Taxi + HVFHV history,Expanded features
+zone_id_130,0.0,HVFHV,Yellow Taxi + HVFHV history,Expanded features
+zone_id_131,-0.0,HVFHV,Yellow Taxi + HVFHV history,Expanded features
+zone_id_132,-0.0,HVFHV,Yellow Taxi + HVFHV history,Expanded features
+zone_id_133,0.0,HVFHV,Yellow Taxi + HVFHV history,Expanded features
+zone_id_134,0.0,HVFHV,Yellow Taxi + HVFHV history,Expanded features
+zone_id_135,0.0,HVFHV,Yellow Taxi + HVFHV history,Expanded features
+zone_id_136,0.0,HVFHV,Yellow Taxi + HVFHV history,Expanded features
+zone_id_137,-0.0,HVFHV,Yellow Taxi + HVFHV history,Expanded features
+zone_id_138,-0.0,HVFHV,Yellow Taxi + HVFHV history,Expanded features
+zone_id_139,0.0,HVFHV,Yellow Taxi + HVFHV history,Expanded features
+zone_id_140,-0.0,HVFHV,Yellow Taxi + HVFHV history,Expanded features
+zone_id_141,-0.0,HVFHV,Yellow Taxi + HVFHV history,Expanded features
+zone_id_142,-0.0,HVFHV,Yellow Taxi + HVFHV history,Expanded features
+zone_id_143,-0.0,HVFHV,Yellow Taxi + HVFHV history,Expanded features
+zone_id_144,-0.0,HVFHV,Yellow Taxi + HVFHV history,Expanded features
+zone_id_145,0.0,HVFHV,Yellow Taxi + HVFHV history,Expanded features
+zone_id_146,-0.0,HVFHV,Yellow Taxi + HVFHV history,Expanded features
+zone_id_147,0.0,HVFHV,Yellow Taxi + HVFHV history,Expanded features
+zone_id_148,0.0,HVFHV,Yellow Taxi + HVFHV history,Expanded features
+zone_id_149,0.0,HVFHV,Yellow Taxi + HVFHV history,Expanded features
+zone_id_150,0.0,HVFHV,Yellow Taxi + HVFHV history,Expanded features
+zone_id_151,0.0,HVFHV,Yellow Taxi + HVFHV history,Expanded features
+zone_id_152,0.0,HVFHV,Yellow Taxi + HVFHV history,Expanded features
+zone_id_153,0.0,HVFHV,Yellow Taxi + HVFHV history,Expanded features
+zone_id_154,-0.0,HVFHV,Yellow Taxi + HVFHV history,Expanded features
+zone_id_155,0.0,HVFHV,Yellow Taxi + HVFHV history,Expanded features
+zone_id_156,0.0,HVFHV,Yellow Taxi + HVFHV history,Expanded features
+zone_id_157,0.0,HVFHV,Yellow Taxi + HVFHV history,Expanded features
+zone_id_158,-0.0,HVFHV,Yellow Taxi + HVFHV history,Expanded features
+zone_id_159,0.0,HVFHV,Yellow Taxi + HVFHV history,Expanded features
+zone_id_160,0.0,HVFHV,Yellow Taxi + HVFHV history,Expanded features
+zone_id_161,-0.0,HVFHV,Yellow Taxi + HVFHV history,Expanded features
+zone_id_162,-0.0,HVFHV,Yellow Taxi + HVFHV history,Expanded features
+zone_id_163,-0.0,HVFHV,Yellow Taxi + HVFHV history,Expanded features
+zone_id_164,-0.0,HVFHV,Yellow Taxi + HVFHV history,Expanded features
+zone_id_165,0.0,HVFHV,Yellow Taxi + HVFHV history,Expanded features
+zone_id_166,0.0,HVFHV,Yellow Taxi + HVFHV history,Expanded features
+zone_id_167,0.0,HVFHV,Yellow Taxi + HVFHV history,Expanded features
+zone_id_168,0.0,HVFHV,Yellow Taxi + HVFHV history,Expanded features
+zone_id_169,0.0,HVFHV,Yellow Taxi + HVFHV history,Expanded features
+zone_id_170,-0.0,HVFHV,Yellow Taxi + HVFHV history,Expanded features
+zone_id_171,0.0,HVFHV,Yellow Taxi + HVFHV history,Expanded features
+zone_id_172,-0.0,HVFHV,Yellow Taxi + HVFHV history,Expanded features
+zone_id_173,0.0,HVFHV,Yellow Taxi + HVFHV history,Expanded features
+zone_id_174,0.0,HVFHV,Yellow Taxi + HVFHV history,Expanded features
+zone_id_175,0.0,HVFHV,Yellow Taxi + HVFHV history,Expanded features
+zone_id_176,-0.0,HVFHV,Yellow Taxi + HVFHV history,Expanded features
+zone_id_177,0.0,HVFHV,Yellow Taxi + HVFHV history,Expanded features
+zone_id_178,-0.0,HVFHV,Yellow Taxi + HVFHV history,Expanded features
+zone_id_179,0.0,HVFHV,Yellow Taxi + HVFHV history,Expanded features
+zone_id_180,0.0,HVFHV,Yellow Taxi + HVFHV history,Expanded features
+zone_id_181,-0.0,HVFHV,Yellow Taxi + HVFHV history,Expanded features
+zone_id_182,0.0,HVFHV,Yellow Taxi + HVFHV history,Expanded features
+zone_id_183,0.0,HVFHV,Yellow Taxi + HVFHV history,Expanded features
+zone_id_184,-0.0,HVFHV,Yellow Taxi + HVFHV history,Expanded features
+zone_id_185,0.0,HVFHV,Yellow Taxi + HVFHV history,Expanded features
+zone_id_186,-0.0,HVFHV,Yellow Taxi + HVFHV history,Expanded features
+zone_id_187,-0.0,HVFHV,Yellow Taxi + HVFHV history,Expanded features
+zone_id_188,0.0,HVFHV,Yellow Taxi + HVFHV history,Expanded features
+zone_id_189,0.0,HVFHV,Yellow Taxi + HVFHV history,Expanded features
+zone_id_190,-0.0,HVFHV,Yellow Taxi + HVFHV history,Expanded features
+zone_id_191,0.0,HVFHV,Yellow Taxi + HVFHV history,Expanded features
+zone_id_192,0.0,HVFHV,Yellow Taxi + HVFHV history,Expanded features
+zone_id_193,-0.0,HVFHV,Yellow Taxi + HVFHV history,Expanded features
+zone_id_194,0.0,HVFHV,Yellow Taxi + HVFHV history,Expanded features
+zone_id_195,-0.0,HVFHV,Yellow Taxi + HVFHV history,Expanded features
+zone_id_196,0.0,HVFHV,Yellow Taxi + HVFHV history,Expanded features
+zone_id_197,0.0,HVFHV,Yellow Taxi + HVFHV history,Expanded features
+zone_id_198,0.0,HVFHV,Yellow Taxi + HVFHV history,Expanded features
+zone_id_199,-0.0,HVFHV,Yellow Taxi + HVFHV history,Expanded features
+zone_id_200,-0.0,HVFHV,Yellow Taxi + HVFHV history,Expanded features
+zone_id_201,0.0,HVFHV,Yellow Taxi + HVFHV history,Expanded features
+zone_id_202,0.0,HVFHV,Yellow Taxi + HVFHV history,Expanded features
+zone_id_203,0.0,HVFHV,Yellow Taxi + HVFHV history,Expanded features
+zone_id_204,-0.0,HVFHV,Yellow Taxi + HVFHV history,Expanded features
+zone_id_205,0.0,HVFHV,Yellow Taxi + HVFHV history,Expanded features
+zone_id_206,0.0,HVFHV,Yellow Taxi + HVFHV history,Expanded features
+zone_id_207,-0.0,HVFHV,Yellow Taxi + HVFHV history,Expanded features
+zone_id_208,0.0,HVFHV,Yellow Taxi + HVFHV history,Expanded features
+zone_id_209,0.0,HVFHV,Yellow Taxi + HVFHV history,Expanded features
+zone_id_210,0.0,HVFHV,Yellow Taxi + HVFHV history,Expanded features
+zone_id_211,-0.0,HVFHV,Yellow Taxi + HVFHV history,Expanded features
+zone_id_212,0.0,HVFHV,Yellow Taxi + HVFHV history,Expanded features
+zone_id_213,0.0,HVFHV,Yellow Taxi + HVFHV history,Expanded features
+zone_id_214,-0.0,HVFHV,Yellow Taxi + HVFHV history,Expanded features
+zone_id_215,0.0,HVFHV,Yellow Taxi + HVFHV history,Expanded features
+zone_id_216,0.0,HVFHV,Yellow Taxi + HVFHV history,Expanded features
+zone_id_217,0.0,HVFHV,Yellow Taxi + HVFHV history,Expanded features
+zone_id_218,0.0,HVFHV,Yellow Taxi + HVFHV history,Expanded features
+zone_id_219,0.0,HVFHV,Yellow Taxi + HVFHV history,Expanded features
+zone_id_220,0.0,HVFHV,Yellow Taxi + HVFHV history,Expanded features
+zone_id_221,0.0,HVFHV,Yellow Taxi + HVFHV history,Expanded features
+zone_id_222,0.0,HVFHV,Yellow Taxi + HVFHV history,Expanded features
+zone_id_223,0.0,HVFHV,Yellow Taxi + HVFHV history,Expanded features
+zone_id_224,0.0,HVFHV,Yellow Taxi + HVFHV history,Expanded features
+zone_id_225,0.0,HVFHV,Yellow Taxi + HVFHV history,Expanded features
+zone_id_226,0.0,HVFHV,Yellow Taxi + HVFHV history,Expanded features
+zone_id_227,0.0,HVFHV,Yellow Taxi + HVFHV history,Expanded features
+zone_id_228,0.0,HVFHV,Yellow Taxi + HVFHV history,Expanded features
+zone_id_229,-0.0,HVFHV,Yellow Taxi + HVFHV history,Expanded features
+zone_id_230,-0.0,HVFHV,Yellow Taxi + HVFHV history,Expanded features
+zone_id_231,-0.0,HVFHV,Yellow Taxi + HVFHV history,Expanded features
+zone_id_232,0.0,HVFHV,Yellow Taxi + HVFHV history,Expanded features
+zone_id_233,-0.0,HVFHV,Yellow Taxi + HVFHV history,Expanded features
+zone_id_234,-0.0,HVFHV,Yellow Taxi + HVFHV history,Expanded features
+zone_id_235,0.0,HVFHV,Yellow Taxi + HVFHV history,Expanded features
+zone_id_236,-0.0,HVFHV,Yellow Taxi + HVFHV history,Expanded features
+zone_id_237,-0.0,HVFHV,Yellow Taxi + HVFHV history,Expanded features
+zone_id_238,-0.0,HVFHV,Yellow Taxi + HVFHV history,Expanded features
+zone_id_239,-0.0,HVFHV,Yellow Taxi + HVFHV history,Expanded features
+zone_id_240,-0.0,HVFHV,Yellow Taxi + HVFHV history,Expanded features
+zone_id_241,0.0,HVFHV,Yellow Taxi + HVFHV history,Expanded features
+zone_id_242,0.0,HVFHV,Yellow Taxi + HVFHV history,Expanded features
+zone_id_243,0.0,HVFHV,Yellow Taxi + HVFHV history,Expanded features
+zone_id_244,0.0,HVFHV,Yellow Taxi + HVFHV history,Expanded features
+zone_id_245,0.0,HVFHV,Yellow Taxi + HVFHV history,Expanded features
+zone_id_246,-0.0,HVFHV,Yellow Taxi + HVFHV history,Expanded features
+zone_id_247,0.0,HVFHV,Yellow Taxi + HVFHV history,Expanded features
+zone_id_248,0.0,HVFHV,Yellow Taxi + HVFHV history,Expanded features
+zone_id_249,-0.0,HVFHV,Yellow Taxi + HVFHV history,Expanded features
+zone_id_250,0.0,HVFHV,Yellow Taxi + HVFHV history,Expanded features
+zone_id_251,-0.0,HVFHV,Yellow Taxi + HVFHV history,Expanded features
+zone_id_252,0.0,HVFHV,Yellow Taxi + HVFHV history,Expanded features
+zone_id_253,-0.0,HVFHV,Yellow Taxi + HVFHV history,Expanded features
+zone_id_254,0.0,HVFHV,Yellow Taxi + HVFHV history,Expanded features
+zone_id_255,-0.0,HVFHV,Yellow Taxi + HVFHV history,Expanded features
+zone_id_256,-0.0,HVFHV,Yellow Taxi + HVFHV history,Expanded features
+zone_id_257,-0.0,HVFHV,Yellow Taxi + HVFHV history,Expanded features
+zone_id_258,0.0,HVFHV,Yellow Taxi + HVFHV history,Expanded features
+zone_id_259,0.0,HVFHV,Yellow Taxi + HVFHV history,Expanded features
+zone_id_260,0.0,HVFHV,Yellow Taxi + HVFHV history,Expanded features
+zone_id_261,-0.0,HVFHV,Yellow Taxi + HVFHV history,Expanded features
+zone_id_262,-0.0,HVFHV,Yellow Taxi + HVFHV history,Expanded features
+zone_id_263,-0.0,HVFHV,Yellow Taxi + HVFHV history,Expanded features
+hour_1,-0.12168339010786688,HVFHV,Yellow Taxi + HVFHV history,Expanded features
+hour_2,-0.11167964853942264,HVFHV,Yellow Taxi + HVFHV history,Expanded features
+hour_3,-0.034356461757706375,HVFHV,Yellow Taxi + HVFHV history,Expanded features
+hour_4,0.11997427637926789,HVFHV,Yellow Taxi + HVFHV history,Expanded features
+hour_5,0.15438268356832538,HVFHV,Yellow Taxi + HVFHV history,Expanded features
+hour_6,0.20818996151649885,HVFHV,Yellow Taxi + HVFHV history,Expanded features
+hour_7,0.1945956467068425,HVFHV,Yellow Taxi + HVFHV history,Expanded features
+hour_8,0.1165860147680051,HVFHV,Yellow Taxi + HVFHV history,Expanded features
+hour_9,0.011705467362985209,HVFHV,Yellow Taxi + HVFHV history,Expanded features
+hour_10,0.008425766801389598,HVFHV,Yellow Taxi + HVFHV history,Expanded features
+hour_11,0.0613004614770805,HVFHV,Yellow Taxi + HVFHV history,Expanded features
+hour_12,0.10281854033966253,HVFHV,Yellow Taxi + HVFHV history,Expanded features
+hour_13,0.13071661938203527,HVFHV,Yellow Taxi + HVFHV history,Expanded features
+hour_14,0.1573237325520541,HVFHV,Yellow Taxi + HVFHV history,Expanded features
+hour_15,0.12992673333498048,HVFHV,Yellow Taxi + HVFHV history,Expanded features
+hour_16,0.12127927228643143,HVFHV,Yellow Taxi + HVFHV history,Expanded features
+hour_17,0.15539117283373516,HVFHV,Yellow Taxi + HVFHV history,Expanded features
+hour_18,0.13308750918976886,HVFHV,Yellow Taxi + HVFHV history,Expanded features
+hour_19,0.09657698474498412,HVFHV,Yellow Taxi + HVFHV history,Expanded features
+hour_20,0.09080809975081638,HVFHV,Yellow Taxi + HVFHV history,Expanded features
+hour_21,0.10386094732364268,HVFHV,Yellow Taxi + HVFHV history,Expanded features
+hour_22,0.11275083379806253,HVFHV,Yellow Taxi + HVFHV history,Expanded features
+hour_23,0.06373800420254051,HVFHV,Yellow Taxi + HVFHV history,Expanded features
+day_of_week_1,0.03308493363415794,HVFHV,Yellow Taxi + HVFHV history,Expanded features
+day_of_week_2,0.04226849950290977,HVFHV,Yellow Taxi + HVFHV history,Expanded features
+day_of_week_3,0.04515424839620188,HVFHV,Yellow Taxi + HVFHV history,Expanded features
+day_of_week_4,0.06177554755506526,HVFHV,Yellow Taxi + HVFHV history,Expanded features
+day_of_week_5,0.04176334425152965,HVFHV,Yellow Taxi + HVFHV history,Expanded features
+day_of_week_6,-0.006913407008544574,HVFHV,Yellow Taxi + HVFHV history,Expanded features
+borough_Brooklyn,0.0,HVFHV,Yellow Taxi + HVFHV history,Expanded features
+borough_Manhattan,-0.0025275540178208893,HVFHV,Yellow Taxi + HVFHV history,Expanded features
+borough_Queens,0.0,HVFHV,Yellow Taxi + HVFHV history,Expanded features
+borough_Staten Island,-0.0,HVFHV,Yellow Taxi + HVFHV history,Expanded features
+holiday_True,-0.029584255934727684,HVFHV,Yellow Taxi + HVFHV history,Expanded features
+log_yellow_pickups_lag_1,0.07024337820175815,HVFHV,Yellow Taxi + HVFHV history,Expanded features
+log_yellow_pickups_lag_24,-0.009305842352167873,HVFHV,Yellow Taxi + HVFHV history,Expanded features
+log_yellow_pickups_lag_168,0.02443193978870978,HVFHV,Yellow Taxi + HVFHV history,Expanded features
+log_yellow_pickups_lag_2,-0.0035810048691512315,HVFHV,Yellow Taxi + HVFHV history,Expanded features
+log_yellow_pickups_lag_3,-0.0306781629467849,HVFHV,Yellow Taxi + HVFHV history,Expanded features
+log_yellow_pickups_mean_24h,-0.04606622178942586,HVFHV,Yellow Taxi + HVFHV history,Expanded features
+log_yellow_pickups_mean_6h_minus_24h,-0.0016259357741143568,HVFHV,Yellow Taxi + HVFHV history,Expanded features
+log_fhvhv_pickups_lag_1,0.5783918554903527,HVFHV,Yellow Taxi + HVFHV history,Expanded features
+log_fhvhv_pickups_lag_24,0.22834256596552938,HVFHV,Yellow Taxi + HVFHV history,Expanded features
+log_fhvhv_pickups_lag_168,0.4946443565241696,HVFHV,Yellow Taxi + HVFHV history,Expanded features
+log_fhvhv_pickups_lag_2,0.14865094009821317,HVFHV,Yellow Taxi + HVFHV history,Expanded features
+log_fhvhv_pickups_lag_3,-0.0,HVFHV,Yellow Taxi + HVFHV history,Expanded features
+log_fhvhv_pickups_mean_24h,0.0034470970465517647,HVFHV,Yellow Taxi + HVFHV history,Expanded features
+log_fhvhv_pickups_mean_6h_minus_24h,-0.06900278604565688,HVFHV,Yellow Taxi + HVFHV history,Expanded features
+month_sin,0.00045017564656098426,HVFHV,Yellow Taxi + HVFHV history,Expanded features
+month_cos,0.0006199825708962564,HVFHV,Yellow Taxi + HVFHV history,Expanded features
