@@ -270,6 +270,14 @@ def run_final(data: pd.DataFrame, args: argparse.Namespace, trees: int) -> None:
     metrics.update(train_rows=len(train), sampled_train_rows=len(sampled), test_rows=len(test), boosted_rounds=trees, fit_seconds=round(time.perf_counter() - started, 2), evaluation_period="all 2024")
     (args.output / "final_test_metrics.json").write_text(json.dumps(metrics, indent=2), encoding="utf-8")
     pd.DataFrame({"feature": FEATURES, "gain": fitted.feature_importances_}).sort_values("gain", ascending=False).to_csv(args.output / "feature_importance_gain.csv", index=False)
+    scored = test[["service_type"]].copy()
+    scored["_prediction"] = prediction
+    by_service = []
+    for service, group in scored.groupby("service_type", observed=True):
+        row = score(group["_prediction"].to_numpy(), test.loc[group.index])
+        row.update(service_type=service, test_rows=len(group))
+        by_service.append(row)
+    pd.DataFrame(by_service).to_csv(args.output / "metrics_by_service.csv", index=False)
     if args.write_predictions:
         output = test[["datetime", "service_type", "zone_id", "target_pickups"]].copy()
         output["xgboost_predicted_log_demand"] = prediction

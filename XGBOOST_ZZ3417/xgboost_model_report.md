@@ -65,8 +65,32 @@ service.
 The model improves on the seasonal baseline by roughly 22% in log-demand MAE
 and explains 47.5% of the baseline-relative out-of-sample squared error.
 
-The three largest gain features are the 168-hour pickup lag (0.649), the
-one-hour pickup lag (0.218), and the 24-hour pickup lag (0.123), which is
+## Service-level comparison on the shared cohort
+
+The shared 2024 cohort has 2,299,312 rows for each service. The table below
+uses identical log-demand metrics and the same weekly-baseline definition as
+the Historical Mean, Ridge, and Lasso components.
+
+| Service | Model | Log-MAE | Log-RMSE | MASE |
+|---|---|---:|---:|---:|
+| Yellow | Historical Mean | 0.2707 | 0.4284 | 1.1300 |
+| Yellow | Ridge | 0.2693 | 0.4070 | 1.1242 |
+| Yellow | Lasso | 0.2674 | 0.4089 | 1.1160 |
+| Yellow | XGBoost | **0.2472** | **0.3769** | **0.8329** |
+| HVFHV | Historical Mean | 0.1917 | 0.2828 | 0.8390 |
+| HVFHV | Ridge | 0.1843 | 0.2688 | 0.8067 |
+| HVFHV | Lasso | 0.1843 | 0.2690 | 0.8067 |
+| HVFHV | XGBoost | **0.1646** | **0.2410** | **0.7201** |
+
+The XGBoost service-level test metrics are in
+aligned_results/metrics_by_service.csv. The Random Forest branch uses the same
+underlying TLC services and calendar period, but it independently constructs
+features with a December 2022 warm-up plus weather, drop-off, and spatial
+inputs; its scores should therefore be reported separately rather than treated
+as a strict same-feature comparison.
+
+The three largest gain features are the 168-hour pickup lag (0.650), the
+one-hour pickup lag (0.226), and the 24-hour pickup lag (0.114), which is
 consistent with strong weekly, short-term, and daily demand patterns.
 
 ## Reproduction

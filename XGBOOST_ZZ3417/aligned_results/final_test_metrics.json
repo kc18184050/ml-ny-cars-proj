@@ -13,6 +13,6 @@
   "sampled_train_rows": 1000000,
   "test_rows": 4598624,
   "boosted_rounds": 339,
-  "fit_seconds": 52.39,
+  "fit_seconds": 51.88,
   "evaluation_period": "all 2024"
 }
