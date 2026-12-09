@@ -15,10 +15,10 @@ historical_mean branch:
 - source rows: 4,596,004 zone-hour records, January 2023 through December 2024;
 - services: Yellow Taxi and HVFHV only.
 
-The script converts the shared wide panel to a two-service modeling table. It
-creates the same next-hour pickup task for each service, using current-hour
-pickups and strictly historical 1, 2, 3, 24, and 168-hour lags. It excludes
-the daylight-saving repeated hour, as do the Lasso and Ridge workflows.
+The script converts the shared wide panel to a two-service modeling table. Its
+datetime labels the target hour, and it uses only strictly historical 1, 2, 3,
+24, and 168-hour pickup lags. It excludes the daylight-saving repeated hour,
+as do the Lasso and Ridge workflows.
 
 ## Evaluation
 

@@ -10,7 +10,7 @@ e2139c5a4acba61f86121a77a0dfacd5fe9c4f9bdfb99cc54656e1e698ff98b4.
 The source contains 4,596,004 NYC taxi-zone/hour records from January 2023
 through December 2024. It covers only the two group services: Yellow Taxi and
 High-Volume For-Hire Vehicles (HVFHV). The XGBoost preprocessing converts the
-wide panel to 9,092,448 complete service-zone/hour modeling records after
+wide panel to 9,096,640 complete service-zone/hour modeling records after
 excluding repeated daylight-saving hours and rows without all required lags.
 
 Each row forecasts log(1 + pickups) during the hour identified by datetime.
@@ -39,26 +39,28 @@ class-balanced training sample per fold.
 
 | Candidate | Mean log-MAE | Mean log-RMSE | Mean OOS R-squared | Median trees |
 |---|---:|---:|---:|---:|
-| Shallow regularized | **0.1973** | **0.3047** | **0.4989** | 331 |
-| Medium default | 0.1983 | 0.3093 | 0.4866 | 150 |
-| Deeper regularized | 0.2020 | 0.3148 | 0.4691 | 142 |
+| Shallow regularized | **0.1979** | **0.3059** | **0.4966** | 339 |
+| Medium default | 0.1992 | 0.3103 | 0.4845 | 201 |
+| Deeper regularized | 0.2027 | 0.3164 | 0.4658 | 145 |
 
 The selected model uses depth 6, learning rate 0.07, minimum child weight 20,
-subsample 0.90, column subsample 0.80, alpha 0.05, lambda 2.0, and 331 trees.
+subsample 0.90, column subsample 0.80, alpha 0.05, lambda 2.0, and 339 trees.
 
 ## Final 2024 test
 
 The final fit uses a class-balanced one-million-row sample from the complete
-2023 training set and evaluates 4,596,528 2024 service-zone/hour rows.
+2023 training set and evaluates 4,598,624 2024 service-zone/hour rows. This
+is exactly the combined Lasso final-test cohort: 2,299,312 rows for each
+service.
 
 | Metric | XGBoost | Weekly seasonal baseline |
 |---|---:|---:|
-| Log-demand MAE | **0.2057** | 0.2627 |
-| Log-demand RMSE | **0.3161** | 0.4365 |
-| MASE | **0.7832** | 1.0000 |
-| OOS R-squared | **0.4754** | 0.0000 |
-| Pickup MAE | 7.5758 | 11.4640 |
-| Pickup RMSE | 18.3919 | 29.7424 |
+| Log-demand MAE | **0.2059** | 0.2627 |
+| Log-demand RMSE | **0.3163** | 0.4365 |
+| MASE | **0.7838** | 1.0000 |
+| OOS R-squared | **0.4749** | 0.0000 |
+| Pickup MAE | 7.5687 | 11.4640 |
+| Pickup RMSE | 18.3455 | 29.7424 |
 
 The model improves on the seasonal baseline by roughly 22% in log-demand MAE
 and explains 47.5% of the baseline-relative out-of-sample squared error.

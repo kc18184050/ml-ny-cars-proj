@@ -7,7 +7,7 @@
   ],
   "training_period": "2023",
   "test_period": "all 2024",
-  "selected_n_estimators": 331,
+  "selected_n_estimators": 339,
   "best_hyperparameters": {
     "learning_rate": 0.07,
     "max_depth": 6,

@@ -111,7 +111,17 @@ def load_data(path: str | Path) -> pd.DataFrame:
         [make_service_frame(wide, service, column) for service, column in SERVICES.items()],
         ignore_index=True,
     )
-    required = NUMERIC + [TARGET, "target_pickups", SEASONAL]
+    # Match the Lasso/Ridge complete-lag cohort. The optional 2/3-hour lags
+    # can be absent around clock changes; XGBoost handles those missing values
+    # natively instead of dropping otherwise comparable test observations.
+    required = [
+        "pickup_lag_1h",
+        "pickup_lag_24h",
+        "pickup_lag_168h",
+        TARGET,
+        "target_pickups",
+        SEASONAL,
+    ]
     for column in required:
         data[column] = pd.to_numeric(data[column], errors="coerce").astype("float32")
     data = data.loc[data[required].notna().all(axis=1)].sort_values(
