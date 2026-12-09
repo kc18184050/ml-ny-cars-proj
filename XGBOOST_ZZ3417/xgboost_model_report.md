@@ -29,9 +29,8 @@ observation 168 hours earlier.
   weekly seasonal baseline. Pickup-scale errors are also recorded for context.
 
 This protocol aligns the XGBoost model with the Historical Mean, Ridge, and
-Lasso components. Earlier XGBoost artifacts based on Green/FHV data or a
-January-only 2024 holdout are retired and must not be compared with these
-results.
+Lasso components. The aligned_results directory is the authoritative artifact
+set for this branch.
 
 ## Model selection
 

@@ -1,5 +1,0 @@
-candidate,learning_rate,max_depth,min_child_weight,subsample,colsample_bytree,reg_alpha,reg_lambda,mean_log_rmse,mean_mae,mean_oos_r2_vs_seasonal,median_boosted_rounds
-shallow_regularized,0.07,6,20.0,0.9,0.8,0.05,2.0,0.34019497632980344,1.405347514152527,0.46460345983505247,236
-medium_default,0.05,8,10.0,0.8,0.8,0.01,1.0,0.34084253907203677,1.3875247716903687,0.47962613105773927,165
-deeper_regularized,0.04,10,20.0,0.8,0.9,0.05,2.0,0.34373889565467836,1.3979009628295898,0.4721995830535889,136
-

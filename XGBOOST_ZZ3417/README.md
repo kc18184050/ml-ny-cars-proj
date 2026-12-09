@@ -29,8 +29,8 @@ the daylight-saving repeated hour, as do the Lasso and Ridge workflows.
 - Baseline: same service, same zone, same target hour one week earlier.
 
 This replaces the earlier incompatible setup that used Green/FHV records and
-only a January 2024 holdout. Do not compare the retired metric files in
-results/ with the aligned workflow.
+only a January 2024 holdout. The committed aligned_results/ artifacts are the
+authoritative XGBoost results for this branch.
 
 ## Run
 
