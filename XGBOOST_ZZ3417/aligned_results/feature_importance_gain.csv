@@ -1,0 +1,13 @@
+feature,gain
+pickup_lag_168h,0.6485656
+pickup_lag_1h,0.21757254
+pickup_lag_24h,0.12318478
+pickup_lag_2h,0.0037314426
+hour_of_day,0.0017390308
+zone_id,0.0011624508
+pickup_lag_3h,0.0010099901
+service_type,0.0009079094
+day_of_week,0.0008012152
+is_weekend,0.0006124384
+borough,0.0005250346
+month,0.00018757481

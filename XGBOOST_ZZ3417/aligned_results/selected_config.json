@@ -1,0 +1,34 @@
+{
+  "shared_panel": "https://raw.githubusercontent.com/kc18184050/ml-ny-cars-proj/historical_mean/historical_mean/data/processed/hourly_demand_panel.parquet",
+  "shared_panel_sha256": "e2139c5a4acba61f86121a77a0dfacd5fe9c4f9bdfb99cc54656e1e698ff98b4",
+  "services": [
+    "yellow",
+    "hvfhv"
+  ],
+  "training_period": "2023",
+  "test_period": "all 2024",
+  "selected_n_estimators": 331,
+  "best_hyperparameters": {
+    "learning_rate": 0.07,
+    "max_depth": 6,
+    "min_child_weight": 20.0,
+    "subsample": 0.9,
+    "colsample_bytree": 0.8,
+    "reg_alpha": 0.05,
+    "reg_lambda": 2.0
+  },
+  "features": [
+    "pickup_lag_1h",
+    "pickup_lag_2h",
+    "pickup_lag_3h",
+    "pickup_lag_24h",
+    "pickup_lag_168h",
+    "hour_of_day",
+    "day_of_week",
+    "month",
+    "is_weekend",
+    "service_type",
+    "zone_id",
+    "borough"
+  ]
+}

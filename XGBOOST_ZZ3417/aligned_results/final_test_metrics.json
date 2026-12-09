@@ -1,0 +1,18 @@
+{
+  "mae": 0.205705925822258,
+  "rmse": 0.3161145746707916,
+  "log_mae": 0.205705925822258,
+  "log_rmse": 0.3161145746707916,
+  "seasonal_baseline_mae": 0.26265692710876465,
+  "seasonal_baseline_rmse": 0.43645569682121277,
+  "mase_vs_seasonal": 0.7831734418869019,
+  "oos_r2_vs_seasonal": 0.4754236936569214,
+  "pickup_mae": 7.5758442878723145,
+  "pickup_rmse": 18.39186668395996,
+  "train_rows": 4495920,
+  "sampled_train_rows": 1000000,
+  "test_rows": 4596528,
+  "boosted_rounds": 331,
+  "fit_seconds": 39.8,
+  "evaluation_period": "all 2024"
+}

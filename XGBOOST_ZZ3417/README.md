@@ -1,54 +1,47 @@
-# XGBOOST_ZZ3417
+# XGBOOST_ZZ3417 — Shared-Data XGBoost Model
 
-This folder is the isolated XGBoost contribution for the NYC taxi-demand
-project. It does not modify or depend on any teammate model folders.
+This is the XGBoost contribution to the NYC taxi-demand project. It is aligned
+to the data, target, services, time splits, and evaluation protocol used by the
+Historical Mean, Linear Regression, and Lasso components.
 
-## Task
+## Shared data contract
 
-The model forecasts log of one plus next-hour pickups by service type and taxi
-zone. The forecast origin is the end of hour t, so completed pickup and
-drop-off counts from hour t are valid inputs for predicting demand in hour
-t plus one.
+The input is exactly the processed hourly panel committed by the
+historical_mean branch:
 
-## Contents
+- source: NYC TLC Yellow Taxi and High-Volume For-Hire Vehicle data;
+- shared file: historical_mean/data/processed/hourly_demand_panel.parquet;
+- file SHA-256: e2139c5a4acba61f86121a77a0dfacd5fe9c4f9bdfb99cc54656e1e698ff98b4;
+- source rows: 4,596,004 zone-hour records, January 2023 through December 2024;
+- services: Yellow Taxi and HVFHV only.
 
-- train_xgboost.py: chronological tuning and final-training script.
-- xgboost_model_report.md: method, results, limitations, and grading review.
-- results/: compact validation, holdout, tuning, feature-importance, and
-  subgroup metric files.
+The script converts the shared wide panel to a two-service modeling table. It
+creates the same next-hour pickup task for each service, using current-hour
+pickups and strictly historical 1, 2, 3, 24, and 168-hour lags. It excludes
+the daylight-saving repeated hour, as do the Lasso and Ridge workflows.
 
-The large model binary and prediction Parquet are intentionally not included.
+## Evaluation
 
-## Required input
+- Expanding validation folds: July through November 2023, trained only on
+  prior observations.
+- Final evaluation: all of 2024, after training only on 2023.
+- Target: log(1 + next-hour pickups).
+- Baseline: same service, same zone, same target hour one week earlier.
 
-The script expects a cleaned model-ready Parquet file with the same columns
-described in the report, including hour, service_type, zone_id, borough,
-pickup_count, dropoff_count, lag features, and target_log_pickups_next_hour.
-
-Pass its location explicitly with the input argument.
+This replaces the earlier incompatible setup that used Green/FHV records and
+only a January 2024 holdout. Do not compare the retired metric files in
+results/ with the aligned workflow.
 
 ## Run
 
-Install dependencies:
+The default input is the shared panel URL. A local copy of that exact file can
+also be supplied with the input option.
 
     python -m pip install -r XGBOOST_ZZ3417/requirements.txt
+    python XGBOOST_ZZ3417/train_xgboost.py --mode tune --output XGBOOST_ZZ3417/output
+    python XGBOOST_ZZ3417/train_xgboost.py --mode final --output XGBOOST_ZZ3417/output
 
-Run chronological hyperparameter selection:
-
-    python XGBOOST_ZZ3417/train_xgboost.py --mode tune --input path/to/model_ready.parquet --output XGBOOST_ZZ3417/output --tuning-max-train-rows 100000 --n-estimators 350 --early-stopping-rounds 40 --n-jobs 8
-
-Train the final model:
-
-    python XGBOOST_ZZ3417/train_xgboost.py --mode final --input path/to/model_ready.parquet --output XGBOOST_ZZ3417/output --max-train-rows 1000000 --n-jobs 8
-
-## Current January 2024 holdout
-
-| Metric | Result |
-|---|---:|
-| Log-RMSE | 0.3237 |
-| MAE | 1.2740 |
-| RMSE | 5.9909 |
-| MASE versus weekly seasonal baseline | 0.7242 |
-| OOS R-squared versus weekly seasonal baseline | 0.5718 |
-
-The baseline is aligned to the same forecast target hour in the prior week.
+Use --mode all to run tuning and final evaluation together. Output artifacts
+include fold metrics, tuning results, a selected configuration, full-2024 test
+metrics, and feature importance. Predictions are written only when
+--write-predictions is passed.
