@@ -1,3 +1,3 @@
-,Peak_Hour,Hourly_Peak_to_Trough_Ratio,Busiest_Day
-yellow_pickups,18,12.47419212040726,Thu
-fhvhv_pickups,18,3.921086232061806,Sat
+Taxi_Type,Peak_Hour,Lowest_Demand_Hour,Hourly_Peak_to_Trough_Ratio,Busiest_Day,Quietest_Day,Weekend_vs_Weekday_Pct,Joint_Peak_Day,Joint_Peak_Hour,Peak_Month,Lowest_Demand_Month
+yellow,18,4,12.474180350785634,Thu,Sun,-7.383389281409558,Thu,18,Oct,Aug
+fhvhv,18,3,3.921086232061806,Sat,Mon,14.850182318802375,Sat,23,Dec,Aug

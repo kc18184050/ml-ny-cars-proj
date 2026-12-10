@@ -1,0 +1,102 @@
+{
+  "zones": 262,
+  "files": {
+    "2023": {
+      "file": "nyc_taxi_hourly_2023.parquet",
+      "rows": 2294596,
+      "bytes": 84265847,
+      "sha256": "79ebf26539407f6c2b04ac672056f68b5cdb91fa39e99fd0733dc741eb0acb61"
+    },
+    "2024": {
+      "file": "nyc_taxi_hourly_2024.parquet",
+      "rows": 2300884,
+      "bytes": 86778847,
+      "sha256": "435fe3476b35ebdf3dc6e0a304d6b60d3b5c63779923ba54b9cab98babc672a1"
+    }
+  },
+  "pickup_source": "https://github.com/kc18184050/ml-ny-cars-proj/releases/tag/data-v1",
+  "input_sha256": {
+    "yellow_hourly_v1.npz": "3a9c28a7d6d74eccef9fb65f0a73aff35dec5ce72f37e5d8475a1800386c15d7",
+    "fhvhv_hourly_v1.npz": "2a983364c4a236939ce5540ebe4a147db1c3d04b24d7bbc8acc1e15ee9900b40",
+    "weather_asos.csv": "9321e537100f3927093271361c4caddf00b45e5c05089eef8be7ef3f173eac5f"
+  },
+  "key": [
+    "datetime",
+    "zone_id"
+  ],
+  "row_order": "datetime UTC, then ascending zone ID",
+  "timezone": "datetime is NYC local wall time, datetime_utc is timezone-aware UTC",
+  "labels": [
+    "log_yellow_pickups",
+    "log_fhvhv_pickups"
+  ],
+  "metrics": {
+    "yellow": {
+      "mase_2023_denominator_log": 0.23959439992904663,
+      "weekly_naive_2024_mae_log": 0.29679134488105774,
+      "weekly_naive_2024_available_rows": 2300360
+    },
+    "fhvhv": {
+      "mase_2023_denominator_log": 0.22852106392383575,
+      "weekly_naive_2024_mae_log": 0.22873049974441528,
+      "weekly_naive_2024_available_rows": 2300360
+    }
+  },
+  "preprocessing_source": "https://github.com/kc18184050/ml-ny-cars-proj/blob/8ae39a87e8fc5f051d9f3ddd373276c2541f34d3/random-forest/taxi_rf.py",
+  "shared_features": [
+    "hour",
+    "weekday",
+    "month",
+    "holiday",
+    "temperature_f",
+    "precipitation_in",
+    "wet_last_hour",
+    "zone",
+    "longitude",
+    "latitude",
+    "Bronx",
+    "Brooklyn",
+    "Manhattan",
+    "Queens",
+    "Staten_Island"
+  ],
+  "service_features": {
+    "yellow": [
+      "yellow_pickup_lag_1",
+      "yellow_pickup_lag_2",
+      "yellow_pickup_lag_3",
+      "yellow_pickup_lag_24",
+      "yellow_pickup_lag_168",
+      "yellow_mean_3h",
+      "yellow_mean_24h",
+      "yellow_trend_1_vs_24h",
+      "yellow_nearby_pickups_1h",
+      "yellow_dropoffs_1h",
+      "yellow_duration_3h"
+    ],
+    "fhvhv": [
+      "fhvhv_pickup_lag_1",
+      "fhvhv_pickup_lag_2",
+      "fhvhv_pickup_lag_3",
+      "fhvhv_pickup_lag_24",
+      "fhvhv_pickup_lag_168",
+      "fhvhv_mean_3h",
+      "fhvhv_mean_24h",
+      "fhvhv_trend_1_vs_24h",
+      "fhvhv_nearby_pickups_1h",
+      "fhvhv_dropoffs_1h",
+      "fhvhv_duration_3h"
+    ]
+  },
+  "reference_yellow_both_services_fit_check": {
+    "published": {
+      "mae_log": 0.25173562963075014,
+      "rmse_log": 0.3729851297618362
+    },
+    "observed": {
+      "mae_log": 0.25173563015951367,
+      "rmse_log": 0.372985130888678
+    }
+  },
+  "release_tag": "team-hourly"
+}

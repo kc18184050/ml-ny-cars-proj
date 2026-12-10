@@ -1,3 +1,0 @@
-Taxi_Type,Original_Rows,Missing_Time,Invalid_Time,Out_of_Period,Out_of_Month,Missing_Zone,Invalid_Zone,EWR_Zone,Unknown_Zone,Outside_NYC,Removed_Rows,Retained_Rows,Retained_Out_of_Month,Removed_Pct,Retained_Pct
-fhvhv,471960468,0,0,0,0,0,0,42,0,20321,20363,471940105,0,0.0043145562776245065,99.99568544372237
-yellow,79479946,0,0,144,1150,0,0,11047,478929,54489,544604,78935342,982,0.6852093231165507,99.31479067688345
