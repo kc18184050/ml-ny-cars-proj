@@ -1,4 +1,0 @@
-model,mae_log,min_pickups,rows
-OLS + three lags,0.2040,204,50232
-Ridge + three lags (alpha=10000),0.1811,204,50232
-Weekly naive,0.2008,204,50232
