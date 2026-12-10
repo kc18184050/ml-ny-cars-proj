@@ -110,6 +110,11 @@ def compact_design(matrix, target):
     target_mean = target.mean()
     covariance = (matrix.T @ matrix).toarray() / rows - np.outer(feature_mean, feature_mean)
     cross = np.asarray(matrix.T @ target).ravel() / rows - feature_mean * target_mean
+    return compact_from_moments(covariance, cross, feature_mean, target_mean)
+
+
+def compact_from_moments(covariance, cross, feature_mean, target_mean):
+    features = len(feature_mean)
     values, vectors = np.linalg.eigh(covariance)
     keep = values > np.finfo(float).eps * features * max(values[-1], 1)
     if not keep.any():
