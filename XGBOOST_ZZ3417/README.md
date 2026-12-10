@@ -1,47 +1,50 @@
-# XGBOOST_ZZ3417 — Shared-Data XGBoost Model
+# XGBOOST_ZZ3417 - team-hourly Release Model
 
-This is the XGBoost contribution to the NYC taxi-demand project. It is aligned
-to the data, target, services, time splits, and evaluation protocol used by the
-Historical Mean, Linear Regression, and Lasso components.
+This is the XGBoost component for the NYC taxi-demand project. It uses the
+team's published team-hourly GitHub Release rather than an independently
+prepared local panel.
 
-## Shared data contract
+## Data contract
 
-The input is exactly the processed hourly panel committed by the
-historical_mean branch:
+- Release: team-hourly
+- 2023 file: nyc_taxi_hourly_2023.parquet, used only for training and
+  expanding-window validation
+- 2024 file: nyc_taxi_hourly_2024.parquet, used only once for final testing
+- Rows: 2,294,596 for 2023 and 2,300,884 for 2024
+- Services: Yellow Taxi and HVFHV
+- Key: local NYC hour and taxi zone
 
-- source: NYC TLC Yellow Taxi and High-Volume For-Hire Vehicle data;
-- shared file: historical_mean/data/processed/hourly_demand_panel.parquet;
-- file SHA-256: e2139c5a4acba61f86121a77a0dfacd5fe9c4f9bdfb99cc54656e1e698ff98b4;
-- source rows: 4,596,004 zone-hour records, January 2023 through December 2024;
-- services: Yellow Taxi and HVFHV only.
+The committed selected configuration records the Release URLs and SHA-256
+checksums. The model uses the release's prepared calendar, weather, spatial,
+service-lag, nearby-demand, drop-off, and duration features.
 
-The script converts the shared wide panel to a two-service modeling table. Its
-datetime labels the target hour, and it uses only strictly historical 1, 2, 3,
-24, and 168-hour pickup lags. It excludes the daylight-saving repeated hour,
-as do the Lasso and Ridge workflows.
+## Validation design
 
-## Evaluation
+For each service, three regularized XGBoost candidates are selected using five
+expanding validation folds: July through November 2023. Every fold is trained
+only on observations earlier than its validation month. The final model trains
+on a deterministic 1.5 million-row sample from 2023 and evaluates the untouched
+2024 file.
 
-- Expanding validation folds: July through November 2023, trained only on
-  prior observations.
-- Final evaluation: all of 2024, after training only on 2023.
-- Target: log(1 + next-hour pickups).
-- Baseline: same service, same zone, same target hour one week earlier.
+Metrics are log-demand MAE/RMSE, weekly-naive MASE, and OOS R-squared versus
+the supplied 168-hour weekly-naive prediction.
 
-This replaces the earlier incompatible setup that used Green/FHV records and
-only a January 2024 holdout. The committed aligned_results/ artifacts are the
-authoritative XGBoost results for this branch.
+## Final 2024 results
 
-## Run
+| Service | Log-MAE | Log-RMSE | MASE | OOS R-squared |
+|---|---:|---:|---:|---:|
+| Yellow Taxi | 0.2402 | 0.3653 | 0.8094 | 0.4839 |
+| HVFHV | 0.1534 | 0.2268 | 0.6706 | 0.5808 |
 
-The default input is the shared panel URL. A local copy of that exact file can
-also be supplied with the input option.
+The detailed model report is in xgboost_model_report.md. Result files are in
+team_hourly_results/.
+
+## Reproduction
+
+The script defaults to the two team-hourly Release URLs:
 
     python -m pip install -r XGBOOST_ZZ3417/requirements.txt
-    python XGBOOST_ZZ3417/train_xgboost.py --mode tune --output XGBOOST_ZZ3417/output
-    python XGBOOST_ZZ3417/train_xgboost.py --mode final --output XGBOOST_ZZ3417/output
+    python XGBOOST_ZZ3417/train_xgboost.py --mode all --output XGBOOST_ZZ3417/team_hourly_results
 
-Use --mode all to run tuning and final evaluation together. Output artifacts
-include fold metrics, tuning results, a selected configuration, full-2024 test
-metrics, and feature importance. Predictions are written only when
---write-predictions is passed.
+Use local downloaded Parquet paths with --train and --test only after verifying
+their SHA-256 values against team_hourly_results/selected_config.json.

@@ -1,0 +1,73 @@
+{
+  "release_tag": "team-hourly",
+  "train_release_url": "https://github.com/kc18184050/ml-ny-cars-proj/releases/download/team-hourly/nyc_taxi_hourly_2023.parquet",
+  "test_release_url": "https://github.com/kc18184050/ml-ny-cars-proj/releases/download/team-hourly/nyc_taxi_hourly_2024.parquet",
+  "expected_sha256": {
+    "2023": "79ebf26539407f6c2b04ac672056f68b5cdb91fa39e99fd0733dc741eb0acb61",
+    "2024": "435fe3476b35ebdf3dc6e0a304d6b60d3b5c63779923ba54b9cab98babc672a1"
+  },
+  "feature_columns": [
+    "hour",
+    "weekday",
+    "month",
+    "holiday",
+    "temperature_f",
+    "precipitation_in",
+    "wet_last_hour",
+    "zone",
+    "longitude",
+    "latitude",
+    "Bronx",
+    "Brooklyn",
+    "Manhattan",
+    "Queens",
+    "Staten_Island",
+    "yellow_pickup_lag_1",
+    "yellow_pickup_lag_2",
+    "yellow_pickup_lag_3",
+    "yellow_pickup_lag_24",
+    "yellow_pickup_lag_168",
+    "yellow_mean_3h",
+    "yellow_mean_24h",
+    "yellow_trend_1_vs_24h",
+    "yellow_nearby_pickups_1h",
+    "yellow_dropoffs_1h",
+    "yellow_duration_3h",
+    "fhvhv_pickup_lag_1",
+    "fhvhv_pickup_lag_2",
+    "fhvhv_pickup_lag_3",
+    "fhvhv_pickup_lag_24",
+    "fhvhv_pickup_lag_168",
+    "fhvhv_mean_3h",
+    "fhvhv_mean_24h",
+    "fhvhv_trend_1_vs_24h",
+    "fhvhv_nearby_pickups_1h",
+    "fhvhv_dropoffs_1h",
+    "fhvhv_duration_3h",
+    "zone_id"
+  ],
+  "selected_models": {
+    "yellow": {
+      "name": "shallow_regularized",
+      "learning_rate": 0.07,
+      "max_depth": 6,
+      "min_child_weight": 20.0,
+      "subsample": 0.9,
+      "colsample_bytree": 0.8,
+      "reg_alpha": 0.05,
+      "reg_lambda": 2.0,
+      "n_estimators": 498
+    },
+    "hvfhv": {
+      "name": "deep_regularized",
+      "learning_rate": 0.04,
+      "max_depth": 10,
+      "min_child_weight": 25.0,
+      "subsample": 0.8,
+      "colsample_bytree": 0.9,
+      "reg_alpha": 0.08,
+      "reg_lambda": 2.5,
+      "n_estimators": 388
+    }
+  }
+}

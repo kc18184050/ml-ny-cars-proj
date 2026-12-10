@@ -1,104 +1,78 @@
-# XGBoost Report — Aligned Shared-Panel Experiment
+# XGBoost Report - team-hourly Release
 
-## Data and task alignment
+## Objective
 
-This revision uses the exact hourly-demand panel produced in the
-historical_mean branch and consumed by the Linear Regression and Lasso
-components. The Parquet file has SHA-256
-e2139c5a4acba61f86121a77a0dfacd5fe9c4f9bdfb99cc54656e1e698ff98b4.
+Forecast hourly NYC taxi demand for Yellow Taxi and HVFHV. The response for
+each service is log(1 + pickups) at a zone and local NYC hour. Yellow and
+HVFHV are evaluated with separate models so each uses the service-appropriate
+target and weekly-naive benchmark.
 
-The source contains 4,596,004 NYC taxi-zone/hour records from January 2023
-through December 2024. It covers only the two group services: Yellow Taxi and
-High-Volume For-Hire Vehicles (HVFHV). The XGBoost preprocessing converts the
-wide panel to 9,096,640 complete service-zone/hour modeling records after
-excluding repeated daylight-saving hours and rows without all required lags.
+## Shared data
 
-Each row forecasts log(1 + pickups) during the hour identified by datetime.
-Inputs use only earlier observations: 1-, 2-, 3-, 24-, and 168-hour pickup
-lags, calendar fields, zone, borough, and service. No current target-hour
-pickup count is used. The weekly seasonal baseline is the same service-zone
-observation 168 hours earlier.
+This experiment uses the team's team-hourly GitHub Release:
 
-## Validation protocol
+| Split | File | Rows | SHA-256 |
+|---|---|---:|---|
+| Train and validation | nyc_taxi_hourly_2023.parquet | 2,294,596 | 79ebf26539407f6c2b04ac672056f68b5cdb91fa39e99fd0733dc741eb0acb61 |
+| Final test | nyc_taxi_hourly_2024.parquet | 2,300,884 | 435fe3476b35ebdf3dc6e0a304d6b60d3b5c63779923ba54b9cab98babc672a1 |
 
-- Training data: 2023 only.
-- Expanding validation: July, August, September, October, and November 2023;
-  every fold trains strictly before its validation month.
-- Final test: all 2024 observations, untouched until model selection.
-- Metrics: MAE and RMSE on log-demand, MASE and OOS R-squared against the
-  weekly seasonal baseline. Pickup-scale errors are also recorded for context.
+The Release contains one row per taxi zone and hour. It provides the labels,
+168-hour weekly-naive predictions, calendar/weather/spatial inputs, and
+prepared Yellow/HVFHV demand features. Missing values in prepared duration or
+edge-window fields are handled natively by XGBoost histogram trees.
 
-This protocol aligns the XGBoost model with the Historical Mean, Ridge, and
-Lasso components. The aligned_results directory is the authoritative artifact
-set for this branch.
+## Features and leakage control
 
-## Model selection
+Each service model uses:
 
-Three compact XGBoost configurations were evaluated with a 100,000-row,
-class-balanced training sample per fold.
+- calendar: hour, weekday, month, holiday;
+- weather: temperature, precipitation, wet-last-hour;
+- spatial/zone: zone ID, longitude, latitude, borough indicators;
+- both services' 1/2/3/24/168-hour pickup lags, rolling means, trends, nearby
+  pickup counts, drop-offs, and duration signals.
 
-| Candidate | Mean log-MAE | Mean log-RMSE | Mean OOS R-squared | Median trees |
-|---|---:|---:|---:|---:|
-| Shallow regularized | **0.1979** | **0.3059** | **0.4966** | 339 |
-| Medium default | 0.1992 | 0.3103 | 0.4845 | 201 |
-| Deeper regularized | 0.2027 | 0.3164 | 0.4658 | 145 |
+All features are supplied by the team Release's preprocessing pipeline. The
+model never uses 2024 observations to tune parameters. The 2024 Parquet file
+is accessed only after all 2023 candidate evaluations finish.
 
-The selected model uses depth 6, learning rate 0.07, minimum child weight 20,
-subsample 0.90, column subsample 0.80, alpha 0.05, lambda 2.0, and 339 trees.
+## Chronological model selection
+
+Three regularized XGBoost configurations were compared separately for Yellow
+and HVFHV. Every candidate uses a deterministic 200,000-row sample of the
+available pre-validation 2023 history. Folds validate July through November
+2023 and train only on earlier hours.
+
+| Service | Selected candidate | Mean validation log-MAE | Mean validation log-RMSE | Mean OOS R-squared | Trees |
+|---|---|---:|---:|---:|---:|
+| Yellow Taxi | Shallow regularized | 0.2084 | 0.3372 | 0.5290 | 498 |
+| HVFHV | Deep regularized | 0.1623 | 0.2419 | 0.5275 | 388 |
+
+Yellow uses depth 6, learning rate 0.07, minimum child weight 20, subsample
+0.90, column subsample 0.80, alpha 0.05, and lambda 2.0. HVFHV uses depth 10,
+learning rate 0.04, minimum child weight 25, subsample 0.80, column subsample
+0.90, alpha 0.08, and lambda 2.5.
 
 ## Final 2024 test
 
-The final fit uses a class-balanced one-million-row sample from the complete
-2023 training set and evaluates 4,598,624 2024 service-zone/hour rows. This
-is exactly the combined Lasso final-test cohort: 2,299,312 rows for each
-service.
+The final models fit on a deterministic 1.5 million-row sample of 2023 data
+and predict all 2,300,884 2024 zone-hour rows.
 
-| Metric | XGBoost | Weekly seasonal baseline |
-|---|---:|---:|
-| Log-demand MAE | **0.2059** | 0.2627 |
-| Log-demand RMSE | **0.3163** | 0.4365 |
-| MASE | **0.7838** | 1.0000 |
-| OOS R-squared | **0.4749** | 0.0000 |
-| Pickup MAE | 7.5687 | 11.4640 |
-| Pickup RMSE | 18.3455 | 29.7424 |
+| Service | Log-MAE | Log-RMSE | Weekly-naive MAE | MASE | OOS R-squared |
+|---|---:|---:|---:|---:|---:|
+| Yellow Taxi | 0.2402 | 0.3653 | 0.2968 | 0.8094 | 0.4839 |
+| HVFHV | 0.1534 | 0.2268 | 0.2287 | 0.6706 | 0.5808 |
 
-The model improves on the seasonal baseline by roughly 22% in log-demand MAE
-and explains 47.5% of the baseline-relative out-of-sample squared error.
+Both models improve on the weekly-naive baseline. The Yellow model lowers
+log-MAE by about 19.1%, while the HVFHV model lowers it by about 33.0%.
 
-## Service-level comparison on the shared cohort
-
-The shared 2024 cohort has 2,299,312 rows for each service. The table below
-uses identical log-demand metrics and the same weekly-baseline definition as
-the Historical Mean, Ridge, and Lasso components.
-
-| Service | Model | Log-MAE | Log-RMSE | MASE |
-|---|---|---:|---:|---:|
-| Yellow | Historical Mean | 0.2707 | 0.4284 | 1.1300 |
-| Yellow | Ridge | 0.2693 | 0.4070 | 1.1242 |
-| Yellow | Lasso | 0.2674 | 0.4089 | 1.1160 |
-| Yellow | XGBoost | **0.2472** | **0.3769** | **0.8329** |
-| HVFHV | Historical Mean | 0.1917 | 0.2828 | 0.8390 |
-| HVFHV | Ridge | 0.1843 | 0.2688 | 0.8067 |
-| HVFHV | Lasso | 0.1843 | 0.2690 | 0.8067 |
-| HVFHV | XGBoost | **0.1646** | **0.2410** | **0.7201** |
-
-The XGBoost service-level test metrics are in
-aligned_results/metrics_by_service.csv. The Random Forest branch uses the same
-underlying TLC services and calendar period, but it independently constructs
-features with a December 2022 warm-up plus weather, drop-off, and spatial
-inputs; its scores should therefore be reported separately rather than treated
-as a strict same-feature comparison.
-
-The three largest gain features are the 168-hour pickup lag (0.650), the
-one-hour pickup lag (0.226), and the 24-hour pickup lag (0.114), which is
-consistent with strong weekly, short-term, and daily demand patterns.
+The leading Yellow gain features are its one-hour lag (0.612), 168-hour lag
+(0.212), and 24-hour lag (0.078), followed by its rolling means. This supports
+a demand pattern dominated by immediate, weekly, and daily persistence.
 
 ## Reproduction
 
-Run from the repository root:
+    python XGBOOST_ZZ3417/train_xgboost.py --mode all --output XGBOOST_ZZ3417/team_hourly_results
 
-    python -m pip install -r XGBOOST_ZZ3417/requirements.txt
-    python XGBOOST_ZZ3417/train_xgboost.py --mode all --output XGBOOST_ZZ3417/aligned_results
-
-The default input is the shared historical_mean panel URL. A local copy may be
-used only when its SHA-256 matches the value documented above.
+The default sources are the team-hourly Release URLs. The committed
+selected_config.json and result tables provide all selected parameters,
+checksums, validation metrics, final metrics, and feature-importance values.
