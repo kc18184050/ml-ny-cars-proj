@@ -1,0 +1,9 @@
+jupyter
+numpy==2.3.5
+pandas==2.2.3
+pyarrow==21.0.0
+scikit-learn==1.8.0
+scipy
+matplotlib
+psutil
+threadpoolctl
