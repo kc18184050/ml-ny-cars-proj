@@ -1,4 +1,0 @@
-training_months,training_rows,mae_log,rmse_log,fit_seconds,predict_seconds
-3,577448,0.2689,0.4075,0.6771,1.9531
-6,1155944,0.2704,0.4088,1.2596,1.2481
-12,2249008,0.2693,0.4070,2.4256,1.2402
