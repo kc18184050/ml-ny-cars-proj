@@ -1,0 +1,3 @@
+Target,Weekly naive available,Weekly naive MAE,Weekly naive RMSE,2023 weekly MASE scale
+Yellow Taxi,2300360,0.29679134,0.50847629,0.23959440
+HVFHV,2300360,0.22873049,0.35028645,0.22852106
