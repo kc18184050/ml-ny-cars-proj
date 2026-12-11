@@ -7,6 +7,18 @@ each service is log(1 + pickups) at a zone and local NYC hour. Yellow and
 HVFHV are evaluated with separate models so each uses the service-appropriate
 target and weekly-naive benchmark.
 
+## IEOR 4525 assignment coverage
+
+| Handout section | Evidence |
+|---|---|
+| 1. Prediction problem | Next-hour log-pickup target and all listed feature families. The feature section defines and justifies the time windows. |
+| 2. Models | XGBoost experiments cover all eight named hyperparameters. See the one-at-a-time sensitivity section. |
+| 3. Cross-validation | Five expanding-window folds validate in July through November 2023. Final evaluation covers the entire 2024 test file. |
+| 4. Evaluation | Log-MAE, log-RMSE, seasonal MASE, subgroup errors and unusually busy periods. The report also compares training windows and own-service versus both-service history. |
+
+Section 5 designates vehicle repositioning as an optional operations research
+extension. [Official NYC Cabs project handout](https://courseworks2.columbia.edu/courses/252689/files/folder/project/NYC%20cabs?preview=29229814)
+
 ## Shared data
 
 This experiment uses the team's team-hourly GitHub Release:
@@ -34,9 +46,22 @@ lags, rolling means, trends, nearby pickup counts, drop-offs and durations.
 The both-services variant adds the same fields for the other service,
 bringing the feature count from 27 to 38.
 
-The team Release supplies the prepared features. The training workflow loads
-the 2024 Parquet for final prediction after selecting model settings on 2023.
-The forecasts use lagged observations available as each target hour arrives.
+For target hour t, the 3-hour pickup mean captures recent demand changes
+and the 24-hour mean smooths variation over a full day. The trend is the
+pickup count from hour t-1 minus that 24-hour mean, so it measures the latest
+hour against its recent level. Nearby demand sums the preceding hour's
+pickups in the five geographically nearest zones. This captures short-run
+spatial spillovers using a fixed neighborhood. Drop-offs in hour t-1
+represent recent inbound activity. Mean duration for trips completed in
+the previous three hours provides a congestion proxy. Weather uses station
+reports from the preceding hour. The shared preprocessing defines the
+[neighborhoods and weather](https://github.com/kc18184050/ml-ny-cars-proj/blob/8ae39a87e8fc5f051d9f3ddd373276c2541f34d3/random-forest/taxi_rf.py#L148-L180)
+and the [demand feature windows](https://github.com/kc18184050/ml-ny-cars-proj/blob/8ae39a87e8fc5f051d9f3ddd373276c2541f34d3/random-forest/taxi_rf.py#L338-L353).
+
+The team Release supplies the prepared features, and the training workflow
+loads the 2024 file for final prediction after selecting model settings on
+2023. Each forecast uses trip and weather observations recorded before the
+target hour, alongside geographic and calendar data.
 
 ## Chronological model selection
 
@@ -89,6 +114,12 @@ year's weekly-naive prediction exists.
 
 Adding the other service's history lowers 2024 log-MAE by 0.23% for Yellow
 and 0.07% for HVFHV. The differences are small under the shared model settings.
+In the shared 2023 panel, the Pearson correlation of same-zone, same-hour
+log-pickups across services is 0.492. The small forecast gains indicate
+that the other service's history adds limited information once the target
+service's own lags and shared predictors are included.
+[Team correlation results](https://github.com/kc18184050/ml-ny-cars-proj/blob/06a846c6d4909ed037ec7d8dd98eef1852f00a01/linear_regression/results/service_correlation.csv)
+
 Yellow's both-services MASE of 1.002575 puts its MAE about 0.26% above the
 2023 scale. For context, the observed 2024 weekly-naive log-MAE was 0.296791
 for Yellow and 0.228730 for HVFHV on rows with the baseline available.
@@ -100,6 +131,8 @@ a demand pattern dominated by immediate, weekly, and daily persistence.
 ## Reproduction
 
     python XGBOOST_ZZ3417/train_xgboost.py --mode all --output XGBOOST_ZZ3417/team_hourly_results
+    python XGBOOST_ZZ3417/run_diagnostics.py --experiment benchmark
+    python XGBOOST_ZZ3417/run_diagnostics.py --experiment sweep
 
 The default sources are the team-hourly Release URLs. The committed
 selected_config.json and result tables provide the selected parameters,
