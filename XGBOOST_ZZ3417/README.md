@@ -62,5 +62,19 @@ Use --mode final to reproduce the four final fits from the committed
 configuration. Use --mode validate-history to rerun the own-history
 validation checks from that configuration.
 
+## Project diagnostics
+
+Run from the repository root with the committed 2023 configuration:
+
+    python XGBOOST_ZZ3417/run_diagnostics.py --experiment benchmark
+    python XGBOOST_ZZ3417/run_diagnostics.py --experiment sweep
+
+The benchmark scores the same 2024 test cohort for each training window.
+It produces the 3-, 6-, and 12-month accuracy, timing and process-memory
+table, plus the full-year error breakdowns for both history variants.
+The sweep varies one parameter at a time on the November 2023 validation
+fold. Use the original training script to reproduce the published tuning
+and final-test tables.
+
 Use local downloaded Parquet paths with --train and --test only after verifying
 their SHA-256 values against team_hourly_results/selected_config.json.
