@@ -55,5 +55,3 @@ The output tables also show errors by borough, hour, and demand level. The train
 | [results/validation_by_fold.csv](results/validation_by_fold.csv) | Monthly validation errors used to choose Ridge alpha |
 | [results/subgroup_test_scores.csv](results/subgroup_test_scores.csv) | Test errors by borough, hour, demand level, and busy-period status |
 | [results/training_window_benchmark.csv](results/training_window_benchmark.csv) | Accuracy, time, and memory for the 3-, 6-, and 12-month training windows |
-
-Use these results for comparisons on the team release. Scores from the older historical-mean panel use a different test cohort and should be kept separate.
