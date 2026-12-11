@@ -17,6 +17,10 @@ import xgboost as xgb
 RELEASE = "https://github.com/kc18184050/ml-ny-cars-proj/releases/download/team-hourly"
 TRAIN_URL = f"{RELEASE}/nyc_taxi_hourly_2023.parquet"
 TEST_URL = f"{RELEASE}/nyc_taxi_hourly_2024.parquet"
+# Fixed log-scale weekly-naive MAE from the team-hourly manifest.
+TEAM_MASE_SCALE = {"yellow": 0.23959439992904663, "hvfhv": 0.22852106392383575}
+# Both the weekly-naive prediction and its target must be in the training period.
+MASE_TRAIN_START = "2023-01-08"
 DATA_SHA256 = {
     "2023": "79ebf26539407f6c2b04ac672056f68b5cdb91fa39e99fd0733dc741eb0acb61",
     "2024": "435fe3476b35ebdf3dc6e0a304d6b60d3b5c63779923ba54b9cab98babc672a1",
@@ -54,6 +58,7 @@ SERVICE_FEATURES = {
 }
 NUMERIC_FEATURES = SHARED_FEATURES + SERVICE_FEATURES["yellow"] + SERVICE_FEATURES["hvfhv"]
 FEATURES = NUMERIC_FEATURES + ["zone_id"]
+HISTORY_VARIANTS = ("both-services", "own-history")
 FOLDS = [
     ("2023-07", "2023-07-01", "2023-08-01"),
     ("2023-08", "2023-08-01", "2023-09-01"),
@@ -100,7 +105,7 @@ def parse_args() -> argparse.Namespace:
     parser.add_argument("--train", default=TRAIN_URL, help="team-hourly 2023 Parquet path or URL")
     parser.add_argument("--test", default=TEST_URL, help="team-hourly 2024 Parquet path or URL")
     parser.add_argument("--output", type=Path, default=Path("XGBOOST_ZZ3417/team_hourly_results"))
-    parser.add_argument("--mode", choices=("tune", "final", "all"), default="all")
+    parser.add_argument("--mode", choices=("tune", "validate-history", "final", "all"), default="all")
     parser.add_argument("--max-train-rows", type=int, default=1_500_000)
     parser.add_argument("--tuning-max-train-rows", type=int, default=200_000)
     parser.add_argument("--n-estimators", type=int, default=500)
@@ -136,10 +141,16 @@ def load_frame(path_or_url: str, year: int) -> pd.DataFrame:
     return data.sort_values(["datetime", "zone_id"]).reset_index(drop=True)
 
 
-def feature_frame(data: pd.DataFrame) -> pd.DataFrame:
-    frame = data[NUMERIC_FEATURES].copy()
+def feature_columns(service: str, history: str) -> list[str]:
+    if history == "own-history":
+        return SHARED_FEATURES + SERVICE_FEATURES[service] + ["zone_id"]
+    return FEATURES
+
+
+def feature_frame(data: pd.DataFrame, columns: list[str]) -> pd.DataFrame:
+    frame = data[columns[:-1]].copy()
     frame["zone_id"] = pd.Categorical(data["zone_id"].astype("int16"), categories=sorted(data["zone_id"].unique()))
-    return frame[FEATURES]
+    return frame
 
 
 def sample_rows(data: pd.DataFrame, limit: int, seed: int) -> pd.DataFrame:
@@ -162,7 +173,9 @@ def make_model(params: dict[str, object], args: argparse.Namespace, trees: int, 
     )
 
 
-def score(prediction: np.ndarray, evaluation: pd.DataFrame, service: str) -> dict[str, float]:
+def score(
+    prediction: np.ndarray, evaluation: pd.DataFrame, service: str, mase_scale: float
+) -> dict[str, float]:
     spec = SERVICES[service]
     actual = evaluation[spec["target"]].to_numpy(dtype="float32")
     baseline = evaluation[spec["baseline"]].to_numpy(dtype="float32")
@@ -174,26 +187,36 @@ def score(prediction: np.ndarray, evaluation: pd.DataFrame, service: str) -> dic
         "mae_log": mae,
         "rmse_log": float(np.sqrt(np.mean(np.square(actual - prediction)))),
         "weekly_naive_mae_log": float(np.mean(np.abs(actual[valid] - baseline[valid]))),
-        "mase_vs_weekly": float(mae / np.mean(np.abs(actual[valid] - baseline[valid]))),
+        "mase_vs_weekly": mae / mase_scale,
+        "mase_denominator_log": mase_scale,
         "oos_r2_vs_weekly": float(1 - squared_error.sum() / baseline_error.sum()),
         "evaluated_rows": int(len(evaluation)),
         "weekly_available_rows": int(valid.sum()),
     }
 
 
-def fit_fold(train: pd.DataFrame, valid: pd.DataFrame, service: str, params: dict[str, object], args: argparse.Namespace, limit: int) -> tuple[dict[str, float], int]:
+def fit_fold(
+    train: pd.DataFrame, valid: pd.DataFrame, service: str, params: dict[str, object],
+    args: argparse.Namespace, limit: int, history: str = "both-services",
+) -> tuple[dict[str, float], int]:
     sampled = sample_rows(train, limit, args.seed)
     fitted = make_model(params, args, args.n_estimators, args.early_stopping_rounds)
     started = time.perf_counter()
     target = SERVICES[service]["target"]
+    columns = feature_columns(service, history)
+    validation_features = feature_frame(valid, columns)
     fitted.fit(
-        feature_frame(sampled),
+        feature_frame(sampled, columns),
         sampled[target],
-        eval_set=[(feature_frame(valid), valid[target])],
+        eval_set=[(validation_features, valid[target])],
         verbose=False,
     )
-    prediction = fitted.predict(feature_frame(valid))
-    metrics = score(prediction, valid, service)
+    prediction = fitted.predict(validation_features)
+    # Validation can only estimate the scale using hours before the fold.
+    baseline = train[SERVICES[service]["baseline"]]
+    scale_rows = train["datetime"] >= MASE_TRAIN_START
+    training_scale = float((train[target] - baseline).loc[scale_rows].abs().mean())
+    metrics = score(prediction, valid, service, training_scale)
     rounds = int(getattr(fitted, "best_iteration", args.n_estimators - 1)) + 1
     metrics.update(train_rows=int(len(train)), sampled_train_rows=int(len(sampled)), validation_rows=int(len(valid)), boosted_rounds=rounds, fit_seconds=round(time.perf_counter() - started, 2))
     return metrics, rounds
@@ -209,7 +232,11 @@ def tune(train_data: pd.DataFrame, args: argparse.Namespace) -> tuple[dict[str, 
                 validation = train_data.loc[train_data["datetime"].between(start, end, inclusive="left")]
                 metrics, _ = fit_fold(training, validation, service, candidate, args, args.tuning_max_train_rows)
                 records.append({"service": service, "candidate": candidate["name"], "fold": fold, **metrics})
-                print(f"{service} {candidate['name']} {fold}: RMSE={metrics['rmse_log']:.4f}; MAE={metrics['mae_log']:.4f}")
+                print(
+                    f"{service} {candidate['name']} {fold}: "
+                    f"RMSE={metrics['rmse_log']:.4f}; MAE={metrics['mae_log']:.4f}",
+                    flush=True,
+                )
     folds = pd.DataFrame(records)
     for service in SERVICES:
         summary = folds.loc[folds["service"].eq(service)].groupby("candidate", as_index=False).agg(
@@ -224,27 +251,57 @@ def tune(train_data: pd.DataFrame, args: argparse.Namespace) -> tuple[dict[str, 
     return selected, folds
 
 
+def validate_own_history(
+    train_data: pd.DataFrame, selected: dict[str, dict[str, object]], args: argparse.Namespace
+) -> pd.DataFrame:
+    records = []
+    for service, config in selected.items():
+        params = {key: value for key, value in config.items() if key != "n_estimators"}
+        for fold, start, end in FOLDS:
+            training = train_data.loc[train_data["datetime"] < start]
+            validation = train_data.loc[train_data["datetime"].between(start, end, inclusive="left")]
+            metrics, _ = fit_fold(
+                training, validation, service, params, args, args.tuning_max_train_rows,
+                history="own-history",
+            )
+            records.append({"service": service, "candidate": config["name"], "fold": fold, **metrics})
+            print(f"{service} own-history {fold}: RMSE={metrics['rmse_log']:.4f}", flush=True)
+    return pd.DataFrame(records)
+
+
 def run_final(train_data: pd.DataFrame, test_data: pd.DataFrame, selected: dict[str, dict[str, object]], args: argparse.Namespace) -> tuple[pd.DataFrame, pd.DataFrame, list[pd.DataFrame]]:
     metrics_rows: list[dict[str, object]] = []
     importance_rows: list[pd.DataFrame] = []
     predictions: list[pd.DataFrame] = []
+    sampled = sample_rows(train_data, args.max_train_rows, args.seed)
     for service, config in selected.items():
         params = {key: value for key, value in config.items() if key != "n_estimators"}
-        sampled = sample_rows(train_data, args.max_train_rows, args.seed)
         target = SERVICES[service]["target"]
-        fitted = make_model(params, args, int(config["n_estimators"]), None)
-        started = time.perf_counter()
-        fitted.fit(feature_frame(sampled), sampled[target], verbose=False)
-        prediction = fitted.predict(feature_frame(test_data))
-        metrics = score(prediction, test_data, service)
-        metrics.update(service=service, train_rows=int(len(train_data)), sampled_train_rows=int(len(sampled)), test_rows=int(len(test_data)), boosted_rounds=int(config["n_estimators"]), fit_seconds=round(time.perf_counter() - started, 2))
-        metrics_rows.append(metrics)
-        importance_rows.append(pd.DataFrame({"service": service, "feature": FEATURES, "gain": fitted.feature_importances_}).sort_values("gain", ascending=False))
-        if args.write_predictions:
-            output = test_data[["datetime", "zone_id", SERVICES[service]["count"], target]].copy()
-            output["service"] = service
-            output["predicted_log_pickups"] = prediction
-            predictions.append(output)
+        trees = int(config["n_estimators"])
+        for history in HISTORY_VARIANTS:
+            print(f"Fitting {service} / {history} with {trees} trees", flush=True)
+            columns = feature_columns(service, history)
+            fitted = make_model(params, args, trees, None)
+            started = time.perf_counter()
+            fitted.fit(feature_frame(sampled, columns), sampled[target], verbose=False)
+            prediction = fitted.predict(feature_frame(test_data, columns))
+            metrics = score(prediction, test_data, service, TEAM_MASE_SCALE[service])
+            metrics_rows.append(dict(
+                service=service, history=history, train_rows=len(train_data),
+                sampled_train_rows=len(sampled), test_rows=len(test_data),
+                boosted_rounds=trees, fit_seconds=round(time.perf_counter() - started, 2),
+                **metrics,
+            ))
+            importance_rows.append(pd.DataFrame({
+                "service": service, "history": history, "feature": columns,
+                "gain": fitted.feature_importances_,
+            }).sort_values("gain", ascending=False))
+            if args.write_predictions:
+                output = test_data[["datetime", "zone_id", SERVICES[service]["count"], target]].copy()
+                output["service"] = service
+                output["history"] = history
+                output["predicted_log_pickups"] = prediction
+                predictions.append(output)
     return pd.DataFrame(metrics_rows), pd.concat(importance_rows, ignore_index=True), predictions
 
 
@@ -252,8 +309,7 @@ def main() -> None:
     args = parse_args()
     args.output.mkdir(parents=True, exist_ok=True)
     train_data = load_frame(args.train, 2023)
-    test_data = load_frame(args.test, 2024)
-    print(f"Loaded team-hourly: {len(train_data):,} train rows and {len(test_data):,} final-test rows.")
+    print(f"Loaded team-hourly: {len(train_data):,} training rows.", flush=True)
     selected: dict[str, dict[str, object]]
     folds = pd.DataFrame()
     config_path = args.output / "selected_config.json"
@@ -273,11 +329,20 @@ def main() -> None:
             "test_release_url": TEST_URL,
             "expected_sha256": DATA_SHA256,
             "feature_columns": FEATURES,
+            "own_history_feature_columns": {
+                service: feature_columns(service, "own-history") for service in SERVICES
+            },
+            "final_mase_denominator_log": TEAM_MASE_SCALE,
             "selected_models": selected,
         }, indent=2), encoding="utf-8")
     else:
         selected = json.loads(config_path.read_text(encoding="utf-8"))["selected_models"]
+    if args.mode in ("validate-history", "all"):
+        validate_own_history(train_data, selected, args).to_csv(
+            args.output / "own_history_cv_metrics.csv", index=False
+        )
     if args.mode in ("final", "all"):
+        test_data = load_frame(args.test, 2024)
         final_metrics, importance, predictions = run_final(train_data, test_data, selected, args)
         final_metrics.to_csv(args.output / "final_test_metrics.csv", index=False)
         importance.to_csv(args.output / "feature_importance_gain.csv", index=False)

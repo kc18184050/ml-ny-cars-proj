@@ -46,6 +46,30 @@
     "fhvhv_duration_3h",
     "zone_id"
   ],
+  "own_history_feature_columns": {
+    "yellow": [
+      "hour", "weekday", "month", "holiday", "temperature_f", "precipitation_in",
+      "wet_last_hour", "zone", "longitude", "latitude", "Bronx", "Brooklyn",
+      "Manhattan", "Queens", "Staten_Island", "yellow_pickup_lag_1",
+      "yellow_pickup_lag_2", "yellow_pickup_lag_3", "yellow_pickup_lag_24",
+      "yellow_pickup_lag_168", "yellow_mean_3h", "yellow_mean_24h",
+      "yellow_trend_1_vs_24h", "yellow_nearby_pickups_1h", "yellow_dropoffs_1h",
+      "yellow_duration_3h", "zone_id"
+    ],
+    "hvfhv": [
+      "hour", "weekday", "month", "holiday", "temperature_f", "precipitation_in",
+      "wet_last_hour", "zone", "longitude", "latitude", "Bronx", "Brooklyn",
+      "Manhattan", "Queens", "Staten_Island", "fhvhv_pickup_lag_1",
+      "fhvhv_pickup_lag_2", "fhvhv_pickup_lag_3", "fhvhv_pickup_lag_24",
+      "fhvhv_pickup_lag_168", "fhvhv_mean_3h", "fhvhv_mean_24h",
+      "fhvhv_trend_1_vs_24h", "fhvhv_nearby_pickups_1h", "fhvhv_dropoffs_1h",
+      "fhvhv_duration_3h", "zone_id"
+    ]
+  },
+  "final_mase_denominator_log": {
+    "yellow": 0.23959439992904663,
+    "hvfhv": 0.22852106392383575
+  },
   "selected_models": {
     "yellow": {
       "name": "shallow_regularized",
