@@ -1,6 +1,5 @@
 # NYC Taxi Demand Forecasting
-
-IEOR 4525 group project. We forecast next-hour pickups, as log(1 + pickups), in each of New York City's 262 TLC taxi zones for two markets: **Yellow Taxi** and **high-volume for-hire vehicles (HVFHV)**, the TLC category for app-based services such as Uber and Lyft.
+We forecast next-hour pickups, as log(1 + pickups), in each of New York City's 262 TLC taxi zones for two markets: **Yellow Taxi** and **high-volume for-hire vehicles (HVFHV)**, the TLC category for app-based services such as Uber and Lyft.
 
 Five models of increasing complexity are compared on one shared dataset and one evaluation protocol.
 
