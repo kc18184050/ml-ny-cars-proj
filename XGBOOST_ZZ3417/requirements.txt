@@ -1,0 +1,5 @@
+numpy>=1.26
+pandas>=2.2,<3
+pyarrow>=16,<20
+xgboost==2.1.4
+psutil>=5.9
