@@ -17,6 +17,8 @@ CATEGORICAL = ["zone", "hour", "weekday"]
 BOROUGHS = ["Bronx", "Brooklyn", "Manhattan", "Queens", "Staten_Island"]
 KEYS = ["datetime", "datetime_utc", "zone_id"]
 CHUNK_ROWS = 131072
+TEAM_ALPHAS = (1e-8, 3e-8, 1e-7, 3e-7, 1e-6, *ALPHAS)
+HISTORY_TRANSFORMS = ("raw", "log_lags", "log_lags_and_means")
 
 
 def outcome(service):
@@ -59,6 +61,24 @@ def load_panel(directory, year, manifest, columns, reader):
 def transform(frame, numeric_columns, preprocessing):
     encoder, numeric = preprocessing
     return encoder.transform(frame[CATEGORICAL]), numeric.transform(frame[numeric_columns])
+
+
+def transform_history(frame, service_features, history_transform):
+    if history_transform == "raw":
+        return frame
+    columns = [
+        column for features in service_features.values() for column in features
+        if "_pickup_lag_" in column or (
+            history_transform == "log_lags_and_means" and column.endswith(("_mean_3h", "_mean_24h"))
+        )
+    ]
+    transformed = frame.copy(deep=False)
+    for column in columns:
+        values = frame[column].to_numpy(dtype=np.float64)
+        if np.any(values < 0) or np.isinf(values).any():
+            raise ValueError(f"{column} must contain nonnegative counts or missing values.")
+        transformed[column] = np.log1p(values)
+    return transformed
 
 
 def from_blocks(design, response):
@@ -123,7 +143,7 @@ def fit_path(design, response, means, target_mean, alphas):
         yield alpha, weights, target_mean - means @ weights, gap, gap_limit
 
 
-def tune_alpha(train, service, features):
+def tune_alpha(train, service, features, history_transform):
     target = outcome(service)
     numeric = [column for column in features if column not in CATEGORICAL]
     folds = []
@@ -131,22 +151,45 @@ def tune_alpha(train, service, features):
         end = start + pd.offsets.MonthBegin()
         fit = train.loc[train["datetime"].lt(start)]
         validation = train.loc[train["datetime"].ge(start) & train["datetime"].lt(end)]
-        print(f"{service}: validating on {start:%Y-%m} ({len(validation):,} rows)", flush=True)
+        print(f"{service} / {history_transform}: validating on {start:%Y-%m} ({len(validation):,} rows)",
+              flush=True)
         pre = fit_preprocessing(fit, numeric, CATEGORICAL)
         compact = from_blocks(transform(fit, numeric, pre), fit[target].to_numpy())
         validation_design = transform(validation, numeric, pre)
         actual = validation[target].to_numpy()
-        for alpha, weights, intercept, gap, gap_limit in fit_path(*compact, ALPHAS):
+        for alpha, weights, intercept, gap, gap_limit in fit_path(*compact, TEAM_ALPHAS):
             mae, rmse = error_metrics(actual - predict(validation_design, weights, intercept))
-            folds.append({"service": service, "validation_month": start.strftime("%Y-%m"), "alpha": alpha,
+            folds.append({"service": service, "history_transform": history_transform,
+                          "validation_month": start.strftime("%Y-%m"), "alpha": alpha,
                           "mae_log": mae, "rmse_log": rmse, "nonzero": np.count_nonzero(weights),
                           "train_rows": len(fit), "validation_rows": len(validation), "solver_dual_gap": gap,
                           "solver_gap_limit": gap_limit})
     table = pd.DataFrame(folds)
-    summary = table.groupby(["service", "alpha"], as_index=False).agg(
+    summary = table.groupby(["service", "history_transform", "alpha"], as_index=False).agg(
         mean_mae_log=("mae_log", "mean"), mean_rmse_log=("rmse_log", "mean"), mean_nonzero=("nonzero", "mean")
     ).sort_values(["mean_mae_log", "alpha"], ascending=[True, False])
-    return float(summary.iloc[0]["alpha"]), table, summary
+    return table, summary
+
+
+def tune_history(train, shared, own):
+    folds, sweeps = [], []
+    for history_transform in HISTORY_TRANSFORMS:
+        panel = transform_history(train, own, history_transform)
+        for service, features in own.items():
+            fold, sweep = tune_alpha(panel, service, shared + features, history_transform)
+            folds.append(fold)
+            sweeps.append(sweep)
+        del panel
+    validation = pd.concat(folds, ignore_index=True)
+    sweep = pd.concat(sweeps, ignore_index=True)
+    best = sweep.sort_values(["mean_mae_log", "alpha"], ascending=[True, False])
+    preprocessing = best.drop_duplicates(["service", "history_transform"]).copy()
+    # Compare the two log transforms. Keep the raw-count version as an ablation.
+    selected = preprocessing.loc[preprocessing["history_transform"].ne("raw")].drop_duplicates("service")
+    chosen = selected.set_index("service")[["history_transform", "alpha"]]
+    preprocessing["selected"] = preprocessing.index.isin(selected.index)
+    preprocessing["alpha_at_lower_grid_edge"] = preprocessing["alpha"].eq(min(TEAM_ALPHAS))
+    return validation, sweep, preprocessing, chosen
 
 
 def fit_score(train, test, service, features, alpha, scale):
@@ -210,6 +253,22 @@ def weekly_audit(train, test, service, metrics):
             "weekly_naive_2024_mae_log": baseline_mae, "weekly_naive_2024_available_rows": available}
 
 
+def update_rf_comparison(scores, path):
+    keys = ["service", "features", "predict_rows"]
+    metrics = ["mae_log", "rmse_log", "mase_weekly_log"]
+    reference = pd.read_csv(path)
+    reference = reference.loc[reference["model"].eq("Random Forest"), ["model", *keys, *metrics]]
+    if set(reference[keys].itertuples(index=False, name=None)) != set(
+        scores[keys].itertuples(index=False, name=None)
+    ) or reference.duplicated(keys).any():
+        raise ValueError("The bundled Random Forest rows do not match the Lasso test settings.")
+    lasso = scores[keys + metrics].assign(model="Lasso")
+    comparison = pd.concat([reference, lasso], ignore_index=True, sort=False)
+    comparison[["model", *keys[:2], *metrics, keys[-1]]].sort_values(
+        ["service", "features", "model"]
+    ).to_csv(path, index=False)
+
+
 def run(data_dir, output_dir, reader=pd.read_parquet):
     manifest = json.loads((data_dir / "manifest.json").read_text(encoding="utf-8-sig"))
     if manifest["release_tag"] != "team-hourly":
@@ -219,21 +278,24 @@ def run(data_dir, output_dir, reader=pd.read_parquet):
     own = manifest["service_features"]
     both = shared + [column for group in own.values() for column in group]
     train = load_panel(data_dir, 2023, manifest, columns, reader)
-    tuning = {service: tune_alpha(train, service, shared + predictors) for service, predictors in own.items()}
+    validation, sweep, preprocessing, chosen = tune_history(train, shared, own)
+    print(f"2023 validation choices:\n{chosen.to_string()}", flush=True)
     test = load_panel(data_dir, 2024, manifest, columns, reader)
     baseline, scores, subgroups, coefficients, sizes = [], [], [], [], []
     for service, predictors in own.items():
         audit = weekly_audit(train, test, service, manifest["metrics"][service])
         baseline.append(audit)
         scale = audit["mase_2023_denominator_log"]
-        alpha = tuning[service][0]
+        history_transform, alpha = chosen.loc[service, ["history_transform", "alpha"]]
+        model_train = transform_history(train, own, history_transform)
+        model_test = transform_history(test, own, history_transform)
         history = train[f"{service}_pickups"].to_numpy()
         thresholds = np.quantile(history[history > 0], [1 / 3, 2 / 3, 0.95], method="higher")
         counts = test[f"{service}_pickups"].to_numpy()
         for variant, features in (("own_service", shared + predictors), ("both_services", both)):
             print(f"Testing {service} / {variant} on {len(test):,} team rows", flush=True)
-            score, errors, weights = fit_score(train, test, service, features, alpha, scale)
-            label = {"service": service, "features": variant}
+            score, errors, weights = fit_score(model_train, model_test, service, features, alpha, scale)
+            label = {"service": service, "features": variant, "history_transform": history_transform}
             score = {**label, **score, "test_weekly_naive_mae_log": audit["weekly_naive_2024_mae_log"]}
             scores.append(score)
             subgroups.append(group_scores(test, errors, counts, thresholds, scale).assign(**label))
@@ -243,19 +305,24 @@ def run(data_dir, output_dir, reader=pd.read_parquet):
         for months in (3, 6):
             print(f"Benchmarking {service} with {months} training months", flush=True)
             start = pd.Timestamp("2024-01-01") - pd.DateOffset(months=months)
-            subset = train.loc[train["datetime"].ge(start)]
-            score, _, _ = fit_score(subset, test, service, both, alpha, scale)
-            sizes.append({"service": service, "features": "both_services", "train_months": months, **score})
+            subset = model_train.loc[model_train["datetime"].ge(start)]
+            score, _, _ = fit_score(subset, model_test, service, both, alpha, scale)
+            sizes.append({"service": service, "features": "both_services", "train_months": months,
+                          "history_transform": history_transform, **score})
+        del model_train, model_test, subset
 
     tables = {"test_scores": pd.DataFrame(scores),
-              "validation_folds": pd.concat([entry[1] for entry in tuning.values()], ignore_index=True),
-              "alpha_sweep": pd.concat([entry[2] for entry in tuning.values()], ignore_index=True),
+              "validation_folds": validation, "alpha_sweep": sweep,
+              "preprocessing_validation": preprocessing,
               "test_slices": pd.concat(subgroups, ignore_index=True), "weekly_baseline": pd.DataFrame(baseline),
               "coefficients": pd.concat(coefficients, ignore_index=True),
               "training_size": pd.DataFrame(sizes).sort_values(["service", "train_months"])}
     output_dir.mkdir(parents=True, exist_ok=True)
     for name, table in tables.items():
         table.to_csv(output_dir / f"{name}.csv", index=False)
+    comparison_path = output_dir / "comparison_with_rf.csv"
+    if comparison_path.is_file():
+        update_rf_comparison(tables["test_scores"], comparison_path)
     print(tables["test_scores"][["service", "features", "alpha", "mae_log", "rmse_log", "mase_weekly_log"]]
           .to_string(index=False), flush=True)
     return tables
