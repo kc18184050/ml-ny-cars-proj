@@ -1,0 +1,7 @@
+service,history_transform,alpha,mean_mae_log,mean_rmse_log,mean_nonzero,selected,alpha_at_lower_grid_edge
+fhvhv,log_lags_and_means,1e-06,0.18243159123272962,0.2662934812163966,304.6,True,False
+fhvhv,log_lags,1e-07,0.1826190621189926,0.2661818714614068,306.0,False,False
+yellow,log_lags_and_means,0.0003,0.22326182280092777,0.3647583416762942,47.2,True,False
+yellow,log_lags,1e-05,0.2238812613752767,0.3630659168923806,282.2,False,False
+fhvhv,raw,3e-08,0.2588626091958037,0.3647086622856549,304.0,False,False
+yellow,raw,1e-08,0.29823684075632084,0.4568798911050747,303.8,False,True
