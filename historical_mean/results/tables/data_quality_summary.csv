@@ -1,0 +1,3 @@
+Taxi_Type,Files,Total_Rows,Total_Size_MB,Missing_Pickup_Time,Invalid_Pickup_Time,Missing_Pickup_Zone,Earliest_Pickup,Latest_Pickup,Missing_Time_Pct,Missing_Zone_Pct
+fhvhv,24,471960468,11059.595747947693,0,0,0,2023-01-01 00:00:00,2024-12-31 23:59:59,0.0,0.0
+yellow,24,79479946,1267.1902952194214,0,0,0,2001-01-01 00:06:49,2026-06-26 23:53:12,0.0,0.0
